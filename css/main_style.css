@@ -68,11 +68,15 @@ body {
   background-color: var(--bg-primary);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+.page-wrapper {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
-  overflow-x: clip;
-  max-width: 100%;
+  width: 100%;
 }
 
 body.nav-open {
@@ -2635,8 +2639,8 @@ body, .header, .footer, .card, .contact-form-card, .login-card, .dashboard-card,
   -webkit-backface-visibility: hidden !important;
   height: calc(64px + env(safe-area-inset-bottom)) !important;
   padding-bottom: env(safe-area-inset-bottom) !important;
-  background-color: #ff3333 !important; /* TEST BRIGHT RED BACKGROUND */
-  border-top: 5px solid #000000 !important; /* TEST THICK BLACK BORDER */
+  background-color: var(--bg-primary) !important; /* Solid background color */
+  border-top: 1.5px solid var(--border-color) !important; /* Premium border top */
   box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.08) !important;
   z-index: 999999 !important;
   display: flex !important; /* Visible by default! */
@@ -2679,12 +2683,11 @@ body, .header, .footer, .card, .contact-form-card, .login-card, .dashboard-card,
 
 @media (max-width: 1024px) {
   body {
-    display: block !important;
-    position: static !important;
-    overflow: visible !important; /* Force visible overflow to prevent browser layout bugs */
+    padding-bottom: calc(64px + env(safe-area-inset-bottom)) !important; /* Offset for the bottom nav bar with safe area */
+  }
+  .page-wrapper {
     min-height: auto !important;
     height: auto !important;
-    padding-bottom: calc(64px + env(safe-area-inset-bottom)) !important; /* Offset for the bottom nav bar with safe area */
   }
 }
 
