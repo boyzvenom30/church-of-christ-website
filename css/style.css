@@ -2682,6 +2682,7 @@ body, .header, .footer, .card, .contact-form-card, .login-card, .dashboard-card,
     display: flex !important;
   }
   body {
+    display: block !important;
     padding-bottom: calc(64px + env(safe-area-inset-bottom)) !important; /* Offset for the bottom nav bar with safe area */
   }
 }
