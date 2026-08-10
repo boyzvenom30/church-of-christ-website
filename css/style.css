@@ -2619,3 +2619,64 @@ body, .header, .footer, .card, .contact-form-card, .login-card, .dashboard-card,
     height: 90px !important;
   }
 }
+
+/* ==========================================
+   MOBILE STICKY BOTTOM NAVIGATION
+   ========================================== */
+.mobile-bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 64px;
+  background-color: var(--bg-overlay);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-top: 1px solid rgba(128, 120, 110, 0.15);
+  box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.05);
+  z-index: 1000;
+  display: none; /* Hidden by default on desktop */
+  justify-content: space-around;
+  align-items: center;
+  padding: 0 10px;
+}
+
+.mobile-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: var(--text-secondary);
+  font-size: 0.72rem;
+  font-weight: 500;
+  font-family: var(--font-body);
+  gap: 4px;
+  width: 60px;
+  height: 100%;
+  transition: color var(--transition-fast), transform var(--transition-fast);
+}
+
+.mobile-nav-icon {
+  width: 20px;
+  height: 20px;
+  stroke-width: 2;
+}
+
+.mobile-nav-item:hover,
+.mobile-nav-item.active {
+  color: var(--color-accent);
+}
+
+.mobile-nav-item.active .mobile-nav-icon {
+  stroke-width: 2.5;
+}
+
+@media (max-width: 1024px) {
+  .mobile-bottom-nav {
+    display: flex;
+  }
+  body {
+    padding-bottom: 64px !important; /* Offset for the bottom nav bar */
+  }
+}

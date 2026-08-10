@@ -18,6 +18,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initDashboard();
   initYouTubeFeeds();
   initGallery();
+  initMobileBottomNav();
 });
 
 /* ==========================================
@@ -4396,4 +4397,37 @@ function initSongPage() {
   renderSongContent();
 }
 
+/* ==========================================
+   MOBILE BOTTOM NAVIGATION ACTIVE STATE
+   ========================================== */
+function initMobileBottomNav() {
+  const path = window.location.pathname;
+  const items = {
+    home: document.getElementById('mobile-nav-home'),
+    songs: document.getElementById('mobile-nav-songs'),
+    media: document.getElementById('mobile-nav-media'),
+    about: document.getElementById('mobile-nav-about')
+  };
 
+  // Reset active states
+  Object.values(items).forEach(item => {
+    if (item) item.classList.remove('active');
+  });
+
+  // Match path to set active state
+  if (path.includes('songbook.html') || path.includes('song.html')) {
+    if (items.songs) items.songs.classList.add('active');
+  } else if (path.includes('media.html')) {
+    if (items.media) items.media.classList.add('active');
+  } else if (path.includes('about.html')) {
+    if (items.about) items.about.classList.add('active');
+  } else if (path.includes('index.html') || path.endsWith('/') || path === '') {
+    if (items.home) items.home.classList.add('active');
+  } else {
+    // If not matching, check home fallback or others
+    if (path.includes('sundayschool.html') || path.includes('gallery.html') || path.includes('contact.html') || path.includes('live.html')) {
+      // Keep inactive or default
+      /* no-op */
+    }
+  }
+}
