@@ -2630,8 +2630,8 @@ body, .header, .footer, .card, .contact-form-card, .login-card, .dashboard-card,
   right: 0 !important;
   height: calc(64px + env(safe-area-inset-bottom)) !important;
   padding-bottom: env(safe-area-inset-bottom) !important;
-  background-color: var(--bg-primary) !important;
-  border-top: 1.5px solid var(--border-color) !important;
+  background-color: #ff3333 !important; /* TEST BRIGHT RED BACKGROUND */
+  border-top: 5px solid #000000 !important; /* TEST THICK BLACK BORDER */
   box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.08) !important;
   z-index: 999999 !important;
   display: flex !important; /* Visible by default! */
