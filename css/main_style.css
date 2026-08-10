@@ -68,8 +68,6 @@ body {
   background-color: var(--bg-primary);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
-  overflow-x: clip;
-  max-width: 100%;
 }
 
 .page-wrapper {
@@ -77,6 +75,8 @@ body {
   flex-direction: column;
   min-height: 100vh;
   width: 100%;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body.nav-open {
@@ -2632,11 +2632,6 @@ body, .header, .footer, .card, .contact-form-card, .login-card, .dashboard-card,
   bottom: 0 !important;
   left: 0 !important;
   right: 0 !important;
-  transform: translate3d(0, 0, 0) !important;
-  -webkit-transform: translate3d(0, 0, 0) !important;
-  will-change: transform !important;
-  backface-visibility: hidden !important;
-  -webkit-backface-visibility: hidden !important;
   height: calc(64px + env(safe-area-inset-bottom)) !important;
   padding-bottom: env(safe-area-inset-bottom) !important;
   background-color: var(--bg-primary) !important; /* Solid background color */
@@ -2664,6 +2659,8 @@ body, .header, .footer, .card, .contact-form-card, .login-card, .dashboard-card,
   width: 60px;
   height: 100%;
   transition: color var(--transition-fast), transform var(--transition-fast);
+  flex-shrink: 0 !important; /* Prevent items from shrinking and hiding */
+  white-space: nowrap !important; /* Prevent label text from wrapping */
 }
 
 .mobile-nav-icon {
