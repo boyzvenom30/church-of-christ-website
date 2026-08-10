@@ -2675,6 +2675,10 @@ body, .header, .footer, .card, .contact-form-card, .login-card, .dashboard-card,
 @media (max-width: 1024px) {
   body {
     display: block !important;
+    position: static !important;
+    overflow: visible !important; /* Force visible overflow to prevent browser layout bugs */
+    min-height: auto !important;
+    height: auto !important;
     padding-bottom: calc(64px + env(safe-area-inset-bottom)) !important; /* Offset for the bottom nav bar with safe area */
   }
 }
