@@ -2634,7 +2634,7 @@ body, .header, .footer, .card, .contact-form-card, .login-card, .dashboard-card,
   border-top: 1.5px solid var(--border-color) !important;
   box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.08) !important;
   z-index: 999999 !important;
-  display: none; /* Hidden by default on desktop */
+  display: flex !important; /* Visible by default! */
   justify-content: space-around;
   align-items: center;
   padding-left: 10px;
@@ -2673,11 +2673,15 @@ body, .header, .footer, .card, .contact-form-card, .login-card, .dashboard-card,
 }
 
 @media (max-width: 1024px) {
-  .mobile-bottom-nav {
-    display: flex !important;
-  }
   body {
     display: block !important;
     padding-bottom: calc(64px + env(safe-area-inset-bottom)) !important; /* Offset for the bottom nav bar with safe area */
+  }
+}
+
+/* Hide bottom navigation bar on desktop screens */
+@media (min-width: 1025px) {
+  .mobile-bottom-nav {
+    display: none !important;
   }
 }
