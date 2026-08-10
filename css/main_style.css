@@ -2628,6 +2628,11 @@ body, .header, .footer, .card, .contact-form-card, .login-card, .dashboard-card,
   bottom: 0 !important;
   left: 0 !important;
   right: 0 !important;
+  transform: translate3d(0, 0, 0) !important;
+  -webkit-transform: translate3d(0, 0, 0) !important;
+  will-change: transform !important;
+  backface-visibility: hidden !important;
+  -webkit-backface-visibility: hidden !important;
   height: calc(64px + env(safe-area-inset-bottom)) !important;
   padding-bottom: env(safe-area-inset-bottom) !important;
   background-color: #ff3333 !important; /* TEST BRIGHT RED BACKGROUND */
