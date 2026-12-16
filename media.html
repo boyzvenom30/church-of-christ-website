@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Church of Christ - Media & Resources</title>
   <meta name="description" content="Watch our live streams, browse through past YouTube messages, and access our searchable English & Tamil digital songbook.">
-  <link rel="stylesheet" href="css/main_style.css?v=3.1">
+  <link rel="stylesheet" href="css/main_style.css?v=4.0">
   <script>
     (function() {
       const theme = localStorage.getItem('theme') || 'light';
@@ -83,7 +83,7 @@
   </header>
 
   <!-- PAGE HEADER -->
-  <section class="section section-tertiary" style="padding: 40px 0 20px 0; text-align: center;">
+  <section class="section section-tertiary" style="padding: 28px 0 16px 0; text-align: center;">
     <div class="container">
       <span class="badge">Resources</span>
       <h1 style="margin-bottom: 10px;">Media & Resources</h1>
@@ -92,13 +92,55 @@
   </section>
 
   <!-- YOUTUBE FEEDS SECTION -->
-  <section class="section section-secondary" style="padding: 40px 0 80px 0;">
+  <section class="section section-secondary" style="padding: 28px 0 48px 0;">
     <div class="container">
 
+      <!-- Featured Sunday Sermon Spotlight -->
+      <div class="sermon-spotlight-shell sermon-spotlight-compact" id="featured-sunday-sermon" data-sermon-spotlight style="margin-bottom: 36px; scroll-margin-top: calc(var(--header-height) + 24px);">
+        <div class="sermon-spotlight-glow" aria-hidden="true"></div>
+        <div class="sermon-spotlight-grid">
+          <div class="sermon-media-col">
+            <button type="button" class="sermon-thumb-btn" data-sermon-play aria-label="Play latest Sunday Sermon">
+              <img class="sermon-thumb-img" src="https://img.youtube.com/vi/m2AxxXxh7xA/hqdefault.jpg" alt="Latest Sunday Sermon thumbnail" data-sermon-thumb>
+              <span class="sermon-thumb-ribbon">
+                <span class="sermon-live-dot"></span>
+                SUNDAY SERMON
+              </span>
+              <span class="sermon-play-circle">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+              <span class="sermon-watch-caption">Click to Watch Lesson</span>
+            </button>
+          </div>
+          <div class="sermon-info-col">
+            <div class="sermon-meta-row">
+              <span class="sermon-spotlight-pill">
+                <span class="sermon-live-dot"></span>
+                Featured Weekly Sermon
+              </span>
+              <span class="sermon-date-pill" data-sermon-date>Dec 6, 2026</span>
+            </div>
+            <h2 class="sermon-spotlight-title" data-sermon-title>Loading latest Sunday Sermon...</h2>
+            <p class="sermon-spotlight-snippet" data-sermon-snippet>Fetching the newest Sunday Sermon lesson from the Christianity Of Christ channel.</p>
+            <div class="sermon-channel-tag">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              <span>Auto-synced weekly from <strong>Christianity Of Christ</strong></span>
+            </div>
+            <div class="sermon-actions">
+              <button type="button" class="btn btn-sermon-primary" data-sermon-play>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                <span>Watch Sunday Sermon</span>
+              </button>
+              <a href="https://www.youtube.com/@ChristianityOfChrist_offical" target="_blank" rel="noopener" class="btn btn-secondary" data-sermon-yt-link>Open on YouTube</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- Bible Hour Channel -->
-      <div class="video-channel-section" style="margin-bottom: 60px;">
+      <div class="video-channel-section" style="margin-bottom: 40px;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; border-bottom: 2px solid var(--border-color); padding-bottom: 12px;">
-          <h3 style="font-size: 1.35rem; color: var(--color-accent); font-weight: 600; margin: 0;">Latest from Bible Hour</h3>
+          <h3 style="font-size: 1.35rem; color: var(--color-accent-text); font-weight: 600; margin: 0;">Latest from Bible Hour</h3>
           <a href="https://www.youtube.com/@BibleHour" target="_blank" style="font-size: 0.9rem; font-weight: 600; color: var(--text-secondary); display: inline-flex; align-items: center; gap: 6px; text-decoration: none;">
             Visit Channel
             <svg style="width: 14px; height: 14px;" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
@@ -116,7 +158,7 @@
       <!-- Christianity of Christ Channel -->
       <div class="video-channel-section">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; border-bottom: 2px solid var(--border-color); padding-bottom: 12px;">
-          <h3 style="font-size: 1.35rem; color: var(--color-accent); font-weight: 600; margin: 0;">Latest from Christianity of Christ</h3>
+          <h3 style="font-size: 1.35rem; color: var(--color-accent-text); font-weight: 600; margin: 0;">Latest from Christianity of Christ</h3>
           <a href="https://www.youtube.com/@ChristianityOfChrist_offical" target="_blank" style="font-size: 0.9rem; font-weight: 600; color: var(--text-secondary); display: inline-flex; align-items: center; gap: 6px; text-decoration: none;">
             Visit Channel
             <svg style="width: 14px; height: 14px;" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
@@ -296,7 +338,7 @@
   </script>
 
 
-  <script src="js/main.js?v=3.1"></script>
+  <script src="js/main.js?v=3.2"></script>
 
     </div> <!-- End page-wrapper -->
 

@@ -16,6 +16,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initContactForm();
   initLoginPortal();
   initDashboard();
+  initSundaySermonSpotlight();
   initYouTubeFeeds();
   initGallery();
   initMobileBottomNav();
@@ -3936,8 +3937,147 @@ function escapeHTML(str) {
 }
 
 /* ==========================================
-   YOUTUBE FEEDS LOADER
+   YOUTUBE FEEDS & SUNDAY SERMON SPOTLIGHT
    ========================================== */
+const channelFeedCache = {};
+
+function extractYouTubeVideoId(link) {
+  if (!link) return '';
+  const match = link.match(/[?&]v=([^&#]+)/);
+  return match && match[1] ? match[1] : link.split('/').pop();
+}
+
+function decodeHtmlEntities(str) {
+  if (!str) return '';
+  const temp = document.createElement('textarea');
+  temp.innerHTML = str;
+  return temp.value;
+}
+
+function stripHtmlSummary(html) {
+  if (!html) return '';
+  const cleaned = html.replace(/<iframe[\s\S]*?<\/iframe>/gi, ' ');
+  const temp = document.createElement('div');
+  temp.innerHTML = cleaned;
+  return (temp.textContent || temp.innerText || '').replace(/\s+/g, ' ').trim();
+}
+
+function fetchYouTubeChannelItems(channelId) {
+  if (channelFeedCache[channelId]) {
+    return channelFeedCache[channelId];
+  }
+
+  const rssUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}&t=${Date.now()}`;
+  const apiUrl = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rssUrl)}&_=${Date.now()}`;
+
+  channelFeedCache[channelId] = fetch(apiUrl)
+    .then(res => res.json())
+    .then(data => {
+      if (data && data.status === 'ok' && Array.isArray(data.items) && data.items.length > 0) {
+        return data.items.map(item => ({
+          title: decodeHtmlEntities(item.title || ''),
+          id: extractYouTubeVideoId(item.link),
+          link: item.link || '',
+          pubDate: item.pubDate ? item.pubDate.split(' ')[0] : '',
+          descriptionText: stripHtmlSummary(item.description || item.content || '')
+        }));
+      }
+      return null;
+    })
+    .catch(err => {
+      console.warn('YouTube feed fetch failed:', err);
+      return null;
+    });
+
+  return channelFeedCache[channelId];
+}
+
+function parseSundaySermonDetails(video) {
+  const rawTitle = (video.title || '').trim();
+  const segments = rawTitle
+    .split('/')
+    .map(part => part.trim())
+    .filter(part => part && !/^sunday\s*sermon$/i.test(part) && !/^\d{1,2}[./-]\d{1,2}[./-]\d{2,4}$/.test(part));
+
+  const lessonTitle = segments.length > 0 ? segments.join(' — ') : (rawTitle || 'Sunday Sermon');
+  const formattedDate = video.pubDate ? formatDate(video.pubDate) : 'Latest Sunday';
+
+  const normalizedTitle = rawTitle.replace(/\s+/g, ' ').trim().toLowerCase();
+  const desc = (video.descriptionText || '').trim();
+  const normalizedDesc = desc.replace(/\s+/g, ' ').trim().toLowerCase();
+
+  let snippet = '';
+  if (desc && normalizedDesc !== normalizedTitle && !normalizedTitle.includes(normalizedDesc)) {
+    snippet = desc.length > 220 ? `${desc.slice(0, 217).trim()}...` : desc;
+  } else {
+    snippet = `This week's Sunday Sermon lesson: “${lessonTitle}” (${formattedDate}). Watch the full scriptural message from the Christianity Of Christ channel.`;
+  }
+
+  return {
+    id: video.id,
+    lessonTitle,
+    formattedDate,
+    snippet,
+    watchUrl: video.id ? `https://www.youtube.com/watch?v=${video.id}` : 'https://www.youtube.com/@ChristianityOfChrist_offical'
+  };
+}
+
+function renderSundaySermonSpotlight(video) {
+  const details = parseSundaySermonDetails(video);
+  const tickerText = document.getElementById('sermon-ticker-text');
+  if (tickerText) {
+    tickerText.textContent = `Sunday Sermon (${details.formattedDate}): ${details.lessonTitle}`;
+  }
+
+  const spotlights = document.querySelectorAll('[data-sermon-spotlight]');
+  spotlights.forEach(shell => {
+    const titleEl = shell.querySelector('[data-sermon-title]');
+    const dateEl = shell.querySelector('[data-sermon-date]');
+    const snippetEl = shell.querySelector('[data-sermon-snippet]');
+    const thumbEl = shell.querySelector('[data-sermon-thumb]');
+    const ytLinkEl = shell.querySelector('[data-sermon-yt-link]');
+    const playBtns = shell.querySelectorAll('[data-sermon-play]');
+
+    if (titleEl) titleEl.textContent = details.lessonTitle;
+    if (dateEl) dateEl.textContent = details.formattedDate;
+    if (snippetEl) snippetEl.textContent = details.snippet;
+    if (thumbEl && details.id) {
+      thumbEl.src = `https://img.youtube.com/vi/${details.id}/hqdefault.jpg`;
+      thumbEl.alt = details.lessonTitle;
+    }
+    if (ytLinkEl) ytLinkEl.href = details.watchUrl;
+
+    playBtns.forEach(btn => {
+      btn.onclick = () => {
+        if (details.id) openVideoModal(details.id);
+      };
+    });
+  });
+}
+
+function initSundaySermonSpotlight() {
+  const hasSpotlight = document.querySelector('[data-sermon-spotlight]') || document.getElementById('sermon-ticker-text');
+  if (!hasSpotlight) return;
+
+  createVideoModal();
+
+  const fallbackSermon = {
+    title: 'SUNDAY SERMON   /மனஞ்சலித்துப் போனதோ?/ 06.12.2026 /',
+    id: 'm2AxxXxh7xA',
+    pubDate: '2026-12-06',
+    descriptionText: ''
+  };
+
+  fetchYouTubeChannelItems(YOUTUBE_CHANNEL_ID).then(items => {
+    if (items && items.length > 0) {
+      const sundayVideo = items.find(item => /sunday\s*sermon/i.test(item.title));
+      renderSundaySermonSpotlight(sundayVideo || fallbackSermon);
+    } else {
+      renderSundaySermonSpotlight(fallbackSermon);
+    }
+  });
+}
+
 function initYouTubeFeeds() {
   const cocGrid = document.getElementById('coc-video-grid');
   const bhGrid = document.getElementById('biblehour-video-grid');
@@ -3947,10 +4087,10 @@ function initYouTubeFeeds() {
   // Fallback data (real recent videos from the channels)
   const fallbacks = {
     coc: [
+      { title: "SUNDAY SERMON   /மனஞ்சலித்துப் போனதோ?/ 06.12.2026 /", id: "m2AxxXxh7xA", pubDate: "2026-12-06" },
+      { title: "@christianityofchrist / Lesson - 12", id: "Fgff2H-Kj18", pubDate: "2026-12-04" },
       { title: "@christianityofchrist / Lesson - 123", id: "Y6gsWiT5PLE", pubDate: "2026-07-07" },
-      { title: "SUNDAY SERMON / 05.07.2026", id: "wxZ2VrURy8c", pubDate: "2026-07-05" },
-      { title: "@christianityofchrist / Lesson - 122", id: "SPyyEHUdHb0", pubDate: "2026-07-03" },
-      { title: "@christianityofchrist / Lesson - 121", id: "3bnaa7IvQ34", pubDate: "2026-07-02" }
+      { title: "SUNDAY SERMON / 05.07.2026", id: "wxZ2VrURy8c", pubDate: "2026-07-05" }
     ],
     bh: [
       { title: "Bible Hour TV - Sunday Worship - What I Have Give You", id: "O5rGlYQTF0w", pubDate: "2026-07-05" },
@@ -3962,46 +4102,20 @@ function initYouTubeFeeds() {
 
   createVideoModal();
 
-  loadChannelFeed('UCuowgDDs1eR72uqNS6FDWDA', cocGrid, fallbacks.coc);
+  loadChannelFeed(YOUTUBE_CHANNEL_ID, cocGrid, fallbacks.coc);
   loadChannelFeed('UCwLr8WW9YwGGSPrgzO7Kznw', bhGrid, fallbacks.bh);
 }
 
 function loadChannelFeed(channelId, gridElement, fallbackData) {
   if (!gridElement) return;
 
-  const rssUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}&t=${Date.now()}`;
-  const apiUrl = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rssUrl)}&_=${Date.now()}`;
-
-  fetch(apiUrl)
-    .then(res => res.json())
-    .then(data => {
-      if (data && data.status === 'ok' && data.items && data.items.length > 0) {
-        // Extract top 4 videos
-        const videos = data.items.slice(0, 4).map(item => {
-          let videoId = '';
-          const link = item.link || '';
-          const reg = /[?&]v=([^&#]+)/;
-          const match = link.match(reg);
-          if (match && match[1]) {
-            videoId = match[1];
-          } else {
-            videoId = link.split('/').pop();
-          }
-          return {
-            title: item.title,
-            id: videoId,
-            pubDate: item.pubDate ? item.pubDate.split(' ')[0] : ''
-          };
-        });
-        renderVideoCards(gridElement, videos);
-      } else {
-        renderVideoCards(gridElement, fallbackData);
-      }
-    })
-    .catch(err => {
-      console.warn("YouTube feed fetch failed, using fallback.", err);
+  fetchYouTubeChannelItems(channelId).then(items => {
+    if (items && items.length > 0) {
+      renderVideoCards(gridElement, items.slice(0, 4));
+    } else {
       renderVideoCards(gridElement, fallbackData);
-    });
+    }
+  });
 }
 
 function renderVideoCards(gridElement, videos) {

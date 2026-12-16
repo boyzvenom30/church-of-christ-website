@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Church of Christ - Home</title>
   <meta name="description" content="Welcome to the Church of Christ, rooted directly in the scriptures. Join us for worship and fellowship.">
-  <link rel="stylesheet" href="css/main_style.css?v=3.1">
+  <link rel="stylesheet" href="css/main_style.css?v=4.0">
   <script>
     (function() {
       const theme = localStorage.getItem('theme') || 'light';
@@ -88,8 +88,13 @@
   <section class="hero">
     <div class="container hero-grid">
       <div class="hero-content">
+        <a href="media.html#featured-sunday-sermon" class="sermon-hero-ticker" id="sermon-hero-ticker" aria-label="View latest Sunday Sermon on Media page">
+          <span class="sermon-ticker-badge"><span class="sermon-live-dot"></span>NEW SERMON</span>
+          <span class="sermon-ticker-text" id="sermon-ticker-text">Loading this week's Sunday Sermon...</span>
+          <span class="sermon-ticker-arrow">&rarr;</span>
+        </a>
         <span class="hero-subtitle">Welcome to Church of Christ</span>
-        <h1 class="hero-title" style="font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.15; font-family: var(--font-headings); font-weight: 800;">Christ is our Head.<br><span style="color: var(--color-accent);">Scripture is our Guide.</span></h1>
+        <h1 class="hero-title" style="font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.15; font-family: var(--font-display); font-weight: 700;">Christ is our Head.<br><span style="color: var(--color-accent-text);">Scripture is our Guide.</span></h1>
         <p class="hero-description">We do not see ourselves as a new church started in the early 1800s. Instead, our goal is to reproduce in modern times the original church established on the Day of Pentecost in 30 A.D. Our entire purpose is to restore and follow Christ's original church.</p>
         <div class="hero-ctas">
           <a href="about.html" class="btn btn-primary">Learn About Us</a>
@@ -110,7 +115,7 @@
     <!-- WHAT WE BELIEVE SECTION (Swapped Plan of Salvation to Home) -->
   <section class="section section-secondary" id="doctrine">
     <div class="container">
-      <div class="section-title-wrapper text-center" style="margin-bottom: 48px;">
+      <div class="section-title-wrapper text-center" style="margin-bottom: 32px;">
         <span class="badge">THE GOSPEL</span>
         <h2>The Biblical Plan of Salvation</h2>
         <p style="max-width: 600px; margin: 0 auto; color: var(--text-secondary);">What does the Bible teach about receiving God's gift of grace and salvation? We follow the New Testament pattern:</p>
@@ -119,7 +124,7 @@
       <div class="grid grid-3" style="gap: 24px;">
         <!-- Step 1 -->
         <div style="background-color: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--border-radius-md); padding: 24px; display: flex; gap: 16px; align-items: flex-start;">
-          <div style="background-color: var(--color-accent-light); color: var(--color-accent); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0;">1</div>
+          <div style="background-color: var(--color-accent-light); color: var(--color-accent-text); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0;">1</div>
           <div>
             <h4 style="font-size: 1.1rem; margin-bottom: 6px;">Hear</h4>
             <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.5; margin: 0;">Hearing the message of the cross and the word of Christ (Romans 10:17).</p>
@@ -127,7 +132,7 @@
         </div>
         <!-- Step 2 -->
         <div style="background-color: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--border-radius-md); padding: 24px; display: flex; gap: 16px; align-items: flex-start;">
-          <div style="background-color: var(--color-accent-light); color: var(--color-accent); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0;">2</div>
+          <div style="background-color: var(--color-accent-light); color: var(--color-accent-text); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0;">2</div>
           <div>
             <h4 style="font-size: 1.1rem; margin-bottom: 6px;">Believe</h4>
             <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.5; margin: 0;">Believing that Jesus is the Son of God and Savior of the world (John 8:24, Hebrews 11:6).</p>
@@ -135,7 +140,7 @@
         </div>
         <!-- Step 3 -->
         <div style="background-color: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--border-radius-md); padding: 24px; display: flex; gap: 16px; align-items: flex-start;">
-          <div style="background-color: var(--color-accent-light); color: var(--color-accent); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0;">3</div>
+          <div style="background-color: var(--color-accent-light); color: var(--color-accent-text); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0;">3</div>
           <div>
             <h4 style="font-size: 1.1rem; margin-bottom: 6px;">Repent</h4>
             <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.5; margin: 0;">Turning away from past sins and committing to follow God (Luke 13:3, Acts 17:30).</p>
@@ -143,7 +148,7 @@
         </div>
         <!-- Step 4 -->
         <div style="background-color: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--border-radius-md); padding: 24px; display: flex; gap: 16px; align-items: flex-start;">
-          <div style="background-color: var(--color-accent-light); color: var(--color-accent); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0;">4</div>
+          <div style="background-color: var(--color-accent-light); color: var(--color-accent-text); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0;">4</div>
           <div>
             <h4 style="font-size: 1.1rem; margin-bottom: 6px;">Confess</h4>
             <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.5; margin: 0;">Confessing faith in Jesus Christ as Lord before others (Romans 10:9-10, Matthew 10:32).</p>
@@ -151,7 +156,7 @@
         </div>
         <!-- Step 5 -->
         <div style="background-color: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--border-radius-md); padding: 24px; display: flex; gap: 16px; align-items: flex-start;">
-          <div style="background-color: var(--color-accent-light); color: var(--color-accent); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0;">5</div>
+          <div style="background-color: var(--color-accent-light); color: var(--color-accent-text); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0;">5</div>
           <div>
             <h4 style="font-size: 1.1rem; margin-bottom: 6px;">Be Baptized</h4>
             <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.5; margin: 0;">Being immersed in water for the remission of sins and entry into the body of Christ (Acts 2:38, Mark 16:16).</p>
@@ -159,7 +164,7 @@
         </div>
         <!-- Step 6 -->
         <div style="background-color: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--border-radius-md); padding: 24px; display: flex; gap: 16px; align-items: flex-start;">
-          <div style="background-color: var(--color-accent-light); color: var(--color-accent); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0;">6</div>
+          <div style="background-color: var(--color-accent-light); color: var(--color-accent-text); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0;">6</div>
           <div>
             <h4 style="font-size: 1.1rem; margin-bottom: 6px;">Be Faithful</h4>
             <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.5; margin: 0;">Living a dedicated Christian life obedient to God's word until death (Revelation 2:10).</p>
@@ -178,29 +183,29 @@
         <p style="max-width: 600px; margin: 0 auto; color: var(--text-secondary);">Whether you want to study the scriptures, worship with us, or join our community prayer, we welcome you to our weekly assemblies.</p>
       </div>
 
-      <div class="grid grid-3" style="margin-top: 40px; align-items: stretch; gap: 24px;">
+      <div class="grid grid-3" style="margin-top: 28px; align-items: stretch; gap: 24px;">
         <!-- Sunday Worship Tile -->
         <div style="background-color: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: var(--border-radius-md); padding: 24px; border-top: 4px solid var(--color-accent); display: flex; flex-direction: column; gap: 16px; box-shadow: var(--shadow-sm);">
           <h3 style="font-size: 1.25rem; margin-bottom: 0; color: var(--text-primary);">Sunday Worship</h3>
           <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; font-size: 0.95rem;">
             <li style="padding-bottom: 8px; border-bottom: 1px solid var(--border-color);">
-              <span style="display: block; font-weight: 700; color: var(--color-accent);">5:00 AM – 6:00 AM</span>
+              <span style="display: block; font-weight: 700; color: var(--color-accent-text);">5:00 AM – 6:00 AM</span>
               <span style="color: var(--text-primary);">English Worship</span>
             </li>
             <li style="padding-bottom: 8px; border-bottom: 1px solid var(--border-color);">
-              <span style="display: block; font-weight: 700; color: var(--color-accent);">8:00 AM – 9:30 AM</span>
+              <span style="display: block; font-weight: 700; color: var(--color-accent-text);">8:00 AM – 9:30 AM</span>
               <span style="color: var(--text-primary);">Tamil Worship</span>
             </li>
             <li style="padding-bottom: 8px; border-bottom: 1px solid var(--border-color);">
-              <span style="display: block; font-weight: 700; color: var(--color-accent);">10:00 AM – 11:30 AM</span>
+              <span style="display: block; font-weight: 700; color: var(--color-accent-text);">10:00 AM – 11:30 AM</span>
               <span style="color: var(--text-primary);">Mizo Worship</span>
             </li>
             <li style="padding-bottom: 8px; border-bottom: 1px solid var(--border-color);">
-              <span style="display: block; font-weight: 700; color: var(--color-accent);">10:30 AM – 12:00 PM</span>
+              <span style="display: block; font-weight: 700; color: var(--color-accent-text);">10:30 AM – 12:00 PM</span>
               <span style="color: var(--text-primary);">Telugu Worship</span>
             </li>
             <li>
-              <span style="display: block; font-weight: 700; color: var(--color-accent);">6:00 PM – 7:30 PM</span>
+              <span style="display: block; font-weight: 700; color: var(--color-accent-text);">6:00 PM – 7:30 PM</span>
               <span style="color: var(--text-primary);">English Worship (with Tamil translation)</span>
             </li>
           </ul>
@@ -210,7 +215,7 @@
         <div style="background-color: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: var(--border-radius-md); padding: 24px; border-top: 4px solid var(--color-accent); display: flex; flex-direction: column; gap: 16px; box-shadow: var(--shadow-sm);">
           <h3 style="font-size: 1.25rem; margin-bottom: 0; color: var(--text-primary);">Wednesday Bible Class</h3>
           <div style="padding-bottom: 8px; border-bottom: 1px solid var(--border-color);">
-            <span style="display: block; font-weight: 700; color: var(--color-accent); font-size: 1.1rem; margin-bottom: 4px;">6:30 PM – 7:30 PM</span>
+            <span style="display: block; font-weight: 700; color: var(--color-accent-text); font-size: 1.1rem; margin-bottom: 4px;">6:30 PM – 7:30 PM</span>
             <span style="color: var(--text-primary); font-size: 0.95rem;">Weekly Bible Study & Prayer</span>
           </div>
           <p style="font-size: 0.9rem; line-height: 1.6; color: var(--text-secondary); margin: 0;">Gathering in-person for singing, structured scripture study, and congregational prayers.</p>
@@ -220,7 +225,7 @@
         <div style="background-color: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: var(--border-radius-md); padding: 24px; border-top: 4px solid var(--color-accent); display: flex; flex-direction: column; gap: 16px; box-shadow: var(--shadow-sm);">
           <h3 style="font-size: 1.25rem; margin-bottom: 0; color: var(--text-primary);">Friday Women's Prayer Meeting</h3>
           <div style="padding-bottom: 8px; border-bottom: 1px solid var(--border-color);">
-            <span style="display: block; font-weight: 700; color: var(--color-accent); font-size: 1.1rem; margin-bottom: 4px;">10:00 AM – 12:00 PM</span>
+            <span style="display: block; font-weight: 700; color: var(--color-accent-text); font-size: 1.1rem; margin-bottom: 4px;">10:00 AM – 12:00 PM</span>
             <span style="color: var(--text-primary); font-size: 0.95rem;">Weekly Sisters' Prayer & Fellowship</span>
           </div>
           <p style="font-size: 0.9rem; line-height: 1.6; color: var(--text-secondary); margin: 0;">A dedicated gathering for spiritual encouragement, scripture readings, testimonies, and prayer support among sisters.</p>
@@ -232,7 +237,7 @@
   <!-- BIBLICAL PATTERN SECTION (Added below timings) -->
   <section class="section section-secondary" id="biblical-pattern" style="border-top: 1px solid var(--border-color);">
     <div class="container">
-      <div class="section-title-wrapper text-center" style="margin-bottom: 48px;">
+      <div class="section-title-wrapper text-center" style="margin-bottom: 32px;">
         <span class="badge">OUR IDENTITY</span>
         <h2>Understanding the New Testament Model</h2>
         <p style="max-width: 600px; margin: 0 auto; color: var(--text-secondary);">Here are scriptural principles that distinguish the churches of Christ in identity, names, and practice.</p>
@@ -441,7 +446,7 @@
   </script>
 
 
-  <script src="js/main.js?v=3.1"></script>
+  <script src="js/main.js?v=3.2"></script>
 
     </div> <!-- End page-wrapper -->
 
