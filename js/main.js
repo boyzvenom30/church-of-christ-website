@@ -3567,7 +3567,7 @@ function initSongbook() {
         const prefixText = currentTamilSubpart === 'script' ? 'பாடல் #' : 'Song #';
 
         row.innerHTML = `
-          <span style="font-weight: 700; color: var(--color-accent); margin-right: 12px;">
+          <span style="font-weight: 700; color: var(--color-accent-text); margin-right: 12px;">
             <span class="song-prefix-text">${prefixText}</span>${song.id}
           </span>
           <span>${cleanTitle}</span>
@@ -3599,7 +3599,7 @@ function initSongbook() {
   // Helper function to handle language selection and UI updates
   function selectLanguage(lang, resetSubpart = false) {
     if (languageTabsWrapper) {
-      languageTabsWrapper.style.display = 'none';
+      languageTabsWrapper.style.display = '';
     }
 
     if (headingElement) {
@@ -3706,12 +3706,11 @@ function initSongbook() {
     }
     selectLanguage(langParam, false);
   } else {
-    // Initial state on page load (if no param): hide subparts, search box, and list
-    const searchWrapper = searchInput.closest('.search-box-wrapper');
-    subpartToggleWrapper.style.display = 'none';
-    if (searchWrapper) searchWrapper.style.display = 'none';
-    songListElement.style.display = 'none';
-    songListElement.innerHTML = '';
+    // Default to Tamil Songs immediately so mobile/desktop visitors never see an empty box
+    if (searchParam) {
+      searchInput.value = decodeURIComponent(searchParam);
+    }
+    selectLanguage('tamil', false);
   }
 }
 
