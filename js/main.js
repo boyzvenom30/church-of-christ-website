@@ -20,6 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initYouTubeFeeds();
   initGallery();
   initMobileBottomNav();
+  initBackgroundAnimation();
 });
 
 /* ==========================================
@@ -4544,4 +4545,73 @@ function initMobileBottomNav() {
       /* no-op */
     }
   }
+}
+
+/* ==========================================
+   BACKGROUND ANIMATION LAYER (OPTION 2: SCROLL-REACTIVE SUNBURST)
+   ========================================== */
+function initBackgroundAnimation() {
+  const pageWrapper = document.querySelector('.page-wrapper');
+  if (!pageWrapper || document.querySelector('.bg-ambient-layer')) return;
+
+  const layer = document.createElement('div');
+  layer.className = 'bg-ambient-layer';
+  layer.setAttribute('aria-hidden', 'true');
+  layer.innerHTML = `
+    <div class="bg-sunburst-anchor">
+      <span class="bg-sunburst-rays"></span>
+      <span class="bg-sunburst-core"></span>
+    </div>
+  `;
+  pageWrapper.prepend(layer);
+
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const anchor = layer.querySelector('.bg-sunburst-anchor');
+  if (!anchor) return;
+
+  let targetY = window.scrollY || 0;
+  let currentY = targetY;
+  let velocity = 0;
+  let rafId = null;
+
+  const updateFrame = () => {
+    const prevY = currentY;
+    currentY += (targetY - currentY) * 0.085;
+    const delta = currentY - prevY;
+    velocity = velocity * 0.85 + Math.min(Math.abs(delta) * 0.02, 0.18) * 0.15;
+
+    const maxScroll = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
+    const progress = Math.min(Math.max(currentY / maxScroll, 0), 1);
+
+    const isMobile = window.innerWidth <= 768;
+    const shiftX = isMobile ? Math.sin(progress * Math.PI) * 18 : -progress * Math.min(window.innerWidth * 0.24, 280);
+    const shiftY = progress * Math.min(window.innerHeight * 0.22, 160);
+    const rot = progress * 75;
+    const scale = 1 + Math.sin(progress * Math.PI) * 0.18 + velocity * 0.35;
+    const opacity = Math.min(0.86 + velocity * 0.65, 1);
+
+    anchor.style.setProperty('--sb-x', `${shiftX.toFixed(2)}px`);
+    anchor.style.setProperty('--sb-y', `${shiftY.toFixed(2)}px`);
+    anchor.style.setProperty('--sb-rot', `${rot.toFixed(2)}deg`);
+    anchor.style.setProperty('--sb-scale', `${scale.toFixed(4)}`);
+    anchor.style.setProperty('--sb-opacity', `${opacity.toFixed(3)}`);
+
+    if (Math.abs(targetY - currentY) > 0.25 || velocity > 0.002) {
+      rafId = requestAnimationFrame(updateFrame);
+    } else {
+      rafId = null;
+    }
+  };
+
+  const scheduleFrame = () => {
+    targetY = window.scrollY || 0;
+    if (!rafId) {
+      rafId = requestAnimationFrame(updateFrame);
+    }
+  };
+
+  window.addEventListener('scroll', scheduleFrame, { passive: true });
+  window.addEventListener('resize', scheduleFrame, { passive: true });
+  updateFrame();
 }

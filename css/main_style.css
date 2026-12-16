@@ -3467,4 +3467,134 @@ li:hover > .truth-check-icon {
   .footer-contact-icon-wrapper {
     transition: none !important;
   }
+
+  .bg-sunburst-rays,
+  .bg-sunburst-core,
+  .bg-sunburst-anchor {
+    animation: none !important;
+    transform: none !important;
+  }
+}
+
+/* ==========================================
+   BACKGROUND ANIMATION - OPTION 2: SCROLL-REACTIVE SACRED SUNBURST
+   ========================================== */
+.page-wrapper {
+  position: relative;
+}
+
+.hero > .container,
+.section > .container,
+.sermon-spotlight-section > .container,
+.login-section > .login-card,
+.footer > .container {
+  position: relative;
+  z-index: 2;
+}
+
+.bg-ambient-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.bg-sunburst-anchor {
+  position: absolute;
+  top: 28%;
+  left: 72%;
+  width: 0;
+  height: 0;
+  will-change: transform, opacity;
+  transform: translate3d(var(--sb-x, 0px), var(--sb-y, 0px), 0)
+    rotate(var(--sb-rot, 0deg))
+    scale(var(--sb-scale, 1));
+  opacity: var(--sb-opacity, 0.92);
+}
+
+.bg-sunburst-rays {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 165vmax;
+  height: 165vmax;
+  transform: translate(-50%, -50%);
+  background: repeating-conic-gradient(
+    from 0deg,
+    rgba(217, 155, 67, 0.16) 0deg 6deg,
+    transparent 6deg 18deg,
+    rgba(196, 154, 98, 0.11) 18deg 24deg,
+    transparent 24deg 36deg
+  );
+  -webkit-mask-image: radial-gradient(circle at center, rgba(0, 0, 0, 0.96) 8%, rgba(0, 0, 0, 0.58) 40%, transparent 72%);
+  mask-image: radial-gradient(circle at center, rgba(0, 0, 0, 0.96) 8%, rgba(0, 0, 0, 0.58) 40%, transparent 72%);
+  filter: blur(2px);
+  will-change: transform;
+  animation: bgSunburstSpin 70s linear infinite;
+}
+
+.bg-sunburst-core {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 68vmax;
+  height: 68vmax;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 244, 214, 0.48) 0%,
+    rgba(235, 185, 110, 0.22) 36%,
+    transparent 70%
+  );
+  filter: blur(36px);
+  will-change: transform, opacity;
+  animation: bgSunburstBreathe 12s ease-in-out infinite;
+}
+
+:root.dark-theme .bg-sunburst-rays {
+  background: repeating-conic-gradient(
+    from 0deg,
+    rgba(226, 187, 138, 0.12) 0deg 6deg,
+    transparent 6deg 18deg,
+    rgba(255, 245, 214, 0.07) 18deg 24deg,
+    transparent 24deg 36deg
+  );
+}
+
+:root.dark-theme .bg-sunburst-core {
+  background: radial-gradient(
+    circle,
+    rgba(255, 245, 214, 0.16) 0%,
+    rgba(226, 187, 138, 0.09) 38%,
+    transparent 70%
+  );
+}
+
+@media (max-width: 768px) {
+  .bg-sunburst-anchor {
+    top: 30%;
+    left: 50%;
+  }
+}
+
+@keyframes bgSunburstSpin {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@keyframes bgSunburstBreathe {
+  0%, 100% {
+    transform: translate(-50%, -50%) scale(0.94);
+    opacity: 0.78;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.08);
+    opacity: 1;
+  }
 }
