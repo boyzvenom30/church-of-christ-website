@@ -4163,7 +4163,7 @@ function initSongbook() {
 
       tile.innerHTML = `
         <div class="song-tile-left">
-          <span class="song-tile-num">#${song.id}</span>
+          <span class="song-tile-num">${song.id}</span>
           <span class="song-tile-title">${escapeHTML(cleanTitle)}</span>
         </div>
         <span class="song-tile-arrow" aria-hidden="true">&rsaquo;</span>
@@ -4176,7 +4176,8 @@ function initSongbook() {
   // Helper function to handle language selection and UI updates
   function selectLanguage(lang, resetSubpart = false, resetRange = false) {
     if (languageTabsWrapper) {
-      languageTabsWrapper.style.display = '';
+      const explicitLang = new URLSearchParams(window.location.search).get('lang');
+      languageTabsWrapper.style.display = (explicitLang === 'tamil' || explicitLang === 'english') ? 'none' : '';
     }
 
     if (headingElement) {
