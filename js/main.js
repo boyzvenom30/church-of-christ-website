@@ -3481,28 +3481,577 @@ const SONGBOOK_DATA = {
   },
   "english": [
     {
-      "id": 294,
-      "title": "294. Ka damlai nun dawn changin",
-      "lyrics": "1.Ka damlai nun dawn changin\nHreawm leh phurrit phurin\nHun leh Ni ten min herliam puri leh thin\nMahse Lalpa tan tawka\nA rawngbawlna hlen zel hi\nHarsa tiin ka lo zam leh mai thin\n\nMinten min chhiar, min thlir renge\nKa awmdan zawng zawng min hai lo\nKrista nunmawi leh chanchin tha\nKei mah ah hian hmuh an chak thin\n\n2.Suala hliam hnu kei ngei hian\nThlarau thianghlim chu hnarin\nLal Krista chu ka rum nawn tir fo thin\nAw ka chak lo zia hriain\nA hmel minhmuh tir leh thin\nA hmangaih aw kalo hre thar leh thin\n\n3.Krista duh zawng hre tur leh\nKhawngaihna a khat zel hi\nKei saruak bawlh hlawh hian a thei silo\nI duh zawng min zir tir la\nKrista rilru keimah a lantir rawh\n\n4.Krista riru put zel a\nAduh zawngte zir zel hi\nRingtute awmdan tur alo ni si\nmah ni pawh inphat vek a\nTlachham tana nun pek hi\nKrista duhzawng chu ani zawk si a"
+      "id": 1,
+      "title": "1. Precious Memories",
+      "lyrics": "1. Precious mem-'ries, unseen angels,\nSent from somewhere to my soul;\nHow they linger, ever near me,\nAnd the sacred past unfold.\n\nChorus:\nPrecious mem-'ries, how they linger,\nHow they ever flood my soul;\nIn the stillness of the midnight,\nPrecious sacred scenes unfold.\n\n2. Precious father, loving mother,\nFly across the lonely years;\nAnd old home scenes of my childhood,\nIn fond memory appear.\n\nChorus:\nPrecious mem-'ries, how they linger,\nHow they ever flood my soul;\nIn the stillness of the midnight,\nPrecious sacred scenes unfold.\n\n3. As I travel on life's pathway,\nKnow not what the years may hold;\nAs I ponder, hope grows fonder,\nPrecious mem-'ries flood my soul.\n\nChorus:\nPrecious mem-'ries, how they linger,\nHow they ever flood my soul;\nIn the stillness of the midnight,\nPrecious sacred scenes unfold."
     },
     {
-      "id": 295,
-      "title": "295. Lal Lenna Zion Khawpui",
-      "lyrics": "(Mizo Song)\n\n1.Lal lenna Zion khawpui tual nuam\nka thlir a mawi ropui mange\nVan mite'n chhunleh zanchawl lovin\nZion hlamawi ropui an sa\n\nLawng chawlhna, Chunglam Jerusalem\nLal hung chung Beramno engah chuan\nA thianghlime, a thianghlim e ti in\nZion hlamawi ropui an sa\n\n2.A ta ka ni, Van lal ta ka ni\nMuangin a hnenath ka chawlta\nKa thuam pawh van Lalthuam a ni a\nZion khawpui kan ram ani\n\n3.A mawi mange lal lenna Zion\nA laiah nunna tui a luang\nNi tla seng lo beramno lenna\nZion khawpui kan ram ani"
+      "id": 2,
+      "title": "2. O Thou Fount of Every Blessing",
+      "lyrics": "1. O Thou Fount of ev-'ry blessing,\nTune my heart to sing Thy grace;\nStreams of mercy, never ceasing,\nCall for songs of loudest praise;\nTeach me ever to adore Thee;\nMay I still Thy goodness prove,\nWhile the hope of endless glory\nFills my heart with joy and love.\n\n2. Here I raise my Ebenezer:\nHither by Thy help I've come;\nAnd I hope by Thy good pleasure\nSafely to arrive at home;\nJesus sought me when a stranger,\nWand'ring from the fold of God;\nHe to rescue me from danger\nInterposed His precious blood.\n\n3. O to grace how great a debtor\nDaily I'm constrained to be!\nLet Thy goodness like a fetter\nBind my wand-'ring heart to Thee;\nNever let me wander from Thee,\nNever leave the God I love;\nHere's my heart, O take and seal it,\nSeal it for Thy courts above."
     },
     {
-      "id": 344,
-      "title": "344. Yes I Know",
-      "lyrics": "Come, ye sinners, lost and hopeless\nJesus' blood can make you free ;\nFor He saved the lost and lonely\nWhen He saved a wretch like me\n\nRefrain:\n\nAnd I know, yes I know\nJesus' blood can make the vilest sinner clean\nAnd I know, yes I know\nJesus' blood can make the vilest sinner clean\n\nTo the faint He giveth power\nThrough the mountains makes a way ;\nFindeth water in the desert\nTurns the night to golden day\nIn temptation He is near thee\nHolds the pow'rs of hell at bay;\nGuides you to the path of safety\nGives you grace for every day\n\nHe will keep three while the ages\nRoll throughout eternity ;\nThough earth hinders and hell rages\nAll must work for good to thee"
+      "id": 3,
+      "title": "3. O Worship the King",
+      "lyrics": "1. O worship the King, all glorious above,\nAnd gratefully sing His wonderful love;\nOur Shield and Defender, the Ancient of Days,\nPavilioned in splendor and girded with praise.\n\n2. Thy bountiful care, what tongue can recite?\nIt breathes in the air, it shines in the light;\nIt streams from the hills, it descends to the plain,\nAnd sweetly distills in the dew and the rain.\n\n3. Frail children of dust, and feeble as frail,\nIn Thee do we trust, nor find Thee to fail;\nThy mercies, how tender! how firm to the end!\nOur Maker, Defender, Redeemer, and Friend!"
+    },
+    {
+      "id": 4,
+      "title": "4. Amazing Grace",
+      "lyrics": "1. Amazing grace! how sweet the sound!\nThat saved a wretch like me!\nI once was lost, but now am found;\nWas blind, but now I see.\n\n2. 'Twas grace that taught my heart to fear,\nAnd grace my fears relieved.\nHow precious did that grace appear\nThe hour I first believed!\n\n3. Thru many dangers, toils, and snares\nI have already come.\n'Tis grace hath bro't me safe thus far,\nAnd grace will lead me home.\n\n4. When we've been there ten thousand years,\nBright shining as the sun,\nWe've no less days to sing God's praise\nThan when we first begun."
+    },
+    {
+      "id": 5,
+      "title": "5. Rock of Ages",
+      "lyrics": "1. Rock of Ages, cleft for me,\nLet me hide myself in Thee;\nLet the water and the blood,\nFrom the riven side which flowed,\nBe of sin the double cure,\nCleanse me from its guilt and pow'r.\n\n2. Not the labor of my hands\nCan fulfill the law's demands;\nCould my zeal no respite know,\nCould my tears forever flow,\nAll for sin could not atone,\nThou must save and Thou alone.\n\n3. Nothing in my hand I bring:\nSimply to Thy cross I cling;\nNaked, come to Thee for dress;\nHelpless, look to Thee for grace;\nVile, I to the fountain fly:\nWash me, Savior, or I die."
+    },
+    {
+      "id": 6,
+      "title": "6. A Wonderful Savior",
+      "lyrics": "1. A wonderful Savior is Jesus my Lord,\nA wonderful Savior to me;\nHe hideth my soul in the cleft of the rock,\nWhere rivers of pleasure I see.\n\nChorus:\nHe hideth my soul in the cleft of the rock\nThat shadows a dry, thirsty land;\nHe hideth my life in the depths of His love,\nAnd covers me there with His hand,\nAnd covers me there with His hand.\n\n2. A wonderful Savior is Jesus my Lord,\nHe taketh my burden away;\nHe holdeth me up, and I shall not be moved,\nHe giveth me strength as my day.\n\nChorus:\nHe hideth my soul in the cleft of the rock\nThat shadows a dry, thirsty land;\nHe hideth my life in the depths of His love,\nAnd covers me there with His hand,\nAnd covers me there with His hand.\n\n3. With numberless blessings each moment He crowns,\nAnd filled with His fullness divine,\nI sing in my rapture, O glory to God\nFor such a Redeemer as mine!\n\nChorus:\nHe hideth my soul in the cleft of the rock\nThat shadows a dry, thirsty land;\nHe hideth my life in the depths of His love,\nAnd covers me there with His hand,\nAnd covers me there with His hand.\n\n4. When clothed in His brightness, transported I rise\nTo meet Him in clouds of the sky,\nHis perfect salvation, His wonderful love,\nI'll shout with the millions on high.\n\nChorus:\nHe hideth my soul in the cleft of the rock\nThat shadows a dry, thirsty land;\nHe hideth my life in the depths of His love,\nAnd covers me there with His hand,\nAnd covers me there with His hand."
+    },
+    {
+      "id": 7,
+      "title": "7. Be Not Dismayed Whate'er Betide",
+      "lyrics": "1. Be not dismayed whate'er betide,\nGod will take care of you;\nBeneath His wings of love abide,\nGod will take care of you.\n\nChorus:\nGod will take care of you,\nThru ev-'ry day, O'er all the way;\nHe will take care of you,\nGod will take care of you.\n\n2. Thru days of toil when heart doth fail\nGod will take care of you;\nWhen dangers fierce your path assail,\nGod will take care of you.\n\nChorus:\nGod will take care of you,\nThru ev-'ry day, O'er all the way;\nHe will take care of you,\nGod will take care of you.\n\n3. All you may need He will provide,\nGod will take care of you;\nNothing you ask will be denied,\nGod will take care of you.\n\nChorus:\nGod will take care of you,\nThru ev-'ry day, O'er all the way;\nHe will take care of you,\nGod will take care of you.\n\n4. No matter what may be the test,\nGod will take care of you;\nLean, weary one, upon His breast,\nGod will take care of you.\n\nChorus:\nGod will take care of you,\nThru ev-'ry day, O'er all the way;\nHe will take care of you,\nGod will take care of you."
+    },
+    {
+      "id": 8,
+      "title": "8. Blessed Assurance",
+      "lyrics": "1. Blessed assurance, Jesus is mine!\nO what a foretaste of glory divine!\nHeir of salvation, purchase of God,\nBorn of His Spirit, washed in His blood.\n\nChorus:\nThis is my story, this is my song,\nPraising my Savior all the day long;\nThis is my story, this is my song,\nPraising my Savior all the day long.\n\n2. Perfect submission, perfect delight,\nVisions of rapture now burst on my sight;\nAngels descending bring from above\nEchoes of mercy, whispers of love.\n\nChorus:\nThis is my story, this is my song,\nPraising my Savior all the day long;\nThis is my story, this is my song,\nPraising my Savior all the day long.\n\n3. Perfect submission, all is at rest;\nI in my Savior am happy and blest;\nWatching and waiting, looking above,\nFilled with His goodness, lost in His love.\n\nChorus:\nThis is my story, this is my song,\nPraising my Savior all the day long;\nThis is my story, this is my song,\nPraising my Savior all the day long."
+    },
+    {
+      "id": 9,
+      "title": "9. Earth Holds No Treasures",
+      "lyrics": "1. Earth holds no treasures but perish with using,\nHowever precious they be;\nYet there's a country to which I am going:\nHeaven holds all to me.\n\nChorus:\nHeaven holds all to me,\nBrighter its glory will be;\nJoy without measure will be my treasure:\nHeaven holds all to me.\n\n2. Out on the hills of that wonderful country,\nHappy, contented and free,\nLoved ones are waiting and watching my coming\nHeaven holds all to me.\n\nChorus:\nHeaven holds all to me,\nBrighter its glory will be;\nJoy without measure will be my treasure:\nHeaven holds all to me.\n\n3. Why should I long for the world with its sorrows,\nWhen in that home o'er the sea,\nMillions are singing the wonderful story?\nHeaven holds all to me.\n\nChorus:\nHeaven holds all to me,\nBrighter its glory will be;\nJoy without measure will be my treasure:\nHeaven holds all to me."
+    },
+    {
+      "id": 10,
+      "title": "10. Bringing in the Sheaves",
+      "lyrics": "1. Sowing in the morning, sowing seeds of kindness,\nSowing in the noontide and the dewy eves;\nWaiting for the harvest and the time of reaping,\nWe shall come rejoicing, bringing in the sheaves.\n\nChorus:\nBringing in the sheaves, bringing in the sheaves,\nWe shall come rejoicing, bringing in the sheaves;\nBringing in the sheaves, bringing in the sheaves,\nWe shall come rejoicing, bringing in the sheaves.\n\n2. Sowing in the sunshine, sowing in the shadows,\nFearing neither clouds nor winter's chilling breeze;\nBy and by the harvest, and the labor ended,\nWe shall come rejoicing, bringing in the sheaves.\n\nChorus:\nBringing in the sheaves, bringing in the sheaves,\nWe shall come rejoicing, bringing in the sheaves;\nBringing in the sheaves, bringing in the sheaves,\nWe shall come rejoicing, bringing in the sheaves.\n\n3. Go then even weeping, sowing for the Master,\nTho' the loss sustained our spirit often grieves;\nWhen our weeping's over, He will bid us welcome,\nWe shall come rejoicing, bringing in the sheaves.\n\nChorus:\nBringing in the sheaves, bringing in the sheaves,\nWe shall come rejoicing, bringing in the sheaves;\nBringing in the sheaves, bringing in the sheaves,\nWe shall come rejoicing, bringing in the sheaves."
+    },
+    {
+      "id": 11,
+      "title": "11. Higher Ground",
+      "lyrics": "1. I'm pressing on the upward way,\nNew heights I'm gaining ev'ry day;\nStill praying as I onward bound,\n\"Lord, plant my feet on higher ground.\"\n\nChorus:\nLord, lift me up and let me stand,\nBy faith, on heaven's tableland,\nA higher plane than I have found;\nLord, plant my feet on higher ground.\n\n2. My heart has no desire to stay\nWhere doubts arise and fears dismay;\nTho' some may dwell where these abound,\nMy pray'r, my aim is higher ground.\n\nChorus:\nLord, lift me up and let me stand,\nBy faith, on heaven's tableland,\nA higher plane than I have found;\nLord, plant my feet on higher ground.\n\n3. I want to live above the world,\nTho' Satan's darts at me are hurled;\nFor faith has caught the joyful sound,\nThe song of saints on higher ground.\n\nChorus:\nLord, lift me up and let me stand,\nBy faith, on heaven's tableland,\nA higher plane than I have found;\nLord, plant my feet on higher ground.\n\n4. I want to scale the utmost height,\nAnd catch a gleam of glory bright;\nBut still I'll pray till heav'n I've found,\n\"Lord, lead me on to higher ground.\"\n\nChorus:\nLord, lift me up and let me stand,\nBy faith, on heaven's tableland,\nA higher plane than I have found;\nLord, plant my feet on higher ground."
+    },
+    {
+      "id": 12,
+      "title": "12. God Holds the Future in His Hands",
+      "lyrics": "1. Dread not the things that are ahead,\nThe burdens great, the sinking sands,\nThe thorns that o'er the path are spread,\nGod holds the future in His hands.\n\nChorus:\nGod holds the future in His hands,\nAnd ev'ry heart He understands;\nOn Him depend; He is your Friend;\nHe holds the future in His hands.\n\n2. We only know not what tomorrow hides,\nOf sun or storm, of good or ill;\nWe only know His dear hand guides,\nAnd He will be our Father still.\n\nChorus:\nGod holds the future in His hands,\nAnd ev'ry heart He understands;\nOn Him depend; He is your Friend;\nHe holds the future in His hands.\n\n3. His hand created earth and sky,\nThe zephyrs and the storms that rage,\nAnd years to come and years gone by\nTo Him are but an open page.\n\nChorus:\nGod holds the future in His hands,\nAnd ev'ry heart He understands;\nOn Him depend; He is your Friend;\nHe holds the future in His hands.\n\n4. Live close to Him and trust His love,\nAssured that while on earth we roam,\nWhate'er may come, He bends above\nTo guide His children safely home.\n\nChorus:\nGod holds the future in His hands,\nAnd ev'ry heart He understands;\nOn Him depend; He is your Friend;\nHe holds the future in His hands."
+    },
+    {
+      "id": 13,
+      "title": "13. Guide Me, Oh Thou Great Jehovah",
+      "lyrics": "1. Guide me, O Thou great Jehovah,\nPilgrim thru this barren land;\nI am weak, but Thou art mighty,\nHold me with Thy pow'rful hand;\nBread of heaven, Feed me till I want no more:\nBread of heaven, Feed me till I want no more.\n\n2. Open now the crystal fountain,\nWhence the healing waters flow;\nLet the fiery, cloudy pillar,\nLead me all my journey thru;\nStrong Deliv'rer, Be Thou still my strength and shield:\nStrong Deliv'rer, Be Thou still my strength and shield.\n\n3. When I tread the verge of Jordan,\nBid my anxious fears subside;\nBear me thru the swelling current,\nLand me safe on Canaan's side;\nSongs of praises I will ever give to Thee;\nSongs of praises I will ever give to Thee."
+    },
+    {
+      "id": 14,
+      "title": "14. God Be With You",
+      "lyrics": "1. God be with you till we meet again;\nBy His counsels guide, uphold you,\nWith His sheep securely fold you;\nGod be with you till we meet again.\n\nChorus:\nTill we meet, till we meet,\nTill we meet at Jesus' feet;\nTill we meet, till we meet,\nGod be with you till we meet again.\n\n2. God be with you till we meet again;\n'Neath His wings protecting hide you,\nDaily manna still provide you;\nGod be with you till we meet again.\n\nChorus:\nTill we meet, till we meet,\nTill we meet at Jesus' feet;\nTill we meet, till we meet,\nGod be with you till we meet again.\n\n3. God be with you till we meet again;\nWhen life's perils thick confound you,\nPut His arms unfailing 'round you;\nGod be with you till we meet again.\n\nChorus:\nTill we meet, till we meet,\nTill we meet at Jesus' feet;\nTill we meet, till we meet,\nGod be with you till we meet again.\n\n4. God be with you till we meet again;\nKeep love's banner floating o'er you,\nSmite death's threat'ning wave before you;\nGod be with you till we meet again.\n\nChorus:\nTill we meet, till we meet,\nTill we meet at Jesus' feet;\nTill we meet, till we meet,\nGod be with you till we meet again."
+    },
+    {
+      "id": 15,
+      "title": "15. Have Thine Own Way",
+      "lyrics": "1. Have Thine own way, Lord! Have Thine own way!\nThou art the Potter; I am the clay.\nMold me and make me After Thy will,\nWhile I am waiting, Yielded and still.\n\n2. Have Thine own way, Lord! Have Thine own way!\nSearch me and try me, Master, today!\nWhiter than snow, Lord, Wash me just now,\nAs in Thy presence Humble I bow.\n\n3. Have Thine own way, Lord! Have Thine own way!\nHold o'er my being Absolute sway!\nFill with Thy spirit Till all shall see\nChrist only, always, Living in me!"
+    },
+    {
+      "id": 16,
+      "title": "16. Heavenly Sunlight",
+      "lyrics": "1. Walking in sunlight, all of my journey;\nOver the mountains, thru the deep vale;\nJesus has said, \"I'll never forsake thee,\"\nPromise divine that never can fail.\n\nChorus:\nHeavenly sunlight, heavenly sunlight,\nFlooding my soul with glory divine;\nHallelujah! I am rejoicing,\nSinging His praises, Jesus is mine.\n\n2. Shadows around me, shadows above me,\nNever conceal my Savior and Guide;\nHe is the light, in Him is no darkness,\nEver I'm walking close to His side.\n\nChorus:\nHeavenly sunlight, heavenly sunlight,\nFlooding my soul with glory divine;\nHallelujah! I am rejoicing,\nSinging His praises, Jesus is mine.\n\n3. In the bright sunlight, ever rejoicing,\nPressing my way to mansions above;\nSinging His praises, gladly I'm walking,\nWalking in sunlight, sunlight of love.\n\nChorus:\nHeavenly sunlight, heavenly sunlight,\nFlooding my soul with glory divine;\nHallelujah! I am rejoicing,\nSinging His praises, Jesus is mine."
+    },
+    {
+      "id": 17,
+      "title": "17. Beulah Land",
+      "lyrics": "1. I've reached the land of love divine\nAnd all its riches freely mine;\nHere shines undimmed one blissful day,\nFor all my night has passed away.\n\nChorus:\nO Beulah Land, sweet Beulah Land,\nAs on thy highest mount I stand,\nI look away across the sea,\nWhere mansions are prepared for me,\nAnd view the shining glory shore,\nMy heav'n, my home for evermore!\n\n2. My Savior comes and walks with me,\nAnd sweet communion here have we;\nHe gently leads me by His hand,\nFor this is heaven's borderland.\n\nChorus:\nO Beulah Land, sweet Beulah Land,\nAs on thy highest mount I stand,\nI look away across the sea,\nWhere mansions are prepared for me,\nAnd view the shining glory shore,\nMy heav'n, my home for evermore!\n\n3. A sweet perfume upon the breeze\nIs borne from ever-vernal trees,\nAnd flow'rs that, never fading, grow\nWhere streams of life for ever flow.\n\nChorus:\nO Beulah Land, sweet Beulah Land,\nAs on thy highest mount I stand,\nI look away across the sea,\nWhere mansions are prepared for me,\nAnd view the shining glory shore,\nMy heav'n, my home for evermore!\n\n4. The zephyrs seem to float to me,\nSweet sounds of heaven's melody,\nAs angels with the white-robed throng\nJoin in the sweet Redemption song.\n\nChorus:\nO Beulah Land, sweet Beulah Land,\nAs on thy highest mount I stand,\nI look away across the sea,\nWhere mansions are prepared for me,\nAnd view the shining glory shore,\nMy heav'n, my home for evermore!"
+    },
+    {
+      "id": 18,
+      "title": "18. I Am Thine O Lord",
+      "lyrics": "1. I am Thine, O Lord, I have heard Thy voice,\nAnd it told Thy love to me;\nBut I long to rise in the arms of faith,\nAnd be closer drawn to Thee.\n\nRefrain:\nDraw me nearer, nearer, blessed Lord,\nTo the cross where Thou hast died;\nDraw me nearer, nearer, nearer, blessed Lord,\nTo Thy precious bleeding side.\n\n2. Consecrate me now to Thy service, Lord,\nBy the pow'r of grace divine;\nLet my soul look up with a steadfast hope,\nAnd my will be lost in Thine.\n\nRefrain:\nDraw me nearer, nearer, blessed Lord,\nTo the cross where Thou hast died;\nDraw me nearer, nearer, nearer, blessed Lord,\nTo Thy precious bleeding side.\n\n3. O the pure delight of a single hour\nThat before Thy throne I spend,\nWhen I kneel in prayer, and with Thee, my God,\nI commune as friend with friend.\n\nRefrain:\nDraw me nearer, nearer, blessed Lord,\nTo the cross where Thou hast died;\nDraw me nearer, nearer, nearer, blessed Lord,\nTo Thy precious bleeding side.\n\n4. There are depths of love that I cannot know\nTill I cross the narrow sea;\nThere are heights of joy that I may not reach\nTill I rest in peace with Thee.\n\nRefrain:\nDraw me nearer, nearer, blessed Lord,\nTo the cross where Thou hast died;\nDraw me nearer, nearer, nearer, blessed Lord,\nTo Thy precious bleeding side."
+    },
+    {
+      "id": 19,
+      "title": "19. How Beautiful Heaven Must Be",
+      "lyrics": "1. We read of a place that's called heaven,\nIt's made for the pure and the free;\nThese truths in God's word He has given,\nHow beautiful heaven must be.\n\nChorus:\nHow beautiful heaven must be,\nSweet home of the happy and free;\nFair haven of rest for the weary,\nHow beautiful heaven must be.\n\n2. In heaven, no drooping, nor pining,\nNo wishing for elsewhere to be,\nGod's light is forever there shining,\nHow beautiful heaven must be.\n\nChorus:\nHow beautiful heaven must be,\nSweet home of the happy and free;\nFair haven of rest for the weary,\nHow beautiful heaven must be.\n\n3. Pure waters of life there are flowing,\nAnd all who will drink may be free;\nRare jewels of splendor are glowing,\nHow beautiful heaven must be.\n\nChorus:\nHow beautiful heaven must be,\nSweet home of the happy and free;\nFair haven of rest for the weary,\nHow beautiful heaven must be."
+    },
+    {
+      "id": 20,
+      "title": "20. I Have Heard of a Land",
+      "lyrics": "1. I have heard of a land on the far away strand,\n'Tis a beautiful home of the soul;\nBuilt by Jesus on high, where we never shall die,\n'Tis a land where we never grow old.\n\nRefrain:\nNever grow old, never grow old,\nIn a land where we'll never grow old;\nNever grow old, never grow old,\nIn a land where we'll never grow old.\n\n2. In that beautiful home where we'll nevermore roam,\nWe shall be in the sweet by and by;\nHappy praise to the King tho' eternity sing,\n'Tis a land where we never shall die.\n\nRefrain:\nNever grow old, never grow old,\nIn a land where we'll never grow old;\nNever grow old, never grow old,\nIn a land where we'll never grow old.\n\n3. When our work here is done and the life-crown is won,\nAnd our troubles and trials are o'er;\nAll our sorrow will end, and our voices will blend,\nWith the loved ones who've gone on before.\n\nRefrain:\nNever grow old, never grow old,\nIn a land where we'll never grow old;\nNever grow old, never grow old,\nIn a land where we'll never grow old."
+    },
+    {
+      "id": 21,
+      "title": "21. I Know That My Redeemer Lives",
+      "lyrics": "1. I know (I know) that my Redeemer lives,\nAnd ever prays (and ever prays) for me;\nI know (I know) eternal life He gives,\nFrom sin and sorrow free.\n\nChorus:\nI know, I know that my Redeemer lives,\nI know, I know eternal life He gives;\nI know, I know that my Redeemer lives.\n\n2. He wills (He wills) that I should holy be,\nIn word, in tho't, (in word, in tho't,) in deed;\nThen I (then I) His holy face may see,\nWhen from this earth-life freed.\n\nChorus:\nI know, I know that my Redeemer lives,\nI know, I know eternal life He gives;\nI know, I know that my Redeemer lives.\n\n3. I know (I know) that unto sinful men\nHis saving grace (His saving grace) is nigh;\nI know (I know) that He will come again\nTo take me home on high.\n\nChorus:\nI know, I know that my Redeemer lives,\nI know, I know eternal life He gives;\nI know, I know that my Redeemer lives.\n\n4. I know (I know) that over yonder stands\nA place prepared (a place prepared) for me;\nA home, (a home,) a house not made with hands,\nMost wonderful to see.\n\nChorus:\nI know, I know that my Redeemer lives,\nI know, I know eternal life He gives;\nI know, I know that my Redeemer lives."
+    },
+    {
+      "id": 22,
+      "title": "22. I Love to Tell the Story",
+      "lyrics": "1. I love to tell the story\nOf unseen things above,\nOf Jesus and His glory,\nOf Jesus and His love;\nI love to tell the story\nBecause I know 'tis true;\nIt satisfies my longings\nAs nothing else can do.\n\nChorus:\nI love to tell the story!\n'Twill be my theme in glory\nTo tell the old, old story\nOf Jesus and His love.\n\n2. I love to tell the story:\nMore wonderful it seems\nThan all the golden fancies\nOf all my golden dreams;\nI love to tell the story:\nIt did so much for me;\nAnd that is just the reason\nI tell it now to thee.\n\nChorus:\nI love to tell the story!\n'Twill be my theme in glory\nTo tell the old, old story\nOf Jesus and His love.\n\n3. I love to tell the story:\n'Tis pleasant to repeat\nWhat seems, each time I tell it,\nMore wonderfully sweet;\nI love to tell the story,\nFor some have never heard\nThe message of salvation\nFrom God's own holy word.\n\nChorus:\nI love to tell the story!\n'Twill be my theme in glory\nTo tell the old, old story\nOf Jesus and His love.\n\n4. I love to tell the story,\nFor those who know it best\nSeem hungering and thirsting\nTo hear it like the rest;\nAnd when, in scenes of glory,\nI sing the new, new song,\n'Twill be the old, old story\nThat I have loved so long.\n\nChorus:\nI love to tell the story!\n'Twill be my theme in glory\nTo tell the old, old story\nOf Jesus and His love."
+    },
+    {
+      "id": 23,
+      "title": "23. I Must Tell Jesus",
+      "lyrics": "1. I must tell Jesus all of my trials;\nI can not bear these burdens alone;\nIn my distress He kindly will help me;\nHe ever loves and cares for His own.\n\nChorus:\nI must tell Jesus! I must tell Jesus!\nI can not bear my burdens alone;\nI must tell Jesus! I must tell Jesus!\nJesus can help me, Jesus alone.\n\n2. I must tell Jesus all of my troubles;\nHe is a kind, compassionate Friend;\nIf I but ask Him, He will deliver,\nMake of my troubles quickly an end.\n\nChorus:\nI must tell Jesus! I must tell Jesus!\nI can not bear my burdens alone;\nI must tell Jesus! I must tell Jesus!\nJesus can help me, Jesus alone.\n\n3. Tempted and tried I need a great Savior,\nOne who can help my burdens to bear;\nI must tell Jesus, I must tell Jesus;\nHe all my cares and sorrows will share.\n\nChorus:\nI must tell Jesus! I must tell Jesus!\nI can not bear my burdens alone;\nI must tell Jesus! I must tell Jesus!\nJesus can help me, Jesus alone.\n\n4. O how the world to evil allures me!\nO how my heart is tempted to sin!\nI must tell Jesus, and He will help me\nOver the world the vict'ry to win.\n\nChorus:\nI must tell Jesus! I must tell Jesus!\nI can not bear my burdens alone;\nI must tell Jesus! I must tell Jesus!\nJesus can help me, Jesus alone."
+    },
+    {
+      "id": 24,
+      "title": "24. Beautiful",
+      "lyrics": "1. Beautiful robes so white,\nBeautiful land of light,\nBeautiful home so bright,\nWhere there shall come no night;\nBeautiful crown I'll wear,\nShining and bright o'er there\nYonder in mansions fair,\nGather us there.\n\nChorus:\nBeautiful robes, Beautiful land,\nBeautiful home, Beautiful band,\nBeautiful crown, Shining so fair,\nBeautiful mansion bright, Gather us there.\n\n2. Beautiful tho't to me,\nWe shall forever be\nThine in eternity,\nWhen from this world we're free;\nFree from its toil and care,\nHeavenly joys to share,\nLet me cross over there;\nThis is my pray'r.\n\nChorus:\nBeautiful robes, Beautiful land,\nBeautiful home, Beautiful band,\nBeautiful crown, Shining so fair,\nBeautiful mansion bright, Gather us there.\n\n3. Beautiful things on high,\nOver in yonder sky,\nThus I shall leave this shore,\nCounting my treasures o'er;\nWhere we shall never die,\nCarry me by and by,\nNever to sorrow more,\nHeavenly store.\n\nChorus:\nBeautiful robes, Beautiful land,\nBeautiful home, Beautiful band,\nBeautiful crown, Shining so fair,\nBeautiful mansion bright, Gather us there."
+    },
+    {
+      "id": 25,
+      "title": "25. I Need Thee Every Hour",
+      "lyrics": "1. I need Thee ev-'ry hour,\nMost gracious Lord;\nNo tender voice like Thine\nCan peace afford.\n\nChorus:\nI need Thee, O I need Thee;\nEv-'ry hour I need Thee!\nO bless me now, my Savior:\nI come to Thee!\n\n2. I need Thee ev-'ry hour:\nStay Thou near by;\nTemptations lose their pow'r\nWhen Thou art nigh.\n\nChorus:\nI need Thee, O I need Thee;\nEv-'ry hour I need Thee!\nO bless me now, my Savior:\nI come to Thee!\n\n3. I need Thee ev-'ry hour,\nIn joy or pain;\nCome quickly and abide,\nOr life is vain.\n\nChorus:\nI need Thee, O I need Thee;\nEv-'ry hour I need Thee!\nO bless me now, my Savior:\nI come to Thee!\n\n4. I need Thee ev-'ry hour,\nMost Holy One;\nO make me Thine indeed,\nThou blessed Son!\n\nChorus:\nI need Thee, O I need Thee;\nEv-'ry hour I need Thee!\nO bless me now, my Savior:\nI come to Thee!"
+    },
+    {
+      "id": 26,
+      "title": "26. I Stand Amazed",
+      "lyrics": "1. I stand amazed in the presence\nOf Jesus the Nazarene,\nAnd wonder how He could love me,\nA sinner condemned, unclean.\n\nChorus:\nHow marvelous! how wonderful!\nAnd my song shall ever be:\nHow marvelous! how wonderful!\nIs my Savior's love for me!\n\n2. For me it was in the garden\nHe prayed, \"Not my will, but Thine;\"\nHe had no tears for His own griefs,\nBut sweat-drops of blood for mine.\n\nChorus:\nHow marvelous! how wonderful!\nAnd my song shall ever be:\nHow marvelous! how wonderful!\nIs my Savior's love for me!\n\n3. In pity angels beheld Him,\nAnd came from the world of light\nTo comfort Him in the sorrows\nHe bore for my soul that night.\n\nChorus:\nHow marvelous! how wonderful!\nAnd my song shall ever be:\nHow marvelous! how wonderful!\nIs my Savior's love for me!\n\n4. He took my sins and my sorrows,\nHe made them His very own;\nHe bore the burden to Calv'ry,\nAnd suffered, and died alone.\n\nChorus:\nHow marvelous! how wonderful!\nAnd my song shall ever be:\nHow marvelous! how wonderful!\nIs my Savior's love for me!\n\n5. When with the ransomed in glory\nHis face I at last shall see,\n'Twill be my joy thru the ages\nTo sing of His love for me.\n\nChorus:\nHow marvelous! how wonderful!\nAnd my song shall ever be:\nHow marvelous! how wonderful!\nIs my Savior's love for me!"
+    },
+    {
+      "id": 27,
+      "title": "27. Low in the Grave He Lay",
+      "lyrics": "1. Low in the grave He lay\nJesus, my Savior!\nWaiting the coming day\nJesus, my Lord!\n\nChorus:\nUp from the grave He arose\nWith a mighty triumph o'er His foes;\nHe arose a Victor from the dark domain,\nAnd He lives forever with His saints to reign:\nHe arose! He arose!\nHallelujah! Christ arose!\n\n2. Vainly they watch His bed\nJesus, my Savior!\nVainly they seal the dead\nJesus, my Lord!\n\nChorus:\nUp from the grave He arose\nWith a mighty triumph o'er His foes;\nHe arose a Victor from the dark domain,\nAnd He lives forever with His saints to reign:\nHe arose! He arose!\nHallelujah! Christ arose!\n\n3. Death cannot keep his prey\nJesus, my Savior!\nHe tore the bars away\nJesus, my Lord!\n\nChorus:\nUp from the grave He arose\nWith a mighty triumph o'er His foes;\nHe arose a Victor from the dark domain,\nAnd He lives forever with His saints to reign:\nHe arose! He arose!\nHallelujah! Christ arose!"
+    },
+    {
+      "id": 28,
+      "title": "28. I Will Sing the Wondrous Story",
+      "lyrics": "1. I will sing the wondrous story\nOf the Christ who died for me,\nHow He left His home in glory\nFor the cross of Calvary.\n\nChorus:\nYes, I'll sing the wondrous story\nOf the Christ who died for me,\nSing it with the saints in glory,\nGathered by the crystal sea.\n\n2. I was lost, but Jesus found me,\nFound the sheep that went astray,\nThrew His loving arms around me,\nDrew me back into His way.\n\nChorus:\nYes, I'll sing the wondrous story\nOf the Christ who died for me,\nSing it with the saints in glory,\nGathered by the crystal sea.\n\n3. I was bruised, but Jesus healed me;\nFaint was I from many a fall;\nSight was gone, and fears possessed me,\nBut He freed me from them all.\n\nChorus:\nYes, I'll sing the wondrous story\nOf the Christ who died for me,\nSing it with the saints in glory,\nGathered by the crystal sea.\n\n4. He will keep me till the river\nRolls its waters at my feet;\nThen He'll bear me safely over,\nWhere the loved ones I shall meet.\n\nChorus:\nYes, I'll sing the wondrous story\nOf the Christ who died for me,\nSing it with the saints in glory,\nGathered by the crystal sea."
+    },
+    {
+      "id": 29,
+      "title": "29. Hold to God's Unchanging Hand",
+      "lyrics": "1. Time is filled with swift transition—\nNaught of earth unmoved can stand—\nBuild your hopes on things eternal,\nHold to God's unchanging hand.\n\nChorus:\nHold to God's unchanging hand!\nHold to God's unchanging hand!\nBuild your hopes on things eternal,\nHold to God's unchanging hand.\n\n2. Trust in Him who will not leave you,\nWhatsoever years may bring,\nIf by earthly friends forsaken,\nStill more closely to Him cling.\n\nChorus:\nHold to God's unchanging hand!\nHold to God's unchanging hand!\nBuild your hopes on things eternal,\nHold to God's unchanging hand.\n\n3. When your journey is completed,\nIf to God you have been true,\nFair and bright the home in glory\nYour enraptured soul will view.\n\nChorus:\nHold to God's unchanging hand!\nHold to God's unchanging hand!\nBuild your hopes on things eternal,\nHold to God's unchanging hand."
+    },
+    {
+      "id": 30,
+      "title": "30. In the Land of Fadeless Day",
+      "lyrics": "1. In the land of fadeless day\nLies the city foursquare;\nIt shall never pass away,\nAnd there is no night there.\n\nChorus:\nGod shall wipe away all tears;\nThere's no death, no pain, nor fears;\nAnd they count not time by years,\nFor there is no night there.\n\n2. All the gates of pearl are made\nIn the city foursquare;\nAll the streets with gold are laid,\nAnd there is no night there.\n\nChorus:\nGod shall wipe away all tears;\nThere's no death, no pain, nor fears;\nAnd they count not time by years,\nFor there is no night there.\n\n3. And the gates shall never close\nTo the city foursquare;\nThere life's crystal river flows,\nAnd there is no night there.\n\nChorus:\nGod shall wipe away all tears;\nThere's no death, no pain, nor fears;\nAnd they count not time by years,\nFor there is no night there.\n\n4. There they need no sunshine bright,\nIn the city foursquare;\nFor the Lamb is all the light,\nAnd there is no night there.\n\nChorus:\nGod shall wipe away all tears;\nThere's no death, no pain, nor fears;\nAnd they count not time by years,\nFor there is no night there."
+    },
+    {
+      "id": 31,
+      "title": "31. It May Be at Morn",
+      "lyrics": "1. It may be at morn, when the day is awaking,\nWhen sunlight thru darkness and shadow is breaking,\nThat Jesus will come in the fullness of glory,\nTo receive from the world His own.\n\nChorus:\nO Lord Jesus, how long, how long\nEre we shout the glad song, Christ returneth!\nHallelujah! hallelujah! Amen,\nHallelujah! Amen.\n\n2. It may be at midday, it may be at twilight,\nIt may be, perchance, that the blackness of midnight\nWill burst into light in the blaze of His glory,\nWhen Jesus receives His own.\n\nChorus:\nO Lord Jesus, how long, how long\nEre we shout the glad song, Christ returneth!\nHallelujah! hallelujah! Amen,\nHallelujah! Amen.\n\n3. While hosts cry Hosanna, from heaven descending,\nWith glorified saints and the angels attending,\nWith grace on His brow, like a halo of glory,\nWill Jesus receive His own.\n\nChorus:\nO Lord Jesus, how long, how long\nEre we shout the glad song, Christ returneth!\nHallelujah! hallelujah! Amen,\nHallelujah! Amen.\n\n4. O joy! O delight! should we go without dying,\nNo sickness, no sadness, no dread and no crying,\nCaught up thru the clouds with our Lord into glory,\nWhen Jesus receives His own.\n\nChorus:\nO Lord Jesus, how long, how long\nEre we shout the glad song, Christ returneth!\nHallelujah! hallelujah! Amen,\nHallelujah! Amen."
+    },
+    {
+      "id": 32,
+      "title": "32. Jesus Is Tenderly Calling",
+      "lyrics": "1. Jesus is tenderly calling thee home,\nCalling today, calling today;\nWhy from the sunshine of love wilt thou roam\nFarther and farther away?\n\nChorus:\nCalling today!\nCalling today!\nJesus is calling,\nIs tenderly calling today.\n\n2. Jesus is calling the weary to rest,\nCalling today, calling today;\nBring Him thy burden and thou shalt be blest;\nHe will not turn thee away:\n\nChorus:\nCalling today!\nCalling today!\nJesus is calling,\nIs tenderly calling today.\n\n3. Jesus is waiting, O come to Him now,\nWaiting today, waiting today;\nCome with thy sins, at His feet lowly bow:\nCome, and no longer delay:\n\nChorus:\nCalling today!\nCalling today!\nJesus is calling,\nIs tenderly calling today.\n\n4. Jesus is pleading, O list to His voice:\nHear Him today, hear Him today;\nThey who believe on His name shall rejoice;\nQuickly arise and away:\n\nChorus:\nCalling today!\nCalling today!\nJesus is calling,\nIs tenderly calling today."
+    },
+    {
+      "id": 33,
+      "title": "33. It Is Well With My Soul",
+      "lyrics": "1. When peace like a river attendeth my way,\nWhen sorrows like sea-billows roll;\nWhatever my lot, Thou hast taught me to say,\n\"It is well, it is well with my soul.\"\n\nChorus:\nIt is well with my soul,\nIt is well, it is well with my soul.\n\n2. My sin—O the bliss of this glorious tho't—\nMy sin, not in part but the whole,\nIs nailed to the cross and I bear it no more:\nPraise the Lord, praise the Lord, O my soul!\n\nChorus:\nIt is well with my soul,\nIt is well, it is well with my soul.\n\n3. And, Lord, haste the day when the faith shall be sight,\nThe clouds be rolled back as a scroll,\nThe trump shall resound and the Lord shall descend,\n\"Even so\"—it is well with my soul.\n\nChorus:\nIt is well with my soul,\nIt is well, it is well with my soul."
+    },
+    {
+      "id": 34,
+      "title": "34. Hallelujah We Shall Rise",
+      "lyrics": "1. In the resurrection morning,\nWhen the trump of God shall sound,\nWe shall rise, we shall rise!\nThen the saints will come rejoicing,\nAnd no tears will e'er be found,\nWe shall rise, we shall rise,\nIn that morning we shall rise.\n\nChorus:\nWe shall rise! (Hallelujah!) we shall rise!\nAmen! We shall rise! (Hallelujah!)\nIn the resurrection morning,\nWhen death's prison bars are broken,\nWe shall rise, (Hallelujah!) we shall rise,\nIn that morning we shall rise.\n\n2. In the resurrection morning,\nWhat a meeting it will be,\nWe shall rise, we shall rise!\nWhen our fathers and our mothers,\nAnd our loved ones we shall see,\nWe shall rise, we shall rise,\nIn that morning we shall rise.\n\nChorus:\nWe shall rise! (Hallelujah!) we shall rise!\nAmen! We shall rise! (Hallelujah!)\nIn the resurrection morning,\nWhen death's prison bars are broken,\nWe shall rise, (Hallelujah!) we shall rise,\nIn that morning we shall rise.\n\n3. In the resurrection morning,\nBlessed tho't it is to me,\nWe shall rise, we shall rise!\nI shall see my blessed Savior,\nWho so freely died for me,\nWe shall rise, we shall rise,\nIn that morning we shall rise.\n\nChorus:\nWe shall rise! (Hallelujah!) we shall rise!\nAmen! We shall rise! (Hallelujah!)\nIn the resurrection morning,\nWhen death's prison bars are broken,\nWe shall rise, (Hallelujah!) we shall rise,\nIn that morning we shall rise.\n\n4. In the resurrection morning,\nWe shall meet Him in the air,\nWe shall rise, we shall rise!\nAnd be carried up to glory,\nTo our home so bright and fair,\nWe shall rise, we shall rise,\nIn that morning we shall rise.\n\nChorus:\nWe shall rise! (Hallelujah!) we shall rise!\nAmen! We shall rise! (Hallelujah!)\nIn the resurrection morning,\nWhen death's prison bars are broken,\nWe shall rise, (Hallelujah!) we shall rise,\nIn that morning we shall rise."
+    },
+    {
+      "id": 35,
+      "title": "35. Jesus, Keep Me Near the Cross",
+      "lyrics": "1. Jesus, keep me near the cross:\nThere a precious fountain,\nFree to all, a healing stream,\nFlows from Calv'ry's mountain.\n\nChorus:\nIn the cross, in the cross,\nBe my glory ever,\nTill my raptured soul shall find\nRest beyond the river.\n\n2. Near the cross, a trembling soul,\nLove and mercy found me;\nThere the Bright and Morning Star\nSheds its beams around me.\n\nChorus:\nIn the cross, in the cross,\nBe my glory ever,\nTill my raptured soul shall find\nRest beyond the river.\n\n3. Near the cross! O Lamb of God,\nBring its scenes before me;\nHelp me walk from day to day\nWith its shadow o'er me.\n\nChorus:\nIn the cross, in the cross,\nBe my glory ever,\nTill my raptured soul shall find\nRest beyond the river."
+    },
+    {
+      "id": 36,
+      "title": "36. Beneath the Cross of Jesus",
+      "lyrics": "1. Beneath the cross of Jesus I fain would take my stand,\nThe shadow of a mighty rock Within a weary land,\nA home within the wilderness, A rest upon the way,\nFrom the burning of the noontide heat, And the burden of the day.\n\n2. O safe and happy shelter, O refuge tried and sweet,\nO trysting-place where heaven's love and heaven's justice meet!\nAs to the holy patriarch That wondrous dream was giv'n,\nSo seems my Savior's cross to me, A ladder up to heav'n.\n\n3. Upon that cross, of Jesus, Mine eye at times can see\nThe very dying form of One Who suffered there for me;\nAnd from my smitten heart, with tears Two wonders I confess:\nThe wonders of His glorious love, And my own worthlessness.\n\n4. I take, O cross, thy shadow For my abiding place;\nI ask no other sunshine than The sunshine of His face;\nContent to let the world go by, To know no gain nor loss,\nMy sinful self my only shame, My glory all the cross!"
+    },
+    {
+      "id": 37,
+      "title": "37. Love Lifted Me",
+      "lyrics": "1. I was sinking deep in sin, Far from the peaceful shore,\nVery deeply stained within, Sinking to rise no more;\nBut the Master of the sea Heard my despairing cry,\nFrom the waters lifted me Now safe am I.\n\nChorus:\nLove lifted me! (even me!)\nLove lifted me! (even me!)\nWhen nothing else could help, Love lifted me.\nLove lifted me! (even me!)\nLove lifted me! (even me!)\nWhen nothing else could help, Love lifted me.\n\n2. All my heart to Him I give, Ever to Him I'll cling,\nIn His blessed presence live, Ever His praises sing.\nLove so mighty and so true Merits my soul's best songs;\nFaithful, loving service, too, To Him belongs.\n\nChorus:\nLove lifted me! (even me!)\nLove lifted me! (even me!)\nWhen nothing else could help, Love lifted me.\nLove lifted me! (even me!)\nLove lifted me! (even me!)\nWhen nothing else could help, Love lifted me.\n\n3. Souls in danger, look above, Jesus completely saves;\nHe will lift you by His love Out of the angry waves.\nHe's the Master of the sea, Billows His will obey;\nHe your Savior wants to be Be saved today.\n\nChorus:\nLove lifted me! (even me!)\nLove lifted me! (even me!)\nWhen nothing else could help, Love lifted me.\nLove lifted me! (even me!)\nLove lifted me! (even me!)\nWhen nothing else could help, Love lifted me."
+    },
+    {
+      "id": 38,
+      "title": "38. A Beautiful Life",
+      "lyrics": "1. Each day I'll do a golden deed,\nBy helping those who are in need;\nMy life on earth is but a span,\nAnd so I'll do the best I can, the best I can.\n\nChorus:\nLife's evening sun is sinking low,\nA few more days and I must go,\nTo meet the deeds that I have done\nWhere there will be no setting sun.\n\n2. To be a child of God each day,\nMy light must shine along the way;\nI'll sing His praise While ages roll\nAnd strive to help some troubled soul, some troubled soul.\n\nChorus:\nLife's evening sun is sinking low,\nA few more days and I must go,\nTo meet the deeds that I have done\nWhere there will be no setting sun.\n\n3. The only life that will endure,\nIs one that's kind and good and pure;\nAnd so for God I'll take my stand,\nEach day I'll lend a helping hand, a helping hand.\n\nChorus:\nLife's evening sun is sinking low,\nA few more days and I must go,\nTo meet the deeds that I have done\nWhere there will be no setting sun.\n\n4. I'll help some one in time of need,\nAnd journey on with rapid speed;\nI'll help the sick and poor and weak,\nAnd words of kindness to them speak, kind words I'll speak.\n\nChorus:\nLife's evening sun is sinking low,\nA few more days and I must go,\nTo meet the deeds that I have done\nWhere there will be no setting sun.\n\n5. While going down life's weary road,\nI'll try to lift some trav'ler's load;\nI'll try to turn the night to day,\nMake flowers bloom along the way, the lonely way.\n\nChorus:\nLife's evening sun is sinking low,\nA few more days and I must go,\nTo meet the deeds that I have done\nWhere there will be no setting sun."
+    },
+    {
+      "id": 39,
+      "title": "39. Let the Lower Lights Be Burning",
+      "lyrics": "1. Brightly beams our Father's mercy\nFrom His lighthouse evermore,\nBut to us He gives the keeping\nOf the lights along the shore.\n\nChorus:\nLet the lower lights be burning,\nSend a gleam across the wave!\nSome poor fainting, struggling seaman\nYou may rescue, you may save.\n\n2. Dark the night of sin has settled,\nLoud the angry billows roar;\nEager eyes are watching, longing\nFor the lights along the shore.\n\nChorus:\nLet the lower lights be burning,\nSend a gleam across the wave!\nSome poor fainting, struggling seaman\nYou may rescue, you may save.\n\n3. Trim your feeble lamp, my brother!\nSome poor sailor, tempest-tossed,\nTrying now to make the harbor,\nIn the darkness may be lost.\n\nChorus:\nLet the lower lights be burning,\nSend a gleam across the wave!\nSome poor fainting, struggling seaman\nYou may rescue, you may save."
+    },
+    {
+      "id": 40,
+      "title": "40. O Why Not Tonight?",
+      "lyrics": "1. O do not let the word depart,\nAnd close thine eyes against the light;\nPoor sinner, harden not thy heart:\nBe saved, O tonight.\n\nChorus:\nO why not tonight?\nO why not tonight?\nWilt thou be saved?\nThen why not tonight?\n\n2. Tomorrow's sun may never rise\nTo bless my long-deluded sight;\nThis is the time, O then be wise:\nBe saved, O tonight.\n\nChorus:\nO why not tonight?\nO why not tonight?\nWilt thou be saved?\nThen why not tonight?\n\n3. Our God in pity lingers still,\nAnd wilt thou thus His love requite?\nRenounce at once thy stubborn will:\nBe saved, O tonight.\n\nChorus:\nO why not tonight?\nO why not tonight?\nWilt thou be saved?\nThen why not tonight?\n\n4. The world has nothing left to give,\nIt has no new, no pure delight;\nO try the life which Christians live:\nBe saved, O tonight.\n\nChorus:\nO why not tonight?\nO why not tonight?\nWilt thou be saved?\nThen why not tonight?\n\n5. Our blessed Lord refuses none\nWho would to Him their souls unite;\nBelieve, obey, the work is done:\nBe saved, O tonight.\n\nChorus:\nO why not tonight?\nO why not tonight?\nWilt thou be saved?\nThen why not tonight?"
+    },
+    {
+      "id": 41,
+      "title": "41. My Faith Looks Up to Thee",
+      "lyrics": "1. My faith looks up to Thee, Thou Lamb of Calvary, Savior divine:\nNow hear me while I pray;\nTake all my guilt away;\nO let me from this day Be wholly Thine.\n\n2. May Thy rich grace impart Strength to my fainting heart, My zeal inspire;\nAs Thou hast died for me,\nO may my love to Thee\nPure, warm and changeless be—A living fire.\n\n3. When life's dark maze I tread, And griefs around me spread, Be Thou my guide;\nBid darkness turn today,\nWipe sorrow's tears away,\nNor let me ever stray From Thee aside.\n\n4. When ends life's transient dream, When death's cold, sullen stream Shall o'er me roll,\nBlest Savior, then in love,\nFear and distrust remove;\nO bear me safe above, A ransomed soul."
+    },
+    {
+      "id": 42,
+      "title": "42. Must Jesus Bear the Cross Alone?",
+      "lyrics": "1. Must Jesus bear the cross alone,\nAnd all the world go free?\nNo, there's a cross for ev'ry one,\nAnd there's a cross for me.\n\n2. The consecrated cross I'll bear\nTill He shall set me free,\nAnd then go home my crown to wear,\nFor there's a crown for me.\n\n3. O precious cross! O glorious crown!\nO resurrection day!\nYe angels from the stars, come down\nAnd bear my soul away."
+    },
+    {
+      "id": 43,
+      "title": "43. O They Tell Me of a Home",
+      "lyrics": "1. O they tell me of a home far beyond the skies,\nO they tell me of a home far away;\nO they tell me of a home where no storm-clouds rise,\nO they tell me of an unclouded day.\n\nChorus:\nO the land of cloudless day,\nO the land of an unclouded sky;\nO they tell me of a home where no storm-clouds rise,\nO they tell me of an unclouded day.\n\n2. O they tell me of a home where my friends have gone,\nO they tell me of that land far away,\nWhere the tree of life in eternal bloom\nSheds its fragrance thru the unclouded day.\n\nChorus:\nO the land of cloudless day,\nO the land of an unclouded sky;\nO they tell me of a home where no storm-clouds rise,\nO they tell me of an unclouded day.\n\n3. O they tell me of a King in His beauty there,\nAnd they tell me that mine eyes shall behold\nWhere He sits on the throne that is whiter than snow,\nIn the city that is made of gold.\n\nChorus:\nO the land of cloudless day,\nO the land of an unclouded sky;\nO they tell me of a home where no storm-clouds rise,\nO they tell me of an unclouded day.\n\n4. O they tell me that He smiles on His children there,\nAnd His smile drives their sorrows away;\nAnd they tell me that no tears ever come again,\nIn that lovely land of unclouded day.\n\nChorus:\nO the land of cloudless day,\nO the land of an unclouded sky;\nO they tell me of a home where no storm-clouds rise,\nO they tell me of an unclouded day."
+    },
+    {
+      "id": 44,
+      "title": "44. Just As I Am",
+      "lyrics": "1. Just as I am! without one plea,\nBut that Thy blood was shed for me,\nAnd that Thou bidd'st me come to Thee,\nO Lamb of God, I come! I come!\n\n2. Just as I am! and waiting not\nTo rid my soul of one dark blot,\nTo Thee, whose blood can cleanse each spot,\nO Lamb of God, I come! I come!\n\n3. Just as I am! tho' tossed about\nWith many a conflict, many a doubt,\nWith fears within, and foes without,\nO Lamb of God, I come! I come!\n\n4. Just as I am! poor, wretched, blind\nSight, riches, healing of the mind,\nYea, all I need, in Thee to find,\nO Lamb of God, I come! I come!\n\n5. Just as I am! Thou wilt receive,\nWilt welcome, pardon, cleanse relieve;\nBecause Thy promise I believe,\nO Lamb of God, I come! I come!\n\n6. Just as I am! Thy love unknown\nHas broken ev'ry barrier down;\nNow to be Thine, yea, Thine alone,\nO Lamb of God, I come! I come!"
+    },
+    {
+      "id": 45,
+      "title": "45. On Jordan's Stormy Banks",
+      "lyrics": "1. On Jordan's stormy banks I stand,\nAnd cast a wishful eye\nTo Canaan's fair and happy land,\nWhere my possessions lie.\n\nChorus:\nWe will rest in the fair and happy land, by and by,\nJust across on the evergreen shore,\nSing the song of Moses and the Lamb, by and by,\nAnd dwell with Jesus evermore.\n\n2. O the transporting, rapturous scene\nThat rises to my sight!\nSweet fields, arrayed in living green,\nAnd rivers of delight.\n\nChorus:\nWe will rest in the fair and happy land, by and by,\nJust across on the evergreen shore,\nSing the song of Moses and the Lamb, by and by,\nAnd dwell with Jesus evermore.\n\n3. O'er all those wide-extended plains\nShines one eternal day;\nThere God, the Sun, forever reigns,\nAnd scatters night away.\n\nChorus:\nWe will rest in the fair and happy land, by and by,\nJust across on the evergreen shore,\nSing the song of Moses and the Lamb, by and by,\nAnd dwell with Jesus evermore.\n\n4. When shall I reach that happy place,\nAnd be forever blest?\nWhen shall I see my Father's face,\nAnd in His bosom rest?\n\nChorus:\nWe will rest in the fair and happy land, by and by,\nJust across on the evergreen shore,\nSing the song of Moses and the Lamb, by and by,\nAnd dwell with Jesus evermore.\n\n5. Filled with delight, my raptured soul\nWould here no longer stay;\nTho' Jordan's waves around me roll,\nFearless I'd launch away.\n\nChorus:\nWe will rest in the fair and happy land, by and by,\nJust across on the evergreen shore,\nSing the song of Moses and the Lamb, by and by,\nAnd dwell with Jesus evermore."
+    },
+    {
+      "id": 46,
+      "title": "46. Glory! Glory! Hallelujah!",
+      "lyrics": "1. Mine eyes have seen the glory of the coming of the Lord;\nHe is trampling out the vintage where the grapes of wrath are stored;\nHe hath loosed the fateful lightning of His terrible swift sword;\nHis truth is marching on.\nGlory! glory, hallelujah!\nGlory! glory, hallelujah!\nGlory! glory, hallelujah!\nHis truth is marching on.\n\n2. He has sounded forth the trumpet that shall never sound retreat;\nHe is sifting out the hearts of men before His judgment seat.\nO be swift, my soul, to answer Him! be jubilant, my feet!\nOur God is marching on.\nGlory! glory, hallelujah!\nGlory! glory, hallelujah!\nGlory! glory, hallelujah!\nOur God is marching on.\n\n3. In the beauty of the lilies Christ was born across the sea,\nWith a glory in His bosom that transfigures you and me;\nAs He died to make men holy, let us teach to make men free;\nWhile God is marching on.\nGlory! glory, hallelujah!\nGlory! glory, hallelujah!\nGlory! glory, hallelujah!\nWhile God is marching on."
+    },
+    {
+      "id": 47,
+      "title": "47. Seeking the Lost",
+      "lyrics": "1. Seeking the lost, yes, kindly entreating,\nWanderers on the mountain astray;\n\"Come unto me,\" His message repeating,\nWords of the Master speaking today.\n\nChorus:\nGoing afar upon the mountain,\nGoing afar upon the mountain,\nBringing the wand'rer back again, back again.\nInto the fold of my Redeemer,\nInto the fold of my Redeemer,\nJesus the Lamb for sinners slain, for sinners slain.\n\n2. Seeking the lost, and pointing to Jesus,\nSouls that are weak and hearts that are sore;\nLeading them forth in ways of salvation,\nShowing the path to life evermore.\n\nChorus:\nGoing afar upon the mountain,\nGoing afar upon the mountain,\nBringing the wand'rer back again, back again.\nInto the fold of my Redeemer,\nInto the fold of my Redeemer,\nJesus the Lamb for sinners slain, for sinners slain.\n\n3. Thus I would go on missions of mercy,\nFollowing Christ from day unto day,\nCheering the faint and raising the fallen,\nPointing the lost to Jesus, the Way.\n\nChorus:\nGoing afar upon the mountain,\nGoing afar upon the mountain,\nBringing the wand'rer back again, back again.\nInto the fold of my Redeemer,\nInto the fold of my Redeemer,\nJesus the Lamb for sinners slain, for sinners slain."
+    },
+    {
+      "id": 48,
+      "title": "48. Send the Light",
+      "lyrics": "1. There's a call comes ringing o'er the restless wave:\nSend the light! Send the light!\nSend the light! Send the light!\nThere are souls to rescue, there are souls to save:\n\nRefrain:\nSend the light! Send the light!\nSend the light! Send the light!\nSend the light! the blessed gospel light;\nLet it shine from shore to shore!\nSend the light! the blessed gospel light;\nLet it shine forevermore.\n\n2. We have heard the Macedonian call today:\nSend the light! Send the light!\nSend the light! Send the light!\nAnd a golden off'ring at the cross we lay:\n\nRefrain:\nSend the light! Send the light!\nSend the light! Send the light!\nSend the light! the blessed gospel light;\nLet it shine from shore to shore!\nSend the light! the blessed gospel light;\nLet it shine forevermore.\n\n3. Let us pray that grace may ev'rywhere abound:\nSend the light! Send the light!\nSend the light! Send the light!\nAnd a Christ-like spirit ev'rywhere be found:\n\nRefrain:\nSend the light! Send the light!\nSend the light! Send the light!\nSend the light! the blessed gospel light;\nLet it shine from shore to shore!\nSend the light! the blessed gospel light;\nLet it shine forevermore.\n\n4. Let us not grow weary in the work of love:\nSend the light! Send the light!\nSend the light! Send the light!\nLet us gather jewels for a crown above:\n\nRefrain:\nSend the light! Send the light!\nSend the light! Send the light!\nSend the light! the blessed gospel light;\nLet it shine from shore to shore!\nSend the light! the blessed gospel light;\nLet it shine forevermore."
+    },
+    {
+      "id": 49,
+      "title": "49. Softly and Tenderly",
+      "lyrics": "1. Softly and tenderly Jesus is calling,\nCalling for you and for me;\nSee, on the portal's He's waiting and watching,\nWatching for you and for me.\n\nChorus:\nCome home, come home,\nYe who are weary, come home;\nEarnestly, tenderly, Jesus is calling,\nCalling, O sinner, come home!\n\n2. Why should we tarry when Jesus is pleading,\nPleading for you and for me?\nWhy should we linger and heed not His mercies,\nMercies for you and for me.\n\nChorus:\nCome home, come home,\nYe who are weary, come home;\nEarnestly, tenderly, Jesus is calling,\nCalling, O sinner, come home!\n\n3. Time is now fleeting, the moments are passing,\nPassing from you and from me;\nShadows are gathering, death-beds are coming,\nComing for you and for me.\n\nChorus:\nCome home, come home,\nYe who are weary, come home;\nEarnestly, tenderly, Jesus is calling,\nCalling, O sinner, come home!\n\n4. Oh! for the wonderful love He has promised,\nPromised for you and for me;\nTho' we have sinned, He has mercy and pardon,\nPardon for you and for me.\n\nChorus:\nCome home, come home,\nYe who are weary, come home;\nEarnestly, tenderly, Jesus is calling,\nCalling, O sinner, come home!"
+    },
+    {
+      "id": 50,
+      "title": "50. Standing on the Promises",
+      "lyrics": "1. Standing on the promises of Christ my King,\nThru eternal ages let His praises ring;\nGlory in the highest, I will shout and sing,\nStanding on the promises of God.\n\nChorus:\nStanding, standing,\nStanding on the promises of God my Savior;\nStanding, standing,\nI'm standing on the promises of God.\n\n2. Standing on the promises that cannot fail,\nWhen the howling storms of doubt and fear assail,\nBy the living word of God I shall prevail,\nStanding on the promises of God.\n\nChorus:\nStanding, standing,\nStanding on the promises of God my Savior;\nStanding, standing,\nI'm standing on the promises of God.\n\n3. Standing on the promises of Christ the Lord,\nBound to Him eternally by love's strong cord,\nOvercoming daily with the Spirit's sword,\nStanding on the promises of God.\n\nChorus:\nStanding, standing,\nStanding on the promises of God my Savior;\nStanding, standing,\nI'm standing on the promises of God.\n\n4. Standing on the promises I cannot fall,\nList'ning ev'ry moment to the Spirit's call,\nResting in my Savior as my all in all,\nStanding on the promises of God.\n\nChorus:\nStanding, standing,\nStanding on the promises of God my Savior;\nStanding, standing,\nI'm standing on the promises of God."
+    },
+    {
+      "id": 51,
+      "title": "51. Sweet By and By",
+      "lyrics": "1. There's a land that is fairer than day,\nAnd by faith we can see it afar;\nFor the Father waits over the way,\nTo prepare us a dwelling place there.\n\nChorus:\nIn the sweet by and by,\nWe shall meet on that beautiful shore;\nIn the sweet by and by,\nWe shall meet on that beautiful shore.\n\n2. We shall sing on that beautiful shore\nThe melodious songs of the blest;\nAnd our spirits shall sorrow no more\nNot a sigh for the blessing of rest.\n\nChorus:\nIn the sweet by and by,\nWe shall meet on that beautiful shore;\nIn the sweet by and by,\nWe shall meet on that beautiful shore.\n\n3. To our bountiful Father above\nWe will offer our tribute of praise\nFor the glorious gift of His love,\nAnd the blessings that hallow our days.\n\nChorus:\nIn the sweet by and by,\nWe shall meet on that beautiful shore;\nIn the sweet by and by,\nWe shall meet on that beautiful shore."
+    },
+    {
+      "id": 52,
+      "title": "52. Tell Me the Old, Old Story",
+      "lyrics": "1. Tell me the old, old Story, Of unseen things above,\nOf Jesus and His glory, Of Jesus and His love;\nTell me the story simply, As to a little child,\nFor I am weak and weary, And helpless and defiled.\n\nChorus:\nTell me the old, old Story,\nTell me the old, old Story,\nTell me the old, old Story\nOf Jesus and His love.\n\n2. Tell me the story slowly, That I may take it in\nThat wonderful redemption, God's remedy for sin;\nTell me the story often, For I forget so soon:\nThe \"early dew\" of morning Has passed away at noon.\n\nChorus:\nTell me the old, old Story,\nTell me the old, old Story,\nTell me the old, old Story\nOf Jesus and His love.\n\n3. Tell me the story softly, With earnest tones and grave;\nRemember I'm the sinner Whom Jesus came to save;\nTell me the story always, If you would really be,\nIn any time of trouble, A comforter to me.\n\nChorus:\nTell me the old, old Story,\nTell me the old, old Story,\nTell me the old, old Story\nOf Jesus and His love."
+    },
+    {
+      "id": 53,
+      "title": "53. The Glory-Land Way",
+      "lyrics": "1. I'm in the way, the bright and shining way,\nI'm in the glory-land way;\nTelling the world that Jesus saves today,\nYes, I'm in the glory-land way.\n\nChorus:\nI'm in the glory-land way,\nI'm in the glory-land way;\nHeaven is nearer and the way groweth clearer,\nFor I'm in the glory-land way.\n\n2. List to the call, the gospel call today,\nGet in the glory-land way,\nWand'rers, come home, O hasten to obey,\nFor I'm in the glory-land way.\n\nChorus:\nI'm in the glory-land way,\nI'm in the glory-land way;\nHeaven is nearer and the way groweth clearer,\nFor I'm in the glory-land way.\n\n3. Onward I go, rejoicing in His love,\nI'm in the glory-land way,\nSoon I shall see Him in that home above,\nO I'm in the glory-land way.\n\nChorus:\nI'm in the glory-land way,\nI'm in the glory-land way;\nHeaven is nearer and the way groweth clearer,\nFor I'm in the glory-land way."
+    },
+    {
+      "id": 54,
+      "title": "54. The Lily of the Valley",
+      "lyrics": "1. I have found a friend in Jesus, He's ev'rything to me,\nHe's the fairest of ten thousand to my soul;\nThe Lily of the Valley, in Him alone I see\nAll I need to cleanse and make me fully whole.\nIn sorrow He's my comfort, in trouble He's my stay,\nHe tells me ev'ry care on Him to roll.\nHe's the Lily of the Valley, the Bright and Morning Star,\nHe's the fairest of ten thousand to my soul.\n\n2. O He all my griefs has taken, and all my sorrows borne;\nIn temptation He's my strong and mighty tow'r;\nI have all for Him forsaken, and all my idols torn\nFrom my heart, and now He keeps me by His pow'r.\nTho' all the world forsake me, and Satan tempt me sore,\nThru Jesus I shall safely reach the goal.\nHe's the Lily of the Valley, the Bright and Morning Star,\nHe's the fairest of ten thousand to my soul.\n\n3. He will never, never leave me, nor yet forsake me here,\nWhile I live by faith and do His blessed will;\nA wall of fire about me, I've nothing now to fear,\nWith His manna He my hungry soul shall fill.\nThen sweeping up to glory to see His blessed face,\nWhere rivers of delight shall ever roll.\nHe's the Lily of the Valley, the Bright and Morning Star,\nHe's the fairest of ten thousand to my soul."
+    },
+    {
+      "id": 55,
+      "title": "55. Nothing But the Blood",
+      "lyrics": "1. What can wash away my sin?\nNothing but the blood of Jesus;\nWhat can make me whole again?\nNothing but the blood of Jesus.\n\nChorus:\nO precious is the flow\nThat makes me white as snow;\nNo other fount I know,\nNothing but the blood of Jesus.\n\n2. For my pardon this I see—\nNothing but the blood of Jesus;\nFor my cleansing this my plea—\nNothing but the blood of Jesus.\n\nChorus:\nO precious is the flow\nThat makes me white as snow;\nNo other fount I know,\nNothing but the blood of Jesus.\n\n3. Nothing can for sin atone—\nNothing but the blood of Jesus;\nNaught of good that I have done—\nNothing but the blood of Jesus.\n\nChorus:\nO precious is the flow\nThat makes me white as snow;\nNo other fount I know,\nNothing but the blood of Jesus."
+    },
+    {
+      "id": 56,
+      "title": "56. The Lord's My Shepherd",
+      "lyrics": "1. The Lord's my Shepherd; I'll not want:\nHe makes me down to lie\nIn pastures green, He leadeth me\nIn pastures green, He leadeth me\nThe quiet waters by.\n\n2. My soul He doth restore again,\nAnd me to walk doth make\nWithin the paths of righteousness,\nWithin the paths of righteousness,\nE'en for His own name's sake.\n\n3. Yea, tho' I walk in death's dark vale,\nYet will I fear none ill;\nFor Thou art with me, and Thy rod,\nFor Thou art with me, and Thy rod\nAnd staff me comfort still.\n\n4. My table Thou hast furnished\nIn presence of my foes;\nMy head Thou dost with oil anoint,\nMy head Thou dost with oil anoint,\nAnd my cup overflows.\n\n5. Goodness and mercy all my life\nShall surely follow me;\nAnd in God's house for evermore,\nAnd in God's house for evermore,\nMy dwelling place shall be."
+    },
+    {
+      "id": 57,
+      "title": "57. O How I Love Jesus",
+      "lyrics": "1. There is a name I love to hear,\nI love to sing its worth;\nIt sounds like music in mine ear,\nThe sweetest name on earth.\n\nChorus:\nO how I love Jesus,\nO how I love Jesus,\nO how I love Jesus,\nBecause He first loved me.\n\n2. It tells me of a Savior's love,\nWho died to set me free;\nIt tells me of His precious blood,\nThe sinner's perfect plea.\n\nChorus:\nO how I love Jesus,\nO how I love Jesus,\nO how I love Jesus,\nBecause He first loved me.\n\n3. It tells of One whose loving heart\nCan feel my deepest woe;\nWho in each sorrow bears a part,\nThat none can bear below.\n\nChorus:\nO how I love Jesus,\nO how I love Jesus,\nO how I love Jesus,\nBecause He first loved me."
+    },
+    {
+      "id": 58,
+      "title": "58. The Old Rugged Cross",
+      "lyrics": "1. On a hill far away stood an old rugged cross,\nThe emblem of suff'ring and shame;\nAnd I love that old cross where the dearest and best\nFor a world of lost sinners was slain.\n\nChorus:\nSo I'll cherish the old rugged cross,\nTill my trophies at last I lay down;\nI will cling to the old rugged cross,\nAnd exchange it some day for a crown.\n\n2. O that old rugged cross, so despised by the world,\nHas a wondrous attraction for me;\nFor the dear Lamb of God left His glory above,\nTo bear it to dark Calvary.\n\nChorus:\nSo I'll cherish the old rugged cross,\nTill my trophies at last I lay down;\nI will cling to the old rugged cross,\nAnd exchange it some day for a crown.\n\n3. In that old rugged cross, stained with blood so divine,\nA wondrous beauty I see;\nFor 'twas on that old cross Jesus suffered and died,\nTo pardon and sanctify me.\n\nChorus:\nSo I'll cherish the old rugged cross,\nTill my trophies at last I lay down;\nI will cling to the old rugged cross,\nAnd exchange it some day for a crown.\n\n4. To the old rugged cross I will ever be true,\nIts shame and reproach gladly bear;\nThen He'll call me some day to my home far away,\nWhere His glory for ever I'll share.\n\nChorus:\nSo I'll cherish the old rugged cross,\nTill my trophies at last I lay down;\nI will cling to the old rugged cross,\nAnd exchange it some day for a crown."
+    },
+    {
+      "id": 59,
+      "title": "59. The Ninety and Nine",
+      "lyrics": "1. There were ninety and nine that safely lay\nIn the shelter of the fold,\nBut one was out on the hills away,\nFar off from the gates of gold;\nAway on the mountains wild and bare,\nAway from the tender Shepherd's care,\nAway from the tender Shepherd's care.\n\n2. Lord, Thou has here Thy ninety and nine\nAre they not enough for Thee?\nBut the shepherd made answer This of mine\nHas wandered away from me,\nAnd although the road be rough and steep,\nI go to the desert to find my sheep,\nI go to the desert to find my sheep.\n\n3. But none of the ransomed ever knew\nHow deep were the waters crossed\nNor how dark was the night that the Lord passed thru\nEre He found His sheep that was lost.\nFar out in the desert He heard its cry,\n'Twas sick and helpless and ready to die,\n'Twas sick and helpless and ready to die.\n\n4. Lord, whence are those blood-drops all the way\nThat marks out the mountain's track?\nThey were shed for one who had gone astray\nEre the shepherd could bring him back.\nLord whence are Thy hands so rent and torn?\nThey're pierced tonight by many a thorn,\nThey're pierced tonight by many a thorn.\n\n5. But all thru the mountains, thunder riv'n\nAnd up from the rocky steep,\nThere arose a glad cry to the gate of heav'n,\nRejoice I have found my sheep.\nAnd the angels echoed around the throne,\nRejoice for the Lord brings back His own,\nRejoice for the Lord brings back His own."
+    },
+    {
+      "id": 60,
+      "title": "60. The Pearly White City",
+      "lyrics": "1. There's a holy and beautiful city, Whose builder and ruler is God;\nJohn saw it descending from heaven, When Patmos, in exile, he trod;\nIts high, massive wall is of jasper, The city itself is pure gold;\nAnd when my frail tent here is folded, Mine eyes shall its glory behold.\n\nChorus:\nIn that bright city, pearly white city,\nI have a mansion, a robe, and a crown;\nNow I am watching, waiting and longing,\nFor the white city John saw coming down.\n\n2. No sin is allowed in that city, And nothing defiling nor mean;\nNo pain and no sickness can enter, No crape on the doorknob is seen;\nEarth's sorrows and cares are forgotten, No tempter is there to annoy;\nNo parting words ever are spoken, There's nothing to hurt and destroy.\n\nChorus:\nIn that bright city, pearly white city,\nI have a mansion, a robe, and a crown;\nNow I am watching, waiting and longing,\nFor the white city John saw coming down.\n\n3. No heartaches are known in that city, No tears ever moisten the eye;\nThere's no disappointment in heaven, No envy and strife in the sky;\nThe saints are all sanctified wholly, They live in sweet harmony there;\nMy heart is now set on that city, And some day its blessing I'll share.\n\nChorus:\nIn that bright city, pearly white city,\nI have a mansion, a robe, and a crown;\nNow I am watching, waiting and longing,\nFor the white city John saw coming down."
+    },
+    {
+      "id": 61,
+      "title": "61. Take My Life, and Let It Be",
+      "lyrics": "1. Take my life, and let it be\nConsecrated, Lord, to Thee;\nTake my hands, and let them move\nAt the impulse of Thy love.\n\nChorus:\nLord, I give my life to Thee,\nThine forevermore to be;\nLord, I give my life to Thee,\nThine forevermore to be.\n\n2. Take my will and make it Thine,\nIt shall be no longer mine;\nTake my heart, it is Thine own,\nIt shall be Thy royal throne.\n\nChorus:\nLord, I give my life to Thee,\nThine forevermore to be;\nLord, I give my life to Thee,\nThine forevermore to be.\n\n3. Take my love; my Lord, I pour\nAt Thy feet its treasure-store;\nTake myself, and I will be\nEver, only, all for Thee.\n\nChorus:\nLord, I give my life to Thee,\nThine forevermore to be;\nLord, I give my life to Thee,\nThine forevermore to be."
+    },
+    {
+      "id": 62,
+      "title": "62. There Is Power in the Blood",
+      "lyrics": "1. Would you be free from the burden of sin?\nThere's pow'r in the blood, pow'r in the blood;\nWould you o'er evil a victory win?\nThere's wonderful pow'r in the blood.\n\nChorus:\nThere is pow'r, pow'r, Wonder-working pow'r\nIn the blood of the Lamb;\nThere is pow'r, pow'r, Wonder-working pow'r\nIn the precious blood of the Lamb.\n\n2. Would you be free from your passion and pride?\nThere's pow'r in the blood, pow'r in the blood;\nCome for a cleansing to Calvary's tide;\nThere's wonderful pow'r in the blood.\n\nChorus:\nThere is pow'r, pow'r, Wonder-working pow'r\nIn the blood of the Lamb;\nThere is pow'r, pow'r, Wonder-working pow'r\nIn the precious blood of the Lamb.\n\n3. Would you be whiter, much whiter than snow?\nThere's pow'r in the blood, pow'r in the blood;\nSin-stains are lost in its life-giving flow;\nThere's wonderful pow'r in the blood.\n\nChorus:\nThere is pow'r, pow'r, Wonder-working pow'r\nIn the blood of the Lamb;\nThere is pow'r, pow'r, Wonder-working pow'r\nIn the precious blood of the Lamb.\n\n4. Would you do service for Jesus your King?\nThere's pow'r in the blood, pow'r in the blood;\nWould you live daily His praises to sing?\nThere's wonderful pow'r in the blood.\n\nChorus:\nThere is pow'r, pow'r, Wonder-working pow'r\nIn the blood of the Lamb;\nThere is pow'r, pow'r, Wonder-working pow'r\nIn the precious blood of the Lamb."
+    },
+    {
+      "id": 63,
+      "title": "63. There Shall Be Showers",
+      "lyrics": "1. \"There shall be showers of blessing:\"\nThis is the promise of love;\nThere shall be seasons refreshing,\nSent from the Savior above.\n\nChorus:\nShowers of blessing,\nShowers of blessing we need;\nMercy drops round us are falling,\nBut for the showers we plead.\n\n2. \"There shall be showers of blessing:\"\nPrecious, reviving again;\nOver the hills and the valleys,\nSound of abundance of rain.\n\nChorus:\nShowers of blessing,\nShowers of blessing we need;\nMercy drops round us are falling,\nBut for the showers we plead.\n\n3. \"There shall be showers of blessing:\"\nSend them upon us, O Lord!\nGrant to us now a refreshing;\nCome, and now honor Thy word.\n\nChorus:\nShowers of blessing,\nShowers of blessing we need;\nMercy drops round us are falling,\nBut for the showers we plead.\n\n4. \"There shall be showers of blessing:\"\nO that today they might fall,\nNow as to God we're confessing,\nNow as on Jesus we call!\n\nChorus:\nShowers of blessing,\nShowers of blessing we need;\nMercy drops round us are falling,\nBut for the showers we plead.\n\n5. \"There shall be showers of blessing:\"\nIf we but trust and obey;\nThere shall be season's refreshing,\nWhen we let Him have His way.\n\nChorus:\nShowers of blessing,\nShowers of blessing we need;\nMercy drops round us are falling,\nBut for the showers we plead."
+    },
+    {
+      "id": 64,
+      "title": "64. There's A Land Beyond the River",
+      "lyrics": "1. There's a land beyond the river,\nThat we call the sweet forever,\nAnd we only reach that shore by faith's decree;\nOne by one we'll gain the portals,\nThere to dwell with the immortals,\nWhen they ring those golden bells for you and me.\n\nChorus:\nDon't you hear the bells a-ringing?\nDon't you hear the angels singing?\n'Tis the glory hallelujah Jubilee, (Jubilee)\nIn that far-off sweet forever,\nJust beyond the shining river,\nWhen they ring those golden bells for you and me. (you and me)\n\n2. We shall know no sin nor sorrow,\nIn that haven of tomorrow,\nWhen our bark shall sail beyond the silver sea;\nWe shall only know the blessing\nOf our Father's sweet caressing,\nWhen they ring those golden bells for you and me.\n\nChorus:\nDon't you hear the bells a-ringing?\nDon't you hear the angels singing?\n'Tis the glory hallelujah Jubilee, (Jubilee)\nIn that far-off sweet forever,\nJust beyond the shining river,\nWhen they ring those golden bells for you and me. (you and me)\n\n3. When our days shall know their number,\nWhen in death we sweetly slumber,\nWhen the King commands the spirit to be free;\nNevermore with anguish laden,\nWe shall reach that lovely Aidenn,\nWhen they ring those golden bells for you and me.\n\nChorus:\nDon't you hear the bells a-ringing?\nDon't you hear the angels singing?\n'Tis the glory hallelujah Jubilee, (Jubilee)\nIn that far-off sweet forever,\nJust beyond the shining river,\nWhen they ring those golden bells for you and me. (you and me)"
+    },
+    {
+      "id": 65,
+      "title": "65. Nearer, My God, to Thee",
+      "lyrics": "1. Nearer, my God, to Thee, Nearer to Thee!\nE'en tho' it be a cross That raiseth me;\nStill all my song shall be, Nearer, my God, to Thee,\nNearer, my God, to Thee, Nearer to Thee!\n\n2. Tho' like a wanderer, The sun gone down,\nDarkness be over me, My rest a stone;\nYet in my dreams I'd be Nearer, my God, to Thee,\nNearer, my God, to Thee, Nearer to Thee!\n\n3. There let the way appear Steps unto heav'n;\nAll that Thou sendest me, In mercy giv'n;\nAngels to beckon me Nearer, my God, to Thee,\nNearer, my God, to Thee, Nearer to Thee!\n\n4. Or, if on joyful wing, Cleaving the sky,\nSun, moon, and stars forgot, Upward I fly;\nStill all my song shall be, Nearer, my God, to Thee,\nNearer, my God, to Thee, Nearer to Thee!"
+    },
+    {
+      "id": 66,
+      "title": "66. Hide Me, O My Savior",
+      "lyrics": "1. Hide me, O my Savior, hide me\nIn Thy holy place;\nResting there beneath Thy glory,\nO let me see Thy face.\n\nRefrain:\nHide me, hide me,\nO blessed Savior, hide me;\nO Savior, keep me\nSafely, O Lord, with Thee.\n\n2. Hide me, when the storm is raging\nO'er life's troubled sea;\nLike a dove on ocean's billows,\nO let me fly to Thee.\n\nRefrain:\nHide me, hide me,\nO blessed Savior, hide me;\nO Savior, keep me\nSafely, O Lord, with Thee.\n\n3. Hide me, when my heart is breaking\nWith its weight of woe;\nWhen in tears I seek the comfort\nThou canst alone bestow.\n\nRefrain:\nHide me, hide me,\nO blessed Savior, hide me;\nO Savior, keep me\nSafely, O Lord, with Thee."
+    },
+    {
+      "id": 67,
+      "title": "67. Trust and Obey",
+      "lyrics": "1. When we walk with the Lord\nIn the light of His Word,\nWhat a glory He sheds on our way!\nWhile we do His good will,\nHe abides with us still,\nAnd with all who will trust and obey.\n\nChorus:\nTrust and obey, for there's no other way\nTo be happy in Jesus, but to trust and obey.\n\n2. Not a shadow can rise,\nNot a cloud in the skies,\nBut His smile quickly drives it away;\nNot a doubt nor a fear,\nNot a sigh nor a tear,\nCan abide while we trust and obey.\n\nChorus:\nTrust and obey, for there's no other way\nTo be happy in Jesus, but to trust and obey.\n\n3. Not a burden we bear,\nNot a sorrow we share,\nBut our toil He doth richly repay;\nNot a grief nor a loss,\nNot a frown nor a cross,\nBut is blest if we trust and obey.\n\nChorus:\nTrust and obey, for there's no other way\nTo be happy in Jesus, but to trust and obey.\n\n4. But we never can prove\nThe delights of His love\nUntil all on the altar we lay;\nFor the favor He shows,\nAnd the joy He bestows,\nAre for those who will trust and obey.\n\nChorus:\nTrust and obey, for there's no other way\nTo be happy in Jesus, but to trust and obey.\n\n5. Then in fellowship sweet,\nWe will sit at His feet,\nOr we'll walk by His side in the way;\nWhat He says we will do,\nWhere He sends we will go\nNever fear, only trust and obey.\n\nChorus:\nTrust and obey, for there's no other way\nTo be happy in Jesus, but to trust and obey."
+    },
+    {
+      "id": 68,
+      "title": "68. We Have Heard the Joyful Sound",
+      "lyrics": "1. We have heard the joyful sound: Jesus saves! Jesus saves!\nSpread the tidings all around: Jesus saves! Jesus saves!\nBear the news to ev'ry land, Climb the steeps and cross the waves;\nOnward! 'tis our Lord's command: Jesus saves! Jesus saves!\n\n2. Waft it on the rolling tide: Jesus saves! Jesus saves!\nTell to sinners far and wide: Jesus saves! Jesus saves!\nSing, ye islands of the sea; Echo back, ye ocean caves;\nEarth shall keep her jubilee: Jesus saves! Jesus saves!\n\n3. Sing above the battle strife: Jesus saves! Jesus saves!\nBy His death and endless life, Jesus saves! Jesus saves!\nSing it softly thru the gloom, When the heart for mercy craves;\nSing in triumph o'er the tomb: Jesus saves! Jesus saves!\n\n4. Give the winds a mighty voice: Jesus saves! Jesus saves!\nLet the nations now rejoice: Jesus saves! Jesus saves!\nShout salvation full and free, Highest hills and deepest caves;\nThis our song of victory: Jesus saves! Jesus saves!"
+    },
+    {
+      "id": 69,
+      "title": "69. What a Friend We Have In Jesus",
+      "lyrics": "1. What a Friend we have in Jesus,\nAll our sins and griefs to bear;\nWhat a privilege to carry\nEv'rything to God in prayer.\nO what peace we often forfeit,\nO what needless pain we bear,\nAll because we do not carry\nEv'rything to God in prayer.\n\n2. Have we trials and temptations?\nIs there trouble anywhere?\nWe should never be discouraged,\nTake it to the Lord in prayer.\nCan we find a friend so faithful,\nWho will all our sorrows share?\nJesus knows our ev'ry weakness:\nTake it to the Lord in prayer.\n\n3. Are we weak and heavy-laden,\nCumbered with a load of care?\nPrecious Savior, still our refuge,\nTake it to the Lord in prayer.\nDo thy friends despise, forsake thee?\nTake it to the Lord in prayer;\nIn His arms He'll take and shield thee,\nThou wilt find a solace there."
+    },
+    {
+      "id": 70,
+      "title": "70. We're Marching To Zion",
+      "lyrics": "1. Come, we that love the Lord,\nAnd let our joys be known;\nJoin in a song with sweet accord,\nJoin in a song with sweet accord,\nAnd thus surround the throne,\nAnd thus surround the throne.\n\nChorus:\nWe're marching to Zion,\nBeautiful, beautiful Zion;\nWe're marching upward to Zion,\nThe beautiful city of God.\nAmen.\n\n2. Let those refuse to sing\nWho never knew our God;\nBut children of the heav'nly King,\nBut children of the heav'nly King,\nMay speak their joys abroad,\nMay speak their joys abroad.\n\nChorus:\nWe're marching to Zion,\nBeautiful, beautiful Zion;\nWe're marching upward to Zion,\nThe beautiful city of God.\nAmen.\n\n3. The hill of Zion yields\nA thousand sacred sweets,\nBefore we reach the heav'nly fields,\nBefore we reach the heav'nly fields,\nOr walk the golden streets,\nOr walk the golden streets.\n\nChorus:\nWe're marching to Zion,\nBeautiful, beautiful Zion;\nWe're marching upward to Zion,\nThe beautiful city of God.\nAmen.\n\n4. Then let our songs abound,\nAnd ev'ry tear be dry;\nWe're marching thru Immanuel's ground,\nWe're marching thru Immanuel's ground,\nTo fairer worlds on high,\nTo fairer worlds on high.\n\nChorus:\nWe're marching to Zion,\nBeautiful, beautiful Zion;\nWe're marching upward to Zion,\nThe beautiful city of God.\nAmen."
+    },
+    {
+      "id": 71,
+      "title": "71. Throw Out the Life-Line",
+      "lyrics": "1. Throw out the Life-Line across the dark wave;\nThere is a brother whom some one should save;\nSomebody's brother! O who then will dare\nto throw out the Life-Line, his peril to share?\n\nChorus:\nThrow out the Life-Line! Throw out the Life-Line!\nSomeone is drifting away;\nThrow out the Life-Line! Throw out the Life-Line!\nSomeone is sinking today.\n\n2. Throw out the Life-Line to danger-fraught men,\nSinking in anguish where you've never been;\nWinds of temptation and billows of woe\nwill soon hurl them out where the dark waters flow.\n\nChorus:\nThrow out the Life-Line! Throw out the Life-Line!\nSomeone is drifting away;\nThrow out the Life-Line! Throw out the Life-Line!\nSomeone is sinking today.\n\n3. Soon will the season of rescue be o'er,\nSoon will they drift to eternity's shore;\nHaste then, my brother, no time for delay,\nBut throw out the Life-Line and save them today.\n\nChorus:\nThrow out the Life-Line! Throw out the Life-Line!\nSomeone is drifting away;\nThrow out the Life-Line! Throw out the Life-Line!\nSomeone is sinking today."
+    },
+    {
+      "id": 72,
+      "title": "72. When All Labors and Trials Are O'er",
+      "lyrics": "1. When all my labors and trials are o'er,\nAnd I am safe on that beautiful shore,\nJust to be near the dear Lord I adore\nWill thru the ages be glory for me\n\nChorus:\nO that will be glory for me,\nGlory for me, glory for me;\nWhen by His grace I shall look on His face,\nThat will be glory, be glory for me.\n\n2. When by the gift of His infinite grace,\nI am accorded in heaven a place,\nJust to be there and to look on His face\nWill thru the ages be glory for me\n\nChorus:\nO that will be glory for me,\nGlory for me, glory for me;\nWhen by His grace I shall look on His face,\nThat will be glory, be glory for me.\n\n3. Friends will be there I have loved long ago;\nJoy like a river around me will flow;\nYet just a smile from my Savior I know\nWill thru the ages be glory for me\n\nChorus:\nO that will be glory for me,\nGlory for me, glory for me;\nWhen by His grace I shall look on His face,\nThat will be glory, be glory for me."
+    },
+    {
+      "id": 73,
+      "title": "73. When I Survey the Wondrous Cross",
+      "lyrics": "1. When I survey the wondrous cross\nOn which the Prince of glory died,\nMy richest gain I count but loss\nAnd pour contempt on all my pride.\n\n2. Forbid it, Lord, that I should boast,\nSave in the death of Christ, my Lord;\nAll the vain things that charm me most\nI sacrifice them to His blood.\n\n3. See, from His head, His hands, His feet,\nSorrow and love flow mingled down;\nDid e'er such love and sorrow meet,\nOr thorns compose so rich a crown?\n\n4. Were the whole realm of nature mine,\nThat were a present far too small;\nLove so amazing, so divine,\nDemands my soul, my life, my all."
+    },
+    {
+      "id": 74,
+      "title": "74. When Upon Life's Billows",
+      "lyrics": "1. When upon life's billows you are tempest-tossed,\nWhen you are discouraged, thinking all is lost,\nCount your many blessings, name them one by one,\nAnd it will surprise you what the Lord hath done.\n\nChorus:\nCount your blessings, name them one by one;\nCount your blessings, see what God hath done;\nCount your blessings, name them one by one;\nCount your many blessings, see what God hath done.\n\n2. Are you ever burdened with a load of care?\nDoes the cross seem heavy you are called to bear?\nCount your many blessings, ev'ry doubt will fly,\nAnd you will be singing as the days go by.\n\nChorus:\nCount your blessings, name them one by one;\nCount your blessings, see what God hath done;\nCount your blessings, name them one by one;\nCount your many blessings, see what God hath done.\n\n3. When you look at others with their lands and gold,\nThink that Christ has promised you His wealth untold;\nCount your many blessings, money cannot buy\nYour reward in heaven, nor your home on high.\n\nChorus:\nCount your blessings, name them one by one;\nCount your blessings, see what God hath done;\nCount your blessings, name them one by one;\nCount your many blessings, see what God hath done.\n\n4. So, amid the conflict, whether great or small,\nDo not be discouraged, God is over all;\nCount your many blessings, angels will attend,\nHelp and comfort give you to your journey's end.\n\nChorus:\nCount your blessings, name them one by one;\nCount your blessings, see what God hath done;\nCount your blessings, name them one by one;\nCount your many blessings, see what God hath done."
+    },
+    {
+      "id": 75,
+      "title": "75. Sweet Hour of Prayer",
+      "lyrics": "1. Sweet hour of prayer! sweet hour of prayer,\nThat calls me from a world of care,\nAnd bids me at my Father's throne\nMake all my wants and wishes known;\nIn seasons of distress and grief\nMy soul has often found relief,\nAnd oft escaped the tempter's snare,\nBy thy return, sweet hour of prayer.\n\n2. Sweet hour of prayer! sweet hour of prayer,\nThe joy I feel, the bliss I share\nOf those whose anxious spirits burn\nWith strong desires for thy return!\nWith such I hasten to the place\nWhere God, my Savior, shows His face,\nAnd gladly take my station there,\nAnd wait for thee, sweet hour of prayer.\n\n3. Sweet hour of prayer! sweet hour of prayer,\nThy wings shall my petition bear\nTo Him whose truth and faithfulness\nEngage the waiting soul to bless;\nAnd since He bids me seek His face,\nBelieve His word, and trust His grace,\nI'll cast on Him my ev'ry care,\nAnd wait for thee, sweet hour of prayer."
+    },
+    {
+      "id": 76,
+      "title": "76. When the Roll Is Called Up Yonder",
+      "lyrics": "1. When the trumpet of the Lord shall sound and time shall be no more,\nAnd the morning breaks eternal, bright and fair;\nWhen the saved of earth shall gather over on the other shore,\nAnd the roll is called up yonder, I'll be there.\n\nChorus:\nWhen the roll is called up yonder, (When the roll is called up yonder I'll be there,)\nWhen the roll is called up yonder, (When the roll is called up yonder I'll be there,)\nWhen the roll is called up yonder,\nWhen the roll is called up yonder, I'll be there.\n\n2. On that bright and cloudless morning when the dead in Christ shall rise,\nAnd the glory of His resurrection share;\nWhen His chosen ones shall gather to their home beyond the skies,\nAnd the roll is called up yonder, I'll be there.\n\nChorus:\nWhen the roll is called up yonder, (When the roll is called up yonder I'll be there,)\nWhen the roll is called up yonder, (When the roll is called up yonder I'll be there,)\nWhen the roll is called up yonder,\nWhen the roll is called up yonder, I'll be there.\n\n3. Let us labor for the Master from the dawn till setting sun,\nLet us talk of all His wondrous love and care;\nThen when all of life is over and our work on earth is done,\nAnd the roll is called up yonder, I'll be there.\n\nChorus:\nWhen the roll is called up yonder, (When the roll is called up yonder I'll be there,)\nWhen the roll is called up yonder, (When the roll is called up yonder I'll be there,)\nWhen the roll is called up yonder,\nWhen the roll is called up yonder, I'll be there."
+    },
+    {
+      "id": 77,
+      "title": "77. O Happy Day",
+      "lyrics": "1. O happy day that fixed my choice\nOn Thee, my Savior and my God!\nWell may this glowing heart rejoice,\nAnd tell its raptures all abroad!\n\nChorus:\nHappy day, happy day,\nWhen Jesus washed my sins away.\nHe taught me how to watch and pray,\nAnd live rejoicing ev'ry day;\nHappy day, happy day,\nWhen Jesus washed my sins away.\n\n2. O happy bond, that seals my vows\nTo Him who merits all my love!\nLet cheerful anthems fill His house,\nWhile to that sacred shrine I move.\n\nChorus:\nHappy day, happy day,\nWhen Jesus washed my sins away.\nHe taught me how to watch and pray,\nAnd live rejoicing ev'ry day;\nHappy day, happy day,\nWhen Jesus washed my sins away.\n\n3. 'Tis done, the great transaction's done;\nI am my Lord's, and He is mine!\nHe drew me, and I followed on,\nCharmed to confess the voice divine.\n\nChorus:\nHappy day, happy day,\nWhen Jesus washed my sins away.\nHe taught me how to watch and pray,\nAnd live rejoicing ev'ry day;\nHappy day, happy day,\nWhen Jesus washed my sins away."
+    },
+    {
+      "id": 78,
+      "title": "78. When We All Get to Heaven",
+      "lyrics": "1. Sing the wondrous love of Jesus,\nSing His mercy and His grace;\nIn the mansions bright and blessed,\nHe'll prepare for us a place.\n\nChorus:\nWhen we all get to heaven,\nWhat a day of rejoicing that will be!\nWhen we all see Jesus,\nWe'll sing and shout the victory.\n\n2. While we walk the pilgrim pathway,\nClouds will overspread the sky;\nBut when trav'ling days are over,\nNot a shadow, not a sigh.\n\nChorus:\nWhen we all get to heaven,\nWhat a day of rejoicing that will be!\nWhen we all see Jesus,\nWe'll sing and shout the victory.\n\n3. Let us then be true and faithful,\nTrusting, serving ev'ry day;\nJust one glimpse of Him in glory\nWill the toils of life repay.\n\nChorus:\nWhen we all get to heaven,\nWhat a day of rejoicing that will be!\nWhen we all see Jesus,\nWe'll sing and shout the victory."
+    },
+    {
+      "id": 79,
+      "title": "79. Shall We Gather at the River?",
+      "lyrics": "1. Shall we gather at the river,\nWhere bright angel feet have trod,\nWith its crystal tide for ever\nFlowing by the throne of God?\n\nChorus:\nYes, we'll gather at the river,\nThe beautiful, the beautiful river,\nGather with the saints at the river,\nThat flows by the throne of God.\n\n2. On the margin of the river,\nWashing up its silver spray,\nWe will walk and worship ever,\nAll the happy, golden day.\n\nChorus:\nYes, we'll gather at the river,\nThe beautiful, the beautiful river,\nGather with the saints at the river,\nThat flows by the throne of God.\n\n3. Ere we reach the shining river,\nLay we ev'ry burden down;\nGrace our spirits will deliver,\nAnd provide a robe and crown.\n\nChorus:\nYes, we'll gather at the river,\nThe beautiful, the beautiful river,\nGather with the saints at the river,\nThat flows by the throne of God.\n\n4. Soon we'll reach the silver river,\nSoon our pilgrimage will cease;\nSoon our happy hearts will quiver\nWith the melody of peace.\n\nChorus:\nYes, we'll gather at the river,\nThe beautiful, the beautiful river,\nGather with the saints at the river,\nThat flows by the throne of God.\n\n5. At the smiling of the river,\nMirror of the Savior's face,\nSaints whom death will never sever\nLift their songs of saving grace.\n\nChorus:\nYes, we'll gather at the river,\nThe beautiful, the beautiful river,\nGather with the saints at the river,\nThat flows by the throne of God."
+    },
+    {
+      "id": 80,
+      "title": "80. Whispering Hope",
+      "lyrics": "1. Soft as the voice of an angel,\nBreathing a lesson unheard,\nHope with a gentle persuasion,\nWhispers her comforting word;\nWait till the darkness is over,\nWait till life's tempest is done,\nHope for the sunshine tomorrow,\nAfter the shower is gone.\n\nChorus:\nWhispering hope, O how welcome Thy voice;\nMaking my heart in its sorrow rejoice.\n\n2. If in the dusk of the twilight,\nDim be the region afar,\nWill not the deepening darkness,\nBrighten the glimmering star?\nThen when the night is upon us,\nWhy should the heart sink away?\nWhen the dark midnight is over,\nWatch for the breaking of day.\n\nChorus:\nWhispering hope, O how welcome Thy voice;\nMaking my heart in its sorrow rejoice.\n\n3. Hope as an anchor so steadfast,\nRends the dark veil for the soul,\nWhither the Master has entered,\nRobbing the grave of its goal;\nCome, then, O come glad fruition,\nCome to my sad weary heart,\nCome, O Thou blest hope of glory,\nNever, O never depart.\n\nChorus:\nWhispering hope, O how welcome Thy voice;\nMaking my heart in its sorrow rejoice."
+    },
+    {
+      "id": 81,
+      "title": "81. Take Time to be Holy",
+      "lyrics": "1. Take time to be holy, Speak oft with thy Lord;\nAbide in Him always, And feed on His word.\nMake friends of God's children; Help those who are weak,\nForgetting in nothing His blessings to seek.\n\n2. Take time to be holy, The world rushes on;\nSpend much time in secret With Jesus alone.\nAbiding in Jesus, Like Him thou shalt be;\nThy friends in thy conduct His likeness shall see.\n\n3. Take time to be holy, Be calm in thy soul;\nEach tho't and each motive Beneath His control.\nThus led by His Spirit To fountains of love,\nThou soon shall be fitted For service above."
+    },
+    {
+      "id": 82,
+      "title": "82. Years I Spent in Vanity",
+      "lyrics": "1. Years I spent in vanity and pride,\nCaring not my Lord was crucified,\nKnowing not it was for me He died\nOn Calvary.\n\nChorus:\nMercy there was great, and grace was free;\nPardon there was multiplied to me;\nThere my burdened soul found liberty,\nAt Calvary.\n\n2. By God's word at last my sin I learned;\nThen I trembled at the law I'd spurned,\nTill my guilty soul imploring turned\nTo Calvary.\n\nChorus:\nMercy there was great, and grace was free;\nPardon there was multiplied to me;\nThere my burdened soul found liberty,\nAt Calvary.\n\n3. Now I've giv'n to Jesus ev'rything;\nNow I gladly own Him as my King;\nNow my raptured soul can only sing\nOf Calvary.\n\nChorus:\nMercy there was great, and grace was free;\nPardon there was multiplied to me;\nThere my burdened soul found liberty,\nAt Calvary.\n\n4. O the love that drew salvation's plan!\nO the grace that bro't it down to man!\nO the mighty gulf that God did span\nAt Calvary.\n\nChorus:\nMercy there was great, and grace was free;\nPardon there was multiplied to me;\nThere my burdened soul found liberty,\nAt Calvary."
+    },
+    {
+      "id": 83,
+      "title": "83. I Come to the Garden Alone",
+      "lyrics": "1. I come to the garden alone,\nWhile the dew is still on the roses;\nAnd the voice I hear, Falling on my ear,\nThe Son of God discloses.\n\nChorus:\nAnd He walks with me, and He talks with me,\nAnd He tells me I am His own;\nAnd the joy we share as we tarry there,\nNone other has ever known.\n\n2. He speaks, and the sound of His voice\nIs so sweet the birds hush their singing;\nAnd the melody That He gave to me,\nWithin my heart is ringing.\n\nChorus:\nAnd He walks with me, and He talks with me,\nAnd He tells me I am His own;\nAnd the joy we share as we tarry there,\nNone other has ever known.\n\n3. I'd stay in the garden with Him,\nTho' the night around me be falling,\nBut He bids me go; Thru the voice of woe\nHis voice to me is calling.\n\nChorus:\nAnd He walks with me, and He talks with me,\nAnd He tells me I am His own;\nAnd the joy we share as we tarry there,\nNone other has ever known."
+    },
+    {
+      "id": 84,
+      "title": "84. Grace Greater Than Our Sin",
+      "lyrics": "1. Marvelous grace of our loving Lord,\nGrace that exceeds our sin and our guilt,\nYonder on Calvary's mount outpoured,\nThere where the blood of the Lamb was spilt.\n\nRefrain:\nGrace, grace, God's grace,\nGrace that will pardon and cleanse within;\nGrace, grace, God's grace,\nGrace that is greater than all our sin.\n\n2. Dark is the stain that we cannot hide,\nWhat can avail to wash it away?\nLook! there is flowing a crimson tide:\nWhiter than snow you may be today.\n\nRefrain:\nGrace, grace, God's grace,\nGrace that will pardon and cleanse within;\nGrace, grace, God's grace,\nGrace that is greater than all our sin.\n\n3. Marvelous, infinite, matchless grace,\nFreely bestowed on all who believe;\nYou that are longing to see His face,\nWill you this moment His grace receive?\n\nRefrain:\nGrace, grace, God's grace,\nGrace that will pardon and cleanse within;\nGrace, grace, God's grace,\nGrace that is greater than all our sin."
+    },
+    {
+      "id": 85,
+      "title": "85. Beautiful Isle of Somewhere",
+      "lyrics": "1. Somewhere the sun is shining,\nSomewhere the songbirds dwell;\nHush, then, thy sad repining,\nGod lives, and all is well.\n\nChorus:\nSomewhere, Somewhere,\nSomewhere beautiful, beautiful Isle,\nBeautiful Isle of Somewhere!\nLand of the true, where we live anew,\nBeautiful Isle of Somewhere!\n\n2. Somewhere the day is longer.\nSomewhere the task is done;\nSomewhere the heart is stronger,\nSomewhere the guerdon won.\n\nChorus:\nSomewhere, Somewhere,\nSomewhere beautiful, beautiful Isle,\nBeautiful Isle of Somewhere!\nLand of the true, where we live anew,\nBeautiful Isle of Somewhere!\n\n3. Somewhere the load is lifted,\nClose by an open gate;\nSomewhere the clouds are rifted,\nSomewhere the angels wait.\n\nChorus:\nSomewhere, Somewhere,\nSomewhere beautiful, beautiful Isle,\nBeautiful Isle of Somewhere!\nLand of the true, where we live anew,\nBeautiful Isle of Somewhere!"
+    },
+    {
+      "id": 86,
+      "title": "86. Hallelujah, Praise Jehovah",
+      "lyrics": "1. Hallelujah, praise Jehovah!\nFrom the heavens praise His name;\nPraise Jehovah in the highest;\nAll His angels praise proclaim,\nAll His hosts together praise Him,\nSun and moon and stars on high;\nPraise Him, O ye heav'n of heavens,\nAnd ye floods above the sky.\n\nChorus:\nLet them praises give Jehovah,\nFor His name alone is high,\nAnd His glory is exalted,\nAnd His glory is exalted,\nAnd His glory is exalted\nFar above the earth and sky.\n\n2. Let them praises give Jehovah!\nThey were made at His command;\nThem forever He established:\nHis decree shall ever stand,\nFrom the earth, O praise Jehovah,\nAll ye floods, ye dragons all,\nFire and hail and snow and vapors,\nStormy winds that hear Him call.\n\nChorus:\nLet them praises give Jehovah,\nFor His name alone is high,\nAnd His glory is exalted,\nAnd His glory is exalted,\nAnd His glory is exalted\nFar above the earth and sky.\n\n3. All ye fruitful trees and cedars,\nAll ye hills and mountains high,\nCreeping things and beasts and cattle,\nBirds that in the heavens fly,\nKings of earth, and all ye people,\nPrinces great, earth's judges all;\nPraise His name, young men and maidens,\nAged men, and children small.\n\nChorus:\nLet them praises give Jehovah,\nFor His name alone is high,\nAnd His glory is exalted,\nAnd His glory is exalted,\nAnd His glory is exalted\nFar above the earth and sky."
+    },
+    {
+      "id": 87,
+      "title": "87. Alas! and Did My Savior Bleed?",
+      "lyrics": "1. Alas! and did my Savior bleed?\nAnd did my Sov'reign die?\nWould He devote that sacred head\nFor such a one as I?\n\nChorus:\nAt the cross, at the cross where I first saw the light,\nAnd the burden of my heart rolled away (rolled away),\nIt was there by faith I received my sight,\nAnd now I am happy all the day!\n\n2. Was it for crimes that I have done\nHe groaned upon the tree?\nAmazing pity! grace unknown!\nAnd love beyond degree!\n\nChorus:\nAt the cross, at the cross where I first saw the light,\nAnd the burden of my heart rolled away (rolled away),\nIt was there by faith I received my sight,\nAnd now I am happy all the day!\n\n3. Well might the sun in darkness hide,\nAnd shut his glories in,\nWhen Christ, the mighty Maker, died\nFor man, the creature's sin.\n\nChorus:\nAt the cross, at the cross where I first saw the light,\nAnd the burden of my heart rolled away (rolled away),\nIt was there by faith I received my sight,\nAnd now I am happy all the day!\n\n4. Thus might I hide my blushing face\nWhile His dear cross appears;\nDissolve my heart in thankfulness,\nAnd melt mine eyes to tears.\n\nChorus:\nAt the cross, at the cross where I first saw the light,\nAnd the burden of my heart rolled away (rolled away),\nIt was there by faith I received my sight,\nAnd now I am happy all the day!\n\n5. But drops of grief can ne'er repay\nThe debt of love I owe;\nHere, Lord, I give myself away,\n'Tis all that I can do!\n\nChorus:\nAt the cross, at the cross where I first saw the light,\nAnd the burden of my heart rolled away (rolled away),\nIt was there by faith I received my sight,\nAnd now I am happy all the day!"
+    },
+    {
+      "id": 88,
+      "title": "88. There's A Fountain Free",
+      "lyrics": "1. There's a fountain free, 'tis for you and me:\nLet us haste, O, haste to its brink;\n'Tis the fount of love from the Source above,\nAnd He bids us all freely drink.\n\nChorus:\nWill you come to the fountain free?\nWill you come? 'tis for you and me;\nThirsty soul, hear the welcome call:\n'Tis a fountain opened for all.\n\n2. There's a living stream, with a crystal gleam:\nFrom the throne of life now it flows;\nWhile the waters roll let the weary soul\nHear the call that forth freely goes.\n\nChorus:\nWill you come to the fountain free?\nWill you come? 'tis for you and me;\nThirsty soul, hear the welcome call:\n'Tis a fountain opened for all.\n\n3. There's a rock that's cleft and no soul is left,\nThat may not its pure waters share;\n'Tis for you and me, and its stream I see:\nLet us hasten joyfully there.\n\nChorus:\nWill you come to the fountain free?\nWill you come? 'tis for you and me;\nThirsty soul, hear the welcome call:\n'Tis a fountain opened for all."
+    },
+    {
+      "id": 89,
+      "title": "89. Stand Up, Stand Up for Jesus",
+      "lyrics": "1. Stand up, stand up for Jesus!\nYe soldiers of the cross;\nLift high His royal banner,\nIt must not suffer loss;\nFrom vict'ry unto vict'ry\nHis army shall He lead,\nTill ev'ry foe is vanquished,\nFor Christ is Lord indeed.\n\n2. Stand up, stand up for Jesus!\nThe trumpet call obey;\nForth to the mighty conflict\nIn this His glorious day;\nYe that are men now serve Him\nAgainst unnumbered foes;\nLet courage rise with danger,\nAnd strength to strength oppose.\n\n3. Stand up, stand up for Jesus!\nStand in His strength alone;\nThe arm of flesh will fail you,\nYe dare not trust your own;\nPut on the gospel armor,\nAnd watching unto prayer,\nWhere duty calls, or danger,\nBe never wanting there.\n\n4. Stand up, stand up for Jesus!\nThe strife will not be long;\nThis day the noise of battle,\nThe next the victor's song;\nTo him that overcometh\nA crown of life shall be;\nHe with the King of Glory\nShall reign eternally."
+    },
+    {
+      "id": 90,
+      "title": "90. My Latest Sun Is Sinking Fast",
+      "lyrics": "1. My latest sun is sinking fast,\nMy race is nearly run;\nMy strongest trials now are past,\nMy triumph is begun.\n\nChorus:\nO come, angel band,\nCome, and around me stand;\nO bear me away on your snowy wings\nTo my immortal home;\nO bear me away on your snowy wings\nTo my immortal home.\n\n2. I know I'm near the holy ranks\nOf friends and kindred dear:\nI brush the dews on Jordan's banks:\nThe crossing must be near.\n\nChorus:\nO come, angel band,\nCome, and around me stand;\nO bear me away on your snowy wings\nTo my immortal home;\nO bear me away on your snowy wings\nTo my immortal home.\n\n3. I've almost gained my heav'nly home,\nMy spirit loudly sings;\nThy holy ones, behold, they come!\nI hear the noise of wings.\n\nChorus:\nO come, angel band,\nCome, and around me stand;\nO bear me away on your snowy wings\nTo my immortal home;\nO bear me away on your snowy wings\nTo my immortal home."
+    },
+    {
+      "id": 91,
+      "title": "91. There Is A Habitation",
+      "lyrics": "1. There is a habitation,\nBuilt by the living God,\nFor all of ev'ry nation\nWho seek that grand abode.\n\nChorus:\nO Zion, Zion,\nI long thy gates to see;\nO Zion, Zion,\nWhen shall I dwell in thee?\n\n2. A city with foundations,\nFirm as th'eternal throne;\nNor wars nor desolations\nShall ever move a stone.\n\nChorus:\nO Zion, Zion,\nI long thy gates to see;\nO Zion, Zion,\nWhen shall I dwell in thee?\n\n3. No night is there, no sorrow,\nNo death, and no decay;\nNo yesterday, no morrow\nBut one eternal day.\n\nChorus:\nO Zion, Zion,\nI long thy gates to see;\nO Zion, Zion,\nWhen shall I dwell in thee?\n\n4. Within its pearly portals,\nAngelic armies sing,\nWith glorified immortals,\nThe praises of its King.\n\nChorus:\nO Zion, Zion,\nI long thy gates to see;\nO Zion, Zion,\nWhen shall I dwell in thee?"
+    },
+    {
+      "id": 92,
+      "title": "92. There Is A Fountain",
+      "lyrics": "1. There is a fountain filled with blood,\nDrawn from Immanuel's veins;\nAnd sinners, plunged beneath that flood,\nLose all their guilty stains.\n\nRefrain:\nLose all their guilty stains,\nLose all their guilty stains;\nAnd sinners, plunged beneath that flood,\nLose all their guilty stains.\n\n2. Dear dying Lamb, Thy precious blood\nShall never lose its pow'r,\nTill all the ransomed church of God\nBe saved to sin no more.\n\nRefrain:\nBe saved to sin no more,\nBe saved to sin no more;\nTill all the ransomed church of God\nBe saved to sin no more.\n\n3. E'er since by faith I saw the stream\nThy flowing wounds supply,\nRedeeming love has been my theme,\nAnd shall be till I die.\n\nRefrain:\nAnd shall be till I die,\nAnd shall be till I die;\nRedeeming love has been my theme,\nAnd shall be till I die."
+    },
+    {
+      "id": 93,
+      "title": "93. In Vain in High and Holy Lays",
+      "lyrics": "1. In vain in high and holy lays,\nMy soul her grateful voice would raise;\nFor who can sing the worthy praise\nOf the wonderful love of Jesus!\n\nChorus:\nWonderful love! wonderful love!\nWonderful love of Jesus!\nWonderful love! wonderful love!\nWonderful love of Jesus!\n\n2. A joy by day, a peace by night;\nIn storms a calm, in darkness light;\nIn pain a balm, in weakness might,\nIs the wonderful love of Jesus.\n\nChorus:\nWonderful love! wonderful love!\nWonderful love of Jesus!\nWonderful love! wonderful love!\nWonderful love of Jesus!\n\n3. My hope for pardon when I call,\nMy trust for lifting when I fall;\nIn life, in death, my all in all,\nIs the wonderful love of Jesus.\n\nChorus:\nWonderful love! wonderful love!\nWonderful love of Jesus!\nWonderful love! wonderful love!\nWonderful love of Jesus!"
+    },
+    {
+      "id": 94,
+      "title": "94. 'Tis So Sweet to Trust in Jesus",
+      "lyrics": "1. 'Tis so sweet to trust in Jesus,\nJust to take Him at His word,\nJust to rest upon His promise,\nJust to know, \"Thus saith the Lord.\"\n\nChorus:\nJesus, Jesus, how I trust Him!\nHow I've proved Him o'er and o'er!\nJesus, Jesus, precious Jesus!\nO for grace to trust Him more!\n\n2. O how sweet to trust in Jesus,\nJust to trust His cleansing blood,\nJust in simple faith to plunge me\n'Neath the healing, cleansing flood.\n\nChorus:\nJesus, Jesus, how I trust Him!\nHow I've proved Him o'er and o'er!\nJesus, Jesus, precious Jesus!\nO for grace to trust Him more!\n\n3. Yes, 'tis sweet to trust in Jesus,\nJust from sin and self to cease,\nJust from Jesus simply taking\nLife and rest, and joy and peace.\n\nChorus:\nJesus, Jesus, how I trust Him!\nHow I've proved Him o'er and o'er!\nJesus, Jesus, precious Jesus!\nO for grace to trust Him more!\n\n4. I'm so glad I learned to trust Thee,\nPrecious Jesus, Savior, Friend;\nAnd I know that Thou art with me,\nWilt be with me to the end.\n\nChorus:\nJesus, Jesus, how I trust Him!\nHow I've proved Him o'er and o'er!\nJesus, Jesus, precious Jesus!\nO for grace to trust Him more!"
+    },
+    {
+      "id": 95,
+      "title": "95. My Hope Is Built on Nothing Less",
+      "lyrics": "1. My hope is built on nothing less\nThan Jesus' blood and righteousness;\nI dare not trust the sweetest frame,\nBut wholly lean on Jesus' name.\n\nChorus:\nOn Christ, the Solid Rock, I stand;\nAll other ground is sinking sand,\nAll other ground is sinking sand.\n\n2. When darkness veils His lovely face,\nI rest on His unchanging grace;\nIn ev'ry high and stormy gale,\nMy anchor holds within the veil.\n\nChorus:\nOn Christ, the Solid Rock, I stand;\nAll other ground is sinking sand,\nAll other ground is sinking sand.\n\n3. His oath, His covenant, His blood,\nSupport me in the whelming flood;\nWhen all around my soul gives way,\nHe then is all my hope and stay.\n\nChorus:\nOn Christ, the Solid Rock, I stand;\nAll other ground is sinking sand,\nAll other ground is sinking sand.\n\n4. When He shall come with trumpet sound,\nO may I then in Him be found,\nDressed in His righteousness alone,\nFaultless to stand before the throne.\n\nChorus:\nOn Christ, the Solid Rock, I stand;\nAll other ground is sinking sand,\nAll other ground is sinking sand."
+    },
+    {
+      "id": 96,
+      "title": "96. When My Love to Christ Grows Weak",
+      "lyrics": "1. When my love to Christ grows weak,\nWhen for deeper faith I seek,\nThen in tho't I go to thee,\nGarden of Gethsemane!\n\n2. There I walk amid the shades,\nWhile the ling'ring twilight fades,\nSee that suff'ring, friendless One,\nWeeping, praying there alone.\n\n3. When my love for man grows weak,\nWhen for stronger faith I seek,\nHill of Calvary! I go\nTo thy scenes of fear and woe.\n\n4. There behold His agony,\nSuffered on the bitter tree;\nSee His anguish, see His faith\nLove triumphant still in death.\n\n5. Then to life I turn again,\nLearning all the worth of pain,\nLearning all the might that lies\nIn a full self-sacrifice."
+    },
+    {
+      "id": 97,
+      "title": "97. Why Did My Savior Come to Earth?",
+      "lyrics": "1. Why did my Savior come to earth,\nAnd to the humble go?\nWhy did He choose a lowly birth?\nBecause He loved me so!\n\nChorus:\nHe loved me so, (He loved, He loved me so,)\nHe loved me so; (He loved, He loved me so;)\nHe gave His precious life for me, for me,\nBecause He loved me so.\n\n2. Why did He drink the bitter cup\nOf sorrow, pain and woe?\nWhy on the cross be lifted up?\nBecause He loved me so!\n\nChorus:\nHe loved me so, (He loved, He loved me so,)\nHe loved me so; (He loved, He loved me so;)\nHe gave His precious life for me, for me,\nBecause He loved me so.\n\n3. Till Jesus comes I'll sing His praise,\nAnd then to glory go,\nAnd reign with Him thru endless days,\nBecause He loved me so!\n\nChorus:\nHe loved me so, (He loved, He loved me so,)\nHe loved me so; (He loved, He loved me so;)\nHe gave His precious life for me, for me,\nBecause He loved me so."
+    },
+    {
+      "id": 98,
+      "title": "98. Leaning on the Everlasting Arms",
+      "lyrics": "1. What a fellowship, what a joy divine,\nLeaning on the everlasting arms;\nWhat a blessedness, what a peace is mine,\nLeaning on the everlasting arms.\n\nRefrain:\nLeaning, leaning, (Leaning on Jesus, leaning on Jesus,)\nSafe and secure from all alarms;\nLeaning, leaning, (Leaning on Jesus, leaning on Jesus,)\nLeaning on the everlasting arms.\n\n2. O how sweet to walk in this pilgrim way,\nLeaning on the everlasting arms;\nO how brite the path grows from day to day,\nLeaning on the everlasting arms.\n\nRefrain:\nLeaning, leaning, (Leaning on Jesus, leaning on Jesus,)\nSafe and secure from all alarms;\nLeaning, leaning, (Leaning on Jesus, leaning on Jesus,)\nLeaning on the everlasting arms.\n\n3. What have I to dread, what have I to fear,\nLeaning on the everlasting arms?\nI have blessed peace with my Lord so near,\nLeaning on the everlasting arms.\n\nRefrain:\nLeaning, leaning, (Leaning on Jesus, leaning on Jesus,)\nSafe and secure from all alarms;\nLeaning, leaning, (Leaning on Jesus, leaning on Jesus,)\nLeaning on the everlasting arms."
+    },
+    {
+      "id": 99,
+      "title": "99. We Praise Thee, O God",
+      "lyrics": "1. We praise Thee, O God,\nFor the Son of Thy love,\nFor Jesus who died,\nand is now gone above.\n\nChorus:\nHallelujah! Thine the glory,\nHallelujah! Amen!\nHallelujah! Thine the glory;\nRevive us again.\n\n2. We praise Thee, O God,\nFor Thy Spirit of light,\nWho has shown us our Savior,\nand scattered our night.\n\nChorus:\nHallelujah! Thine the glory,\nHallelujah! Amen!\nHallelujah! Thine the glory;\nRevive us again.\n\n3. All glory and praise\nTo the Lamb that was slain,\nWho has borne all our sins,\nand has cleansed ev'ry stain.\n\nChorus:\nHallelujah! Thine the glory,\nHallelujah! Amen!\nHallelujah! Thine the glory;\nRevive us again.\n\n4. All glory and praise\nTo the God of all grace,\nWho has bought us and sought us\nand guided our ways.\n\nChorus:\nHallelujah! Thine the glory,\nHallelujah! Amen!\nHallelujah! Thine the glory;\nRevive us again.\n\n5. Revive us again:\nFill each heart with Thy love;\nMay each soul be rekindled\nWith fire from above.\n\nChorus:\nHallelujah! Thine the glory,\nHallelujah! Amen!\nHallelujah! Thine the glory;\nRevive us again."
+    },
+    {
+      "id": 100,
+      "title": "100. Fairest Lord Jesus",
+      "lyrics": "1. Fairest Lord Jesus! Ruler of all nature!\nO Thou of God and man the Son!\nThee will I cherish, Thee will I honor,\nThou, my soul's glory, joy, and crown.\n\n2. Fair are the meadows, Fairer still the woodlands,\nRobed in the blooming garb of spring;\nJesus is fairer, Jesus is purer,\nWho makes the woeful heart to sing.\n\n3. Fair is the sunshine, Fairer still the moonlight,\nAnd all the twinkling starry host:\nJesus shines brighter, Jesus shines purer,\nThan all the angels heav'n can boast."
+    },
+    {
+      "id": 101,
+      "title": "101. How Great Thou Art",
+      "lyrics": "1. O Lord my God! When I in awesome wonder\nConsider all the worlds Thy hands have made,\nI see the stars, I hear the rolling thunder,\nThy pow'r throughout the universe displayed,\n\nRefrain:\nThen sings my soul, my Saviour God to Thee;\nHow great Thou art, how great Thou art!\nThen sings my soul, my Saviour God to Thee;\nHow great Thou art, how great Thou art!\n\n2. When through the woods and forest glades I wander\nAnd hear the birds sing sweetly in the trees;\nWhen I look down from lofty mountain grandeur\nAnd hear the brook and feel the gentle breeze;\n\nRefrain:\nThen sings my soul, my Saviour God to Thee;\nHow great Thou art, how great Thou art!\nThen sings my soul, my Saviour God to Thee;\nHow great Thou art, how great Thou art!\n\n3. And when I think that God, His Son not sparing,\nSent Him to die, I scarce can take it in;\nThat on the cross, my burden gladly bearing,\nHe bled and died to take away my sin;\n\nRefrain:\nThen sings my soul, my Saviour God to Thee;\nHow great Thou art, how great Thou art!\nThen sings my soul, my Saviour God to Thee;\nHow great Thou art, how great Thou art!\n\n4. When Christ shall come with shout of acclamation\nAnd take me home, what joy shall fill my heart!\nThen I shall bow in humble adoration\nAnd there proclaim, my God, how great Thou art!\n\nRefrain:\nThen sings my soul, my Saviour God to Thee;\nHow great Thou art, how great Thou art!\nThen sings my soul, my Saviour God to Thee;\nHow great Thou art, how great Thou art!"
+    },
+    {
+      "id": 102,
+      "title": "102. Anywhere With Jesus",
+      "lyrics": "1. Anywhere with Jesus I can safely go,\nAnywhere He leads me in this world below;\nAnywhere without Him dearest joys would fade;\nAnywhere with Jesus I am not afraid.\n\nChorus:\nAnywhere, anywhere! Fear I cannot know;\nAnywhere with Jesus I can safely go.\n\n2. Anywhere with Jesus I am not alone;\nOther friends may fail me, He is still my own;\nTho' His hand may lead me over drearest ways,\nAnywhere with Jesus is a house of praise.\n\nChorus:\nAnywhere, anywhere! Fear I cannot know;\nAnywhere with Jesus I can safely go.\n\n3. Anywhere with Jesus, over land and sea,\nTelling souls in darkness of salvation free;\nReady as He summons me to go or stay,\nAnywhere with Jesus when He points the way.\n\nChorus:\nAnywhere, anywhere! Fear I cannot know;\nAnywhere with Jesus I can safely go.\n\n4. Anywhere with Jesus I can go to sleep,\nWhen the dark'ning shadows round about me creep,\nKnowing I shall waken nevermore to roam;\nAnywhere with Jesus will be home, sweet home.\n\nChorus:\nAnywhere, anywhere! Fear I cannot know;\nAnywhere with Jesus I can safely go."
+    },
+    {
+      "id": 103,
+      "title": "103. I Want To Be A Worker",
+      "lyrics": "1. I want to be a worker for the Lord;\nI want to love and trust His holy word;\nI want to sing and pray, and be busy ev'ry day,\nIn the vineyard of the Lord.\n\nChorus:\nI will work, I will pray, (I will work and pray, I will work and pray,)\nIn the vineyard, in the vineyard of the Lord; (of the Lord;)\nI will work, I will pray, I will labor ev'ry day,\nIn the vineyard of the Lord.\n\n2. I want to be a worker ev'ry day;\nI want to lead the erring in the way\nThat leads to heav'n above, where all is peace and love,\nIn the kingdom of the Lord.\n\nChorus:\nI will work, I will pray, (I will work and pray, I will work and pray,)\nIn the vineyard, in the vineyard of the Lord; (of the Lord;)\nI will work, I will pray, I will labor ev'ry day,\nIn the vineyard of the Lord.\n\n3. I want to be a worker strong and brave;\nI want to trust in Jesus' pow'r to save;\nAll who will truly come shall find a happy home,\nIn the kingdom of the Lord.\n\nChorus:\nI will work, I will pray, (I will work and pray, I will work and pray,)\nIn the vineyard, in the vineyard of the Lord; (of the Lord;)\nI will work, I will pray, I will labor ev'ry day,\nIn the vineyard of the Lord."
+    },
+    {
+      "id": 104,
+      "title": "104. Must I Go, And Empty-Handed?",
+      "lyrics": "1. \"Must I go, and empty-handed,\"\nThus my dear Redeemer meet?\nNot one day of service give Him,\nLay no trophy at His feet?\n\nChorus:\n\"Must I go, and empty-handed?\"\nMust I meet my Savior so?\nNot one soul with which to greet Him:\nMust I empty-handed go?\n\n2. O the years in sinning wasted,\nCould I but recall them now,\nI would give them to my Savior,\nTo His will I'd gladly bow.\n\nChorus:\n\"Must I go, and empty-handed?\"\nMust I meet my Savior so?\nNot one soul with which to greet Him:\nMust I empty-handed go?\n\n3. O ye saints, arouse, be earnest,\nUp and work while yet 'tis day;\nEre the night of death o'ertake thee,\nStrive for souls while still you may.\n\nChorus:\n\"Must I go, and empty-handed?\"\nMust I meet my Savior so?\nNot one soul with which to greet Him:\nMust I empty-handed go?"
+    },
+    {
+      "id": 105,
+      "title": "105. I Have Decided To Follow Jesus",
+      "lyrics": "1. I have decided to follow Jesus,\nI have decided to follow Jesus,\nI have decided to follow Jesus,\nNo turning back, no turning back.\n\n2. Tho' none go with me I still will follow,\nTho' none go with me I still will follow,\nTho' none go with me I still will follow,\nNo turning back, no turning back.\n\n3. My cross I'll carry till I see Jesus,\nMy cross I'll carry till I see Jesus,\nMy cross I'll carry till I see Jesus,\nNo turning back, I'll follow Him."
+    },
+    {
+      "id": 106,
+      "title": "106. Take Time To Be Holy",
+      "lyrics": "1. Take time to be holy, Speak oft with thy Lord;\nAbide in Him always, And feed on His word;\nMake friends of God's children;\n\n2. Take time to be holy, The world rushes on;\nSpend much time in secret With Jesus alone;\nBy looking to Jesus,\n\n3. Take time to be holy, Let Him be thy Guide;\nAnd run not before Him, Whatever betide;\nIn joy or in sorrow,\n\n4. Take time to be holy, Be calm in thy soul;\nEach tho't and each motive Beneath His control;\nThus led by His Spirit"
+    },
+    {
+      "id": 107,
+      "title": "107. All To Jesus I Surrender",
+      "lyrics": "1. All to Jesus I surrender,\nAll to Him I freely give;\nI will ever love and trust Him,\nIn His presence daily live.\n\nChorus:\nI surrender all, I surrender all,\nI surrender all; I surrender all;\nAll to Thee, my blessed Savior,\nI surrender all.\n\n2. All to Jesus I surrender,\nHumbly at His feet I bow;\nWorldly pleasures all forsaken,\nTake me, Jesus, take me now.\n\nChorus:\nI surrender all, I surrender all,\nI surrender all; I surrender all;\nAll to Thee, my blessed Savior,\nI surrender all.\n\n3. All to Jesus I surrender,\nLord, I give myself to Thee;\nFill me with Thy love and power,\nLet Thy blessing fall on me.\n\nChorus:\nI surrender all, I surrender all,\nI surrender all; I surrender all;\nAll to Thee, my blessed Savior,\nI surrender all."
+    },
+    {
+      "id": 108,
+      "title": "108. Holy Holy Holy",
+      "lyrics": "1. Holy, holy, holy, Lord God Almighty!\nEarly in the morning our song shall rise to Thee.\nHoly, holy, holy! Merciful and mighty!\nGod in three Persons, Blessed Trinity!\n\n2. Holy, holy, holy! All the saints adore Thee,\nCasting down their golden crowns Around the glassy sea;\nCherubim and seraphim Falling down before Thee,\nWhich wert, and art, And evermore shall be.\n\n3. Holy, holy, holy! Though the darkness hide Thee,\nThough the eye of sinful man Thy glory may not see.\nOnly Thou art holy; There is none beside, Thee\nPerfect in power, In love, and purity.\n\n4. Holy, holy, holy! Lord God Almighty!\nAll Thy works shall praise Thy name In earth, and sky, and sea.\nHoly, holy, holy! Merciful and mighty!\nGod in three Persons, Blessed Trinity!"
     }
   ]
 };
 
 let currentLanguage = ''; // Empty on load
 let currentTamilSubpart = 'script'; // 'script' (Tamil font) or 'romanized' (English letters)
+let currentSongRange = 'all';
+
+function getSongRanges(lang, totalCount, maxId) {
+  if (lang === 'english') {
+    return [
+      { id: 'all', label: `All (${totalCount})` },
+      { id: '1-30', label: '1–30', min: 1, max: 30 },
+      { id: '31-60', label: '31–60', min: 31, max: 60 },
+      { id: '61-90', label: '61–90', min: 61, max: 90 },
+      { id: '91-108', label: `91–${maxId}`, min: 91, max: maxId }
+    ];
+  }
+  return [
+    { id: 'all', label: `All (${totalCount})` },
+    { id: '1-50', label: '1–50', min: 1, max: 50 },
+    { id: '51-100', label: '51–100', min: 51, max: 100 },
+    { id: '101-150', label: '101–150', min: 101, max: 150 },
+    { id: '151-200', label: '151–200', min: 151, max: 200 },
+    { id: '201-250', label: '201–250', min: 201, max: 250 },
+    { id: '251-300', label: '251–300', min: 251, max: 300 },
+    { id: `301-${maxId}`, label: `301–${maxId}`, min: 301, max: maxId }
+  ];
+}
 
 function initSongbook() {
   const songListElement = document.getElementById('song-list');
+  const rangeBarElement = document.getElementById('song-range-bar');
   const searchInput = document.getElementById('song-search');
   const headingElement = document.getElementById('songbook-heading');
   const langBtns = document.querySelectorAll('.lang-btn');
@@ -3510,37 +4059,86 @@ function initSongbook() {
   const subpartToggleWrapper = document.querySelector('.subpart-toggles');
   const subpartBtns = document.querySelectorAll('.subpart-btn');
 
-  if (!songListElement) return; // Not on Media page
+  if (!songListElement) return; // Not on Song Book page
 
   // Initialize modal hooks
   createLyricsModal();
 
-  // Function to render songs list based on current active choices and search keyword
+  function getActiveSongsArray() {
+    if (currentLanguage === 'english') {
+      return SONGBOOK_DATA.english;
+    }
+    return SONGBOOK_DATA.tamil[currentTamilSubpart];
+  }
+
+  function renderRangeBar(songsArray, isSearching) {
+    if (!rangeBarElement) return;
+    const maxId = songsArray.length ? songsArray[songsArray.length - 1].id : 0;
+    const ranges = getSongRanges(currentLanguage, songsArray.length, maxId);
+    if (!ranges.some(r => r.id === currentSongRange)) {
+      currentSongRange = 'all';
+    }
+
+    rangeBarElement.innerHTML = '';
+    ranges.forEach(range => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      const isActive = isSearching ? range.id === 'all' : range.id === currentSongRange;
+      btn.className = 'song-range-btn' + (isActive ? ' active' : '');
+      btn.textContent = range.label;
+      btn.addEventListener('click', () => {
+        currentSongRange = range.id;
+        // Clear search if user explicitly picks a number range pill
+        if (searchInput.value.trim()) {
+          searchInput.value = '';
+        }
+        const newUrl = new URL(window.location.href);
+        if (currentSongRange === 'all') {
+          newUrl.searchParams.delete('range');
+        } else {
+          newUrl.searchParams.set('range', currentSongRange);
+        }
+        newUrl.searchParams.delete('search');
+        window.history.replaceState({}, '', newUrl);
+        renderSongs();
+      });
+      rangeBarElement.appendChild(btn);
+    });
+  }
+
+  // Function to render songs grid based on current active choices, range, and search keyword
   function renderSongs() {
     if (!currentLanguage) {
       songListElement.innerHTML = '';
+      if (rangeBarElement) rangeBarElement.innerHTML = '';
       return;
     }
 
     const query = searchInput.value.toLowerCase().trim();
+    const isSearching = query.length > 0;
+    const songsArray = getActiveSongsArray();
+
+    renderRangeBar(songsArray, isSearching);
+
+    const maxId = songsArray.length ? songsArray[songsArray.length - 1].id : 0;
+    const ranges = getSongRanges(currentLanguage, songsArray.length, maxId);
+    const activeRangeObj = ranges.find(r => r.id === currentSongRange);
+
     songListElement.innerHTML = '';
 
-    let songsArray = [];
-    if (currentLanguage === 'english') {
-      songsArray = SONGBOOK_DATA.english;
-    } else {
-      songsArray = SONGBOOK_DATA.tamil[currentTamilSubpart];
-    }
-
-    // Filter songs by number exactly, or by search keywords in name/lyrics
+    // Filter songs by number/lyrics when searching, or by selected range pill otherwise
     const filteredSongs = songsArray.filter(song => {
-      if (/^\d+$/.test(query)) {
-        // If searching a number, match by id exactly
-        return song.id.toString() === query;
+      if (isSearching) {
+        if (/^\d+$/.test(query)) {
+          return song.id.toString() === query;
+        }
+        return song.title.toLowerCase().includes(query) ||
+               song.lyrics.toLowerCase().includes(query);
       }
-      // Otherwise, match title or lyrics
-      return song.title.toLowerCase().includes(query) || 
-             song.lyrics.toLowerCase().includes(query);
+      if (activeRangeObj && activeRangeObj.min != null && activeRangeObj.max != null) {
+        return song.id >= activeRangeObj.min && song.id <= activeRangeObj.max;
+      }
+      return true;
     });
 
     if (filteredSongs.length === 0) {
@@ -3548,56 +4146,35 @@ function initSongbook() {
       return;
     }
 
-    // Render songs in list view for Tamil songs (both script and transliterated), and cards for English songs
-    if (currentLanguage === 'tamil') {
-      songListElement.style.display = 'flex';
-      songListElement.style.flexDirection = 'column';
-      songListElement.style.gap = '0';
+    // Let CSS .song-list-grid handle the responsive 2-column desktop / 1-column mobile layout
+    songListElement.style.display = '';
+    songListElement.style.flexDirection = '';
+    songListElement.style.gap = '';
 
-      filteredSongs.forEach(song => {
-        const row = document.createElement('div');
-        row.className = 'song-list-row';
-        
-        let cleanTitle = song.title;
-        const match = song.title.match(/^\d+\.\s*(.*)/);
-        if (match) {
-          cleanTitle = match[1];
-        }
+    filteredSongs.forEach(song => {
+      const tile = document.createElement('div');
+      tile.className = 'song-tile';
 
-        const prefixText = currentTamilSubpart === 'script' ? 'பாடல் #' : 'Song #';
+      let cleanTitle = song.title;
+      const match = song.title.match(/^\d+\.\s*(.*)/);
+      if (match) {
+        cleanTitle = match[1];
+      }
 
-        row.innerHTML = `
-          <span style="font-weight: 700; color: var(--color-accent-text); margin-right: 12px;">
-            <span class="song-prefix-text">${prefixText}</span>${song.id}
-          </span>
-          <span>${cleanTitle}</span>
-        `;
-        row.addEventListener('click', () => openSongPage(song.id));
-        songListElement.appendChild(row);
-      });
-    } else {
-      songListElement.style.display = 'grid';
-      songListElement.style.flexDirection = '';
-      songListElement.style.gap = '';
-
-      filteredSongs.forEach(song => {
-        const card = document.createElement('div');
-        card.className = 'song-card';
-        card.innerHTML = `
-          <div>
-            <div class="song-number"><span class="song-prefix-text">Song #</span>${song.id}</div>
-            <h4 class="song-title">${song.title}</h4>
-            <p class="song-lyrics-preview">${song.lyrics.split('\n').slice(0, 3).join('<br>')}</p>
-          </div>
-        `;
-        card.addEventListener('click', () => openSongPage(song.id));
-        songListElement.appendChild(card);
-      });
-    }
+      tile.innerHTML = `
+        <div class="song-tile-left">
+          <span class="song-tile-num">#${song.id}</span>
+          <span class="song-tile-title">${escapeHTML(cleanTitle)}</span>
+        </div>
+        <span class="song-tile-arrow" aria-hidden="true">&rsaquo;</span>
+      `;
+      tile.addEventListener('click', () => openSongPage(song.id));
+      songListElement.appendChild(tile);
+    });
   }
 
   // Helper function to handle language selection and UI updates
-  function selectLanguage(lang, resetSubpart = false) {
+  function selectLanguage(lang, resetSubpart = false, resetRange = false) {
     if (languageTabsWrapper) {
       languageTabsWrapper.style.display = '';
     }
@@ -3619,12 +4196,14 @@ function initSongbook() {
     });
 
     currentLanguage = lang;
+    if (resetRange) {
+      currentSongRange = 'all';
+    }
     const searchWrapper = searchInput.closest('.search-box-wrapper');
 
     if (currentLanguage === 'tamil') {
       subpartToggleWrapper.style.display = 'flex';
       if (searchWrapper) searchWrapper.style.display = 'block';
-      songListElement.style.display = 'grid';
       
       if (resetSubpart) {
         currentTamilSubpart = 'script';
@@ -3639,7 +4218,6 @@ function initSongbook() {
     } else if (currentLanguage === 'english') {
       subpartToggleWrapper.style.display = 'none';
       if (searchWrapper) searchWrapper.style.display = 'block';
-      songListElement.style.display = 'grid';
     }
 
     renderSongs();
@@ -3649,6 +4227,7 @@ function initSongbook() {
   langBtns.forEach(btn => {
     btn.addEventListener('click', () => {
       const lang = btn.getAttribute('data-lang');
+      const changedLang = lang !== currentLanguage;
       const newUrl = new URL(window.location.href);
       newUrl.searchParams.set('lang', lang);
       if (lang === 'english') {
@@ -3656,9 +4235,12 @@ function initSongbook() {
       } else {
         newUrl.searchParams.set('subpart', currentTamilSubpart);
       }
+      if (changedLang) {
+        newUrl.searchParams.delete('range');
+      }
       window.history.replaceState({}, '', newUrl);
 
-      selectLanguage(lang, true);
+      selectLanguage(lang, true, changedLang);
     });
   });
 
@@ -3696,6 +4278,11 @@ function initSongbook() {
   const langParam = urlParams.get('lang');
   const subpartParam = urlParams.get('subpart');
   const searchParam = urlParams.get('search');
+  const rangeParam = urlParams.get('range');
+
+  if (rangeParam) {
+    currentSongRange = rangeParam;
+  }
 
   if (langParam === 'tamil' || langParam === 'english') {
     if (langParam === 'tamil' && (subpartParam === 'script' || subpartParam === 'romanized')) {
@@ -3704,13 +4291,13 @@ function initSongbook() {
     if (searchParam) {
       searchInput.value = decodeURIComponent(searchParam);
     }
-    selectLanguage(langParam, false);
+    selectLanguage(langParam, false, false);
   } else {
     // Default to Tamil Songs immediately so mobile/desktop visitors never see an empty box
     if (searchParam) {
       searchInput.value = decodeURIComponent(searchParam);
     }
-    selectLanguage('tamil', false);
+    selectLanguage('tamil', false, false);
   }
 }
 
@@ -3812,77 +4399,700 @@ function initContactForm() {
 }
 
 /* ==========================================
-   MEMBER PORTAL LOGIN MOCKUP
+   SUPABASE CLIENT & ADMIN AUTH HELPERS
+   ========================================== */
+function getSupabaseClient() {
+  const cfg = window.COC_SUPABASE_CONFIG;
+  if (!window.supabase || !cfg || !cfg.url || !cfg.anonKey) {
+    return null;
+  }
+  if (
+    cfg.url.includes('YOUR_SUPABASE_PROJECT_URL') ||
+    cfg.anonKey.includes('YOUR_SUPABASE_ANON_KEY')
+  ) {
+    return null;
+  }
+  if (!window.__cocSupabaseClient) {
+    window.__cocSupabaseClient = window.supabase.createClient(cfg.url, cfg.anonKey);
+  }
+  return window.__cocSupabaseClient;
+}
+
+async function verifyAdminSession(client) {
+  const { data: sessionData, error: sessionError } = await client.auth.getSession();
+  if (sessionError || !sessionData || !sessionData.session || !sessionData.session.user) {
+    return { session: null, admin: null, unauthorized: false };
+  }
+
+  const session = sessionData.session;
+  const userEmail = (session.user.email || '').trim().toLowerCase();
+  if (!userEmail) {
+    return { session, admin: null, unauthorized: true };
+  }
+
+  const { data: adminRow, error: adminError } = await client
+    .from('admins')
+    .select('email, full_name')
+    .ilike('email', userEmail)
+    .maybeSingle();
+
+  if (adminError || !adminRow) {
+    return { session, admin: null, unauthorized: true };
+  }
+
+  return { session, admin: adminRow, unauthorized: false };
+}
+
+function setFieldError(inputEl, errorEl, message) {
+  if (inputEl) {
+    if (message) {
+      inputEl.setAttribute('aria-invalid', 'true');
+    } else {
+      inputEl.removeAttribute('aria-invalid');
+    }
+  }
+  if (errorEl) {
+    errorEl.textContent = message || '';
+  }
+}
+
+function setButtonLoading(btn, isLoading) {
+  if (!btn) return;
+  btn.disabled = isLoading;
+  btn.classList.toggle('is-loading', isLoading);
+}
+
+/* ==========================================
+   ADMIN PORTAL LOGIN (SUPABASE AUTH)
    ========================================== */
 function initLoginPortal() {
   const loginForm = document.getElementById('member-login-form');
   if (!loginForm) return;
 
-  loginForm.addEventListener('submit', (e) => {
+  const configNotice = document.getElementById('login-config-notice');
+  const globalError = document.getElementById('login-error-msg');
+  const emailInput = document.getElementById('login-email');
+  const passwordInput = document.getElementById('login-password');
+  const emailError = document.getElementById('login-email-error');
+  const passwordError = document.getElementById('login-password-error');
+  const submitBtn = document.getElementById('login-submit-btn');
+
+  const client = getSupabaseClient();
+  if (!client) {
+    if (configNotice) configNotice.style.display = 'block';
+  } else {
+    verifyAdminSession(client).then(({ admin }) => {
+      if (admin) {
+        window.location.href = 'dashboard.html';
+      }
+    }).catch(() => {});
+  }
+
+  if (emailInput) {
+    emailInput.addEventListener('input', () => setFieldError(emailInput, emailError, ''));
+  }
+  if (passwordInput) {
+    passwordInput.addEventListener('input', () => setFieldError(passwordInput, passwordError, ''));
+  }
+
+  loginForm.addEventListener('submit', async (e) => {
     e.preventDefault();
 
-    const email = document.getElementById('login-email').value.trim();
-    const password = document.getElementById('login-password').value;
+    if (globalError) {
+      globalError.textContent = '';
+      globalError.style.display = 'none';
+    }
+    setFieldError(emailInput, emailError, '');
+    setFieldError(passwordInput, passwordError, '');
 
-    // Simple demo validation: allows 'member@coc.org' / 'password123'
-    if (email === 'member@coc.org' && password === 'password123') {
-      localStorage.setItem('coc_member_session', JSON.stringify({
-        email: email,
-        name: 'Bro. Dr. Peter Solomon',
-        role: 'Congregation Believer',
-        loginTime: Date.now()
-      }));
-      window.location.href = 'dashboard.html';
-    } else {
-      const errorMsg = document.getElementById('login-error-msg');
-      if (errorMsg) {
-        errorMsg.textContent = 'Invalid email or password. Hint: Use member@coc.org & password123';
-        errorMsg.style.display = 'block';
-      } else {
-        alert('Invalid email or password. Hint: Use member@coc.org and password123');
+    const email = emailInput ? emailInput.value.trim().toLowerCase() : '';
+    const password = passwordInput ? passwordInput.value : '';
+
+    let hasError = false;
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      setFieldError(emailInput, emailError, 'Please enter a valid admin email address.');
+      hasError = true;
+    }
+    if (!password) {
+      setFieldError(passwordInput, passwordError, 'Please enter your password.');
+      hasError = true;
+    }
+    if (hasError) return;
+
+    if (!client) {
+      if (globalError) {
+        globalError.textContent = 'Supabase is not configured yet. Add your project URL and anon key in js/supabase-config.js.';
+        globalError.style.display = 'block';
       }
+      return;
+    }
+
+    setButtonLoading(submitBtn, true);
+    try {
+      const { error: signInError } = await client.auth.signInWithPassword({ email, password });
+      if (signInError) {
+        throw new Error(signInError.message || 'Invalid email or password.');
+      }
+
+      const { admin } = await verifyAdminSession(client);
+      if (!admin) {
+        await client.auth.signOut();
+        throw new Error('Access denied: this account is not listed as an admin.');
+      }
+
+      window.location.href = 'dashboard.html';
+    } catch (err) {
+      if (globalError) {
+        globalError.textContent = err.message || 'Unable to sign in. Please verify your credentials.';
+        globalError.style.display = 'block';
+      }
+    } finally {
+      setButtonLoading(submitBtn, false);
     }
   });
 }
 
 /* ==========================================
-   MEMBER PORTAL DASHBOARD MOCKUP
+   CSV EXPORT & SORT HELPERS (MEMBERS)
+   ========================================== */
+
+function csvEscapeCell(value) {
+  const str = String(value == null ? '' : value);
+  if (/[",\r\n]/.test(str)) {
+    return '"' + str.replace(/"/g, '""') + '"';
+  }
+  return str;
+}
+
+function extractFamilyNumber(familyId) {
+  const match = String(familyId || '').match(/(\d+)/);
+  return match ? parseInt(match[1], 10) : NaN;
+}
+
+function formatFamilyIdDisplay(val) {
+  const raw = String(val || '').trim();
+  if (!raw) return '';
+  if (/^(?:KCOC|COCKN)/i.test(raw)) {
+    const rest = raw.replace(/^(?:KCOC|COCKN)/i, '').trim();
+    const m = rest.match(/^(\d+)([a-zA-Z]*)$/);
+    return m ? 'KCOC' + m[1].padStart(4, '0') + m[2].toUpperCase() : 'KCOC' + rest.toUpperCase();
+  }
+  const m = raw.match(/^(\d+)([a-zA-Z]*)$/);
+  if (m) {
+    return 'KCOC' + m[1].padStart(4, '0') + m[2].toUpperCase();
+  }
+  return raw;
+}
+
+function getNextFamilyId(members) {
+  let maxNum = 0;
+  members.forEach(m => {
+    const n = extractFamilyNumber(m.family_no);
+    if (!Number.isNaN(n) && n > maxNum) maxNum = n;
+  });
+  return 'KCOC' + String(maxNum + 1).padStart(4, '0');
+}
+
+function sortMembersByFamily(list) {
+  return list.slice().sort((a, b) => {
+    const numA = extractFamilyNumber(a.family_no);
+    const numB = extractFamilyNumber(b.family_no);
+    const hasNumA = !Number.isNaN(numA);
+    const hasNumB = !Number.isNaN(numB);
+
+    if (hasNumA && hasNumB) {
+      if (numA !== numB) return numA - numB;
+      const strCmp = String(a.family_no || '').localeCompare(String(b.family_no || ''));
+      if (strCmp !== 0) return strCmp;
+      if (a.role === 'Family Head' && b.role !== 'Family Head') return -1;
+      if (b.role === 'Family Head' && a.role !== 'Family Head') return 1;
+      return (a.id || 0) - (b.id || 0);
+    }
+    if (hasNumA) return -1;
+    if (hasNumB) return 1;
+    return (a.name || '').localeCompare(b.name || '');
+  });
+}
+
+/* ==========================================
+   ADMIN MEMBERS DIRECTORY DASHBOARD
    ========================================== */
 function initDashboard() {
   const dashboardContainer = document.getElementById('member-dashboard-section');
-  if (!dashboardContainer) return; // Not on dashboard page
+  if (!dashboardContainer) return;
 
-  // Check login state
-  const sessionData = localStorage.getItem('coc_member_session');
-  if (!sessionData) {
-    // Not logged in, redirect
-    window.location.href = 'login.html';
+  const authGate = document.getElementById('dashboard-auth-gate');
+  const gateMsg = document.getElementById('dashboard-gate-message');
+  const gateLoginLink = document.getElementById('dashboard-gate-login-link');
+  const protectedContent = document.getElementById('dashboard-protected-content');
+
+  const client = getSupabaseClient();
+  if (!client) {
+    if (gateMsg) {
+      gateMsg.textContent = 'Supabase is not configured yet. Add your project URL and anon key in js/supabase-config.js, then reload this page.';
+    }
+    if (gateLoginLink) gateLoginLink.style.display = 'inline-flex';
     return;
   }
 
-  const session = JSON.parse(sessionData);
+  let allMembers = [];
 
-  // Render user information dynamically
-  const userNameElem = document.getElementById('dashboard-user-fullname');
-  const userInitialsElem = document.getElementById('dashboard-user-initials');
-  const userRoleElem = document.getElementById('dashboard-user-role');
+  const tableBody = document.getElementById('members-table-body');
+  const searchInput = document.getElementById('member-search-input');
+  const roleFilter = document.getElementById('member-role-filter');
+  const countBadge = document.getElementById('member-count-badge');
 
-  if (userNameElem) userNameElem.textContent = session.name;
-  if (userRoleElem) userRoleElem.textContent = session.role;
-  if (userInitialsElem) {
-    const initials = session.name.split(' ').map(n => n[0]).join('');
-    userInitialsElem.textContent = initials;
+  const memberModal = document.getElementById('member-form-modal');
+  const memberModalTitle = document.getElementById('member-modal-title');
+  const memberForm = document.getElementById('member-record-form');
+  const memberEditId = document.getElementById('member-edit-id');
+  const memberNameInput = document.getElementById('member-name-input');
+  const memberNameError = document.getElementById('member-name-error');
+  const memberFamilyNoInput = document.getElementById('member-family-no-input');
+  const memberFamilyInput = document.getElementById('member-family-input');
+  const memberRelInput = document.getElementById('member-relationship-input');
+  const memberRoleInput = document.getElementById('member-role-input');
+  const memberPhoneInput = document.getElementById('member-phone-input');
+  const memberAgeInput = document.getElementById('member-age-input');
+  const memberDobInput = document.getElementById('member-dob-input');
+  const memberSpiritualInput = document.getElementById('member-spiritual-dob-input');
+  const memberWeddingInput = document.getElementById('member-wedding-input');
+  const memberPersonalIdInput = document.getElementById('member-personal-id-input');
+  const memberAddressInput = document.getElementById('member-address-input');
+  const memberTempAddressInput = document.getElementById('member-temp-address-input');
+  const memberNotesInput = document.getElementById('member-notes-input');
+  const memberSaveBtn = document.getElementById('member-save-btn');
+
+  function populateRoleFilter(members) {
+    if (!roleFilter) return;
+    const current = roleFilter.value || 'all';
+    const seenFamilies = new Map();
+    members.forEach(m => {
+      const fam = (m.family_group || '').trim();
+      const famNo = formatFamilyIdDisplay(m.family_no);
+      const key = famNo ? `${famNo}::${fam}` : fam;
+      if (fam && !seenFamilies.has(key)) {
+        seenFamilies.set(key, famNo ? `${famNo} - ${fam}` : fam);
+      }
+    });
+
+    const familyOptions = Array.from(seenFamilies.entries())
+      .map(([key, label]) => `<option value="family:${escapeHTML(key)}">${escapeHTML(label)}</option>`)
+      .join('');
+
+    roleFilter.innerHTML =
+      '<option value="all">All Members</option>' +
+      '<option value="heads">Family Heads Only</option>' +
+      familyOptions;
+
+    if (current === 'all' || current === 'heads' || current.startsWith('family:')) {
+      const exists = Array.from(roleFilter.options).some(opt => opt.value === current);
+      if (exists) roleFilter.value = current;
+    }
   }
 
-  // Handle Logout buttons (desktop and mobile)
+  function renderMembersTable() {
+    if (!tableBody) return;
+    const query = searchInput ? searchInput.value.trim().toLowerCase() : '';
+    const selectedFilter = roleFilter ? roleFilter.value : 'all';
+
+    const filtered = allMembers.filter(m => {
+      if (selectedFilter === 'heads' && (m.role || '') !== 'Family Head') {
+        return false;
+      }
+      if (selectedFilter.startsWith('family:')) {
+        const targetKey = selectedFilter.slice(7);
+        const dispFam = formatFamilyIdDisplay(m.family_no);
+        const famKey = dispFam ? `${dispFam}::${m.family_group || ''}` : (m.family_group || '');
+        if (famKey !== targetKey) return false;
+      }
+      if (!query) return true;
+      const haystack = [
+        m.family_no,
+        formatFamilyIdDisplay(m.family_no),
+        m.name,
+        m.family_group,
+        m.relationship,
+        m.role,
+        m.phone,
+        m.permanent_address,
+        m.temporary_address,
+        m.address,
+        m.age,
+        m.dob,
+        m.spiritual_birthday,
+        m.wedding_day,
+        m.personal_id,
+        m.notes
+      ]
+        .filter(Boolean)
+        .join(' ')
+        .toLowerCase();
+      return haystack.includes(query);
+    });
+
+    if (countBadge) {
+      countBadge.textContent = `${filtered.length} ${filtered.length === 1 ? 'record' : 'records'}`;
+    }
+
+    if (filtered.length === 0) {
+      tableBody.innerHTML = `<tr><td colspan="8" class="table-status-cell">${
+        allMembers.length === 0
+          ? 'No member records yet. Click "+ Add Member" to add a record.'
+          : 'No member records match your search or filter.'
+      }</td></tr>`;
+      return;
+    }
+
+    tableBody.innerHTML = filtered.map((m, idx) => {
+      const famSub = m.family_group && m.family_group !== m.name
+        ? `<span class="member-cell-sub">Family: ${escapeHTML(m.family_group)}</span>`
+        : (m.personal_id ? `<span class="member-cell-sub">${escapeHTML(m.personal_id)}</span>` : '');
+
+      const permAddr = m.permanent_address || m.address || '';
+      const tempAddr = m.temporary_address || '';
+      const addrHtml = (permAddr || tempAddr)
+        ? `${permAddr ? escapeHTML(permAddr) : ''}${tempAddr ? `<span class="member-cell-sub">Temp: ${escapeHTML(tempAddr)}</span>` : ''}`
+        : '-';
+
+      const dateParts = [];
+      if (m.age) dateParts.push(`Age: ${escapeHTML(m.age)}`);
+      if (m.dob) dateParts.push(`DOB: ${escapeHTML(m.dob)}`);
+      if (m.spiritual_birthday) dateParts.push(`Baptism: ${escapeHTML(m.spiritual_birthday)}`);
+      if (m.wedding_day) dateParts.push(`Wedding: ${escapeHTML(m.wedding_day)}`);
+      const datesHtml = dateParts.length
+        ? dateParts.map(d => `<span class="member-date-line">${d}</span>`).join('')
+        : '-';
+
+      const displayFamId = formatFamilyIdDisplay(m.family_no);
+      const isHeadRow = (m.role || '') === 'Family Head';
+
+      return `
+        <tr class="${isHeadRow ? 'member-row-head' : 'member-row-sub'}">
+          <td class="row-num-cell">${idx + 1}</td>
+          <td>${displayFamId ? `<span class="family-no-badge">${escapeHTML(displayFamId)}</span>` : '-'}</td>
+          <td>
+            <strong>${escapeHTML(m.name || '')}</strong>
+            ${famSub}
+          </td>
+          <td>${m.relationship ? `<span class="rel-badge">${escapeHTML(m.relationship)}</span>` : `<span class="badge-chip badge-accent">${escapeHTML(m.role || 'Member')}</span>`}</td>
+          <td>${escapeHTML(m.phone || '-')}</td>
+          <td>${addrHtml}</td>
+          <td>${datesHtml}</td>
+          <td class="table-actions-cell">
+            <div class="table-actions-group">
+              <button type="button" class="icon-action-btn" data-action="edit" data-member-id="${escapeHTML(String(m.id))}" aria-label="Edit ${escapeHTML(m.name || 'member')}">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 20h9"></path>
+                  <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z"></path>
+                </svg>
+              </button>
+              <button type="button" class="icon-action-btn icon-action-btn-danger" data-action="delete" data-member-id="${escapeHTML(String(m.id))}" aria-label="Delete ${escapeHTML(m.name || 'member')}">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 6h18"></path>
+                  <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
+                  <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path>
+                </svg>
+              </button>
+            </div>
+          </td>
+        </tr>
+      `;
+    }).join('');
+  }
+
+  async function repairShiftedMemberColumns(records) {
+    const phoneLikeRe = /^\d{7,}(?:\s*[,/]\s*\d{7,})*$/;
+    const ageLikeRe = /^\d{1,3}$/;
+    const updates = [];
+
+    records.forEach(m => {
+      const phone = String(m.phone || '').trim();
+      const age = String(m.age || '').trim();
+      const dob = String(m.dob || '').trim();
+
+      if (!phone && phoneLikeRe.test(age) && ageLikeRe.test(dob)) {
+        m.phone = age;
+        m.age = dob;
+        m.dob = '';
+        updates.push({ id: m.id, patch: { phone: m.phone, age: m.age, dob: '' } });
+      } else if (!phone && phoneLikeRe.test(age)) {
+        m.phone = age;
+        m.age = '';
+        updates.push({ id: m.id, patch: { phone: m.phone, age: '' } });
+      } else if (!age && ageLikeRe.test(dob)) {
+        m.age = dob;
+        m.dob = '';
+        updates.push({ id: m.id, patch: { age: m.age, dob: '' } });
+      }
+    });
+
+    if (updates.length > 0) {
+      await Promise.all(
+        updates.map(async ({ id, patch }) => {
+          try {
+            await client.from('members').update(patch).eq('id', id);
+          } catch (_) {
+            // Keep normalized in-memory values even if persistence fails
+          }
+        })
+      );
+    }
+  }
+
+  async function loadMembers() {
+    if (tableBody) {
+      tableBody.innerHTML = '<tr><td colspan="8" class="table-status-cell">Loading congregation records...</td></tr>';
+    }
+    const { data, error } = await client
+      .from('members')
+      .select('id, family_no, name, family_group, relationship, role, permanent_address, temporary_address, address, phone, age, dob, spiritual_birthday, wedding_day, personal_id, notes')
+      .order('id', { ascending: true });
+
+    if (error) {
+      if (tableBody) {
+        tableBody.innerHTML = `<tr><td colspan="8" class="table-status-cell">Unable to load records: ${escapeHTML(error.message)}</td></tr>`;
+      }
+      return;
+    }
+
+    const records = data || [];
+    await repairShiftedMemberColumns(records);
+    allMembers = sortMembersByFamily(records);
+    populateRoleFilter(allMembers);
+    renderMembersTable();
+  }
+
+  function openMemberModal(member) {
+    if (!memberModal) return;
+    setFieldError(memberNameInput, memberNameError, '');
+    if (member) {
+      if (memberModalTitle) memberModalTitle.textContent = 'Edit Member Record';
+      if (memberEditId) memberEditId.value = member.id;
+      if (memberNameInput) memberNameInput.value = member.name || '';
+      if (memberFamilyNoInput) memberFamilyNoInput.value = formatFamilyIdDisplay(member.family_no);
+      if (memberFamilyInput) memberFamilyInput.value = member.family_group || '';
+      if (memberRelInput) memberRelInput.value = member.relationship || '';
+      if (memberRoleInput) memberRoleInput.value = member.role || 'Family Member';
+      if (memberPhoneInput) memberPhoneInput.value = member.phone || '';
+      if (memberAgeInput) memberAgeInput.value = member.age || '';
+      if (memberDobInput) memberDobInput.value = member.dob || '';
+      if (memberSpiritualInput) memberSpiritualInput.value = member.spiritual_birthday || '';
+      if (memberWeddingInput) memberWeddingInput.value = member.wedding_day || '';
+      if (memberPersonalIdInput) memberPersonalIdInput.value = member.personal_id || '';
+      if (memberAddressInput) memberAddressInput.value = member.permanent_address || member.address || '';
+      if (memberTempAddressInput) memberTempAddressInput.value = member.temporary_address || '';
+      if (memberNotesInput) memberNotesInput.value = member.notes || '';
+    } else {
+      if (memberModalTitle) memberModalTitle.textContent = 'Add Member Record';
+      if (memberEditId) memberEditId.value = '';
+      if (memberForm) memberForm.reset();
+      if (memberFamilyNoInput) memberFamilyNoInput.value = getNextFamilyId(allMembers);
+      if (memberRoleInput) memberRoleInput.value = 'Family Member';
+    }
+    memberModal.classList.add('open');
+    memberModal.setAttribute('aria-hidden', 'false');
+    if (memberNameInput) memberNameInput.focus();
+  }
+
+  function closeMemberModal() {
+    if (!memberModal) return;
+    memberModal.classList.remove('open');
+    memberModal.setAttribute('aria-hidden', 'true');
+  }
+
+  verifyAdminSession(client).then(async ({ session, admin, unauthorized }) => {
+    if (!session || !admin) {
+      if (unauthorized) {
+        await client.auth.signOut();
+      }
+      if (gateMsg) {
+        gateMsg.textContent = unauthorized
+          ? 'Your account is not listed in the church admin table. Please sign in with an authorized admin account.'
+          : 'Admin sign-in is required to view congregation records.';
+      }
+      if (gateLoginLink) gateLoginLink.style.display = 'inline-flex';
+      window.location.href = 'login.html';
+      return;
+    }
+
+    if (authGate) authGate.style.display = 'none';
+    if (protectedContent) protectedContent.style.display = 'block';
+
+    const displayName = (admin.full_name || admin.email || 'Church Admin').trim();
+    const userNameElem = document.getElementById('dashboard-user-fullname');
+    const userInitialsElem = document.getElementById('dashboard-user-initials');
+    const userRoleElem = document.getElementById('dashboard-user-role');
+
+    if (userNameElem) userNameElem.textContent = displayName;
+    if (userRoleElem) userRoleElem.textContent = 'Congregation Admin';
+    if (userInitialsElem) {
+      const initials = displayName.split(/\s+/).filter(Boolean).slice(0, 2).map(n => n[0].toUpperCase()).join('');
+      userInitialsElem.textContent = initials || 'CA';
+    }
+
+    await loadMembers();
+  }).catch(() => {
+    if (gateMsg) gateMsg.textContent = 'Unable to verify admin session. Please sign in again.';
+    if (gateLoginLink) gateLoginLink.style.display = 'inline-flex';
+  });
+
   const logoutBtns = document.querySelectorAll('#dashboard-logout-btn, #dashboard-logout-btn-mobile');
   logoutBtns.forEach(btn => {
-    btn.addEventListener('click', (e) => {
+    btn.addEventListener('click', async (e) => {
       e.preventDefault();
-      localStorage.removeItem('coc_member_session');
+      await client.auth.signOut();
       window.location.href = 'login.html';
     });
   });
+
+  if (searchInput) searchInput.addEventListener('input', renderMembersTable);
+  if (roleFilter) roleFilter.addEventListener('change', renderMembersTable);
+
+  const addMemberBtn = document.getElementById('add-member-btn');
+  if (addMemberBtn) addMemberBtn.addEventListener('click', () => openMemberModal(null));
+
+  const memberCloseBtn = document.getElementById('member-modal-close');
+  const memberCancelBtn = document.getElementById('member-modal-cancel');
+  if (memberCloseBtn) memberCloseBtn.addEventListener('click', closeMemberModal);
+  if (memberCancelBtn) memberCancelBtn.addEventListener('click', closeMemberModal);
+  if (memberModal) {
+    memberModal.addEventListener('click', (e) => {
+      if (e.target === memberModal) closeMemberModal();
+    });
+  }
+
+  if (memberNameInput) {
+    memberNameInput.addEventListener('input', () => setFieldError(memberNameInput, memberNameError, ''));
+  }
+
+  if (memberForm) {
+    memberForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const nameVal = memberNameInput ? memberNameInput.value.trim() : '';
+      if (!nameVal) {
+        setFieldError(memberNameInput, memberNameError, 'Member full name is required.');
+        return;
+      }
+
+      const permAddress = memberAddressInput ? memberAddressInput.value.trim() : '';
+      const tempAddress = memberTempAddressInput ? memberTempAddressInput.value.trim() : '';
+
+      const payload = {
+        family_no: memberFamilyNoInput ? formatFamilyIdDisplay(memberFamilyNoInput.value) : '',
+        name: nameVal,
+        family_group: memberFamilyInput ? memberFamilyInput.value.trim() : '',
+        relationship: memberRelInput ? memberRelInput.value.trim() : '',
+        role: memberRoleInput && memberRoleInput.value.trim() ? memberRoleInput.value.trim() : 'Family Member',
+        phone: memberPhoneInput ? memberPhoneInput.value.trim() : '',
+        age: memberAgeInput ? memberAgeInput.value.trim() : '',
+        dob: memberDobInput ? memberDobInput.value.trim() : '',
+        spiritual_birthday: memberSpiritualInput ? memberSpiritualInput.value.trim() : '',
+        wedding_day: memberWeddingInput ? memberWeddingInput.value.trim() : '',
+        personal_id: memberPersonalIdInput ? memberPersonalIdInput.value.trim() : '',
+        permanent_address: permAddress,
+        temporary_address: tempAddress,
+        address: permAddress || tempAddress || '',
+        notes: memberNotesInput ? memberNotesInput.value.trim() : ''
+      };
+
+      const editId = memberEditId ? memberEditId.value.trim() : '';
+      setButtonLoading(memberSaveBtn, true);
+      try {
+        const res = editId
+          ? await client.from('members').update(payload).eq('id', editId)
+          : await client.from('members').insert([payload]);
+
+        if (res.error) throw new Error(res.error.message);
+
+        closeMemberModal();
+        showToastNotification(editId ? 'Member record updated.' : 'New member added.');
+        await loadMembers();
+      } catch (err) {
+        showToastNotification('Error saving member: ' + err.message);
+      } finally {
+        setButtonLoading(memberSaveBtn, false);
+      }
+    });
+  }
+
+  if (tableBody) {
+    tableBody.addEventListener('click', async (e) => {
+      const btn = e.target.closest('button[data-action]');
+      if (!btn) return;
+      const memberId = btn.getAttribute('data-member-id');
+      const action = btn.getAttribute('data-action');
+      const targetMember = allMembers.find(m => String(m.id) === String(memberId));
+      if (!targetMember) return;
+
+      if (action === 'edit') {
+        openMemberModal(targetMember);
+      } else if (action === 'delete') {
+        if (!window.confirm(`Remove "${targetMember.name}" from the congregation directory?`)) return;
+        const { error } = await client.from('members').delete().eq('id', memberId);
+        if (error) {
+          showToastNotification('Unable to delete record: ' + error.message);
+          return;
+        }
+        showToastNotification('Member record removed.');
+        await loadMembers();
+      }
+    });
+  }
+
+  const exportCsvBtn = document.getElementById('export-csv-btn');
+  if (exportCsvBtn) {
+    exportCsvBtn.addEventListener('click', () => {
+      if (allMembers.length === 0) {
+        showToastNotification('No member records to export.');
+        return;
+      }
+      const headers = [
+        'NO.',
+        'FAMILY ID',
+        'NAME & FAMILY',
+        'FAMILY HEAD',
+        'RELATIONSHIP',
+        'PERMANENT ADDRESS',
+        'TEMPORARY ADDRESS',
+        'PHONE NUMBER',
+        'AGE',
+        'DOB',
+        'SPIRITUAL BIRTHDAY',
+        'WEDDING DAY',
+        'PERSONAL ID',
+        'NOTES'
+      ];
+      const lines = [headers.join(',')];
+      allMembers.forEach((m, idx) => {
+        lines.push([
+          csvEscapeCell(idx + 1),
+          csvEscapeCell(formatFamilyIdDisplay(m.family_no)),
+          csvEscapeCell(m.name),
+          csvEscapeCell(m.family_group),
+          csvEscapeCell(m.relationship),
+          csvEscapeCell(m.permanent_address || m.address),
+          csvEscapeCell(m.temporary_address),
+          csvEscapeCell(m.phone),
+          csvEscapeCell(m.age),
+          csvEscapeCell(m.dob),
+          csvEscapeCell(m.spiritual_birthday),
+          csvEscapeCell(m.wedding_day),
+          csvEscapeCell(m.personal_id),
+          csvEscapeCell(m.notes)
+        ].join(','));
+      });
+      const blob = new Blob([lines.join('\r\n')], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'coc_members_directory.csv';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+    });
+  }
 }
 
 /* ==========================================
@@ -3925,7 +5135,7 @@ function showToastNotification(message) {
 }
 
 function escapeHTML(str) {
-  return str.replace(/[&<>'"]/g, 
+  return String(str == null ? '' : str).replace(/[&<>'"]/g, 
     tag => ({
       '&': '&amp;',
       '<': '&lt;',
@@ -4355,7 +5565,8 @@ function initGallery() {
 function openSongPage(songId) {
   const searchInput = document.getElementById('song-search');
   const searchVal = searchInput ? searchInput.value.trim() : '';
-  window.location.href = `song.html?id=${songId}&lang=${currentLanguage}&subpart=${currentTamilSubpart}&search=${encodeURIComponent(searchVal)}`;
+  const rangePart = currentSongRange && currentSongRange !== 'all' ? `&range=${encodeURIComponent(currentSongRange)}` : '';
+  window.location.href = `song.html?id=${songId}&lang=${currentLanguage}&subpart=${currentTamilSubpart}&search=${encodeURIComponent(searchVal)}${rangePart}`;
 }
 
 function initSongPage() {
@@ -4367,6 +5578,7 @@ function initSongPage() {
   let lang = urlParams.get('lang') || 'english';
   let subpart = urlParams.get('subpart') || 'script';
   const searchVal = urlParams.get('search') || '';
+  const rangeVal = urlParams.get('range') || '';
 
   if (isNaN(songId)) {
     window.location.href = 'songbook.html';
@@ -4387,10 +5599,11 @@ function initSongPage() {
     return;
   }
 
-  // Set up back button link with search query state preserved
+  // Set up back button link with search and range state preserved
   const backBtn = document.getElementById('back-to-songbook');
   if (backBtn) {
-    backBtn.href = `songbook.html?lang=${lang}&subpart=${subpart}&search=${encodeURIComponent(searchVal)}`;
+    const rangePart = rangeVal ? `&range=${encodeURIComponent(rangeVal)}` : '';
+    backBtn.href = `songbook.html?lang=${lang}&subpart=${subpart}&search=${encodeURIComponent(searchVal)}${rangePart}`;
   }
 
   const titleElem = document.getElementById('song-detail-title');
@@ -4405,12 +5618,13 @@ function initSongPage() {
 
   const prevBtn = document.getElementById('prev-song-btn');
   const nextBtn = document.getElementById('next-song-btn');
+  const rangePartNav = rangeVal ? `&range=${encodeURIComponent(rangeVal)}` : '';
 
   if (prevBtn) {
-    prevBtn.href = `song.html?id=${prevId}&lang=${lang}&subpart=${subpart}&search=${encodeURIComponent(searchVal)}`;
+    prevBtn.href = `song.html?id=${prevId}&lang=${lang}&subpart=${subpart}&search=${encodeURIComponent(searchVal)}${rangePartNav}`;
   }
   if (nextBtn) {
-    nextBtn.href = `song.html?id=${nextId}&lang=${lang}&subpart=${subpart}&search=${encodeURIComponent(searchVal)}`;
+    nextBtn.href = `song.html?id=${nextId}&lang=${lang}&subpart=${subpart}&search=${encodeURIComponent(searchVal)}${rangePartNav}`;
   }
 
   function renderSongContent() {

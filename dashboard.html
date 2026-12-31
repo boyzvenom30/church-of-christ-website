@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Church of Christ - Member Dashboard</title>
   <meta name="description" content="Access-restricted member directory showing list of believers, phone numbers, and home addresses.">
-  <link rel="stylesheet" href="css/main_style.css?v=4.6">
+  <link rel="stylesheet" href="css/main_style.css?v=5.7">
   <script>
     (function() {
       const theme = localStorage.getItem('theme') || 'light';
@@ -62,9 +62,13 @@
       </ul>
       
       <div class="nav-right-area">
-        <div class="nav-action desktop-only" style="display: flex; gap: 16px; align-items: center;">
-        <div class="dashboard-user-info" style="display: flex; gap: 10px; align-items: center; margin-right: 15px;">
-          <div id="dashboard-user-initials" class="dashboard-user-badge" style="width: 32px; height: 32px; background-color: var(--color-accent-light); color: var(--color-accent-text); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem; margin-bottom: 0;">PS</div>
+        <div class="nav-action desktop-only" style="display: flex !important; gap: 12px; align-items: center;">
+          <div class="dashboard-user-info" style="display: flex; gap: 8px; align-items: center;">
+            <div id="dashboard-user-initials" class="dashboard-user-badge" style="width: 34px; height: 34px; background-color: var(--color-accent-light); color: var(--color-accent-text); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem;">AD</div>
+            <span id="dashboard-user-fullname" style="font-size: 0.88rem; font-weight: 600; color: var(--text-primary); white-space: nowrap;">Admin</span>
+          </div>
+          <button id="dashboard-logout-btn" class="btn btn-secondary btn-sm" type="button">Logout</button>
+        </div>
         <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
           <svg class="theme-icon-moon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
@@ -82,18 +86,30 @@
     </div>
   </header>
 
-  <!-- DASHBOARD CONTENTS -->
-  <section class="section" style="padding-top: 40px;">
+  <!-- DASHBOARD AUTH GATE -->
+  <section class="section" id="dashboard-auth-gate" style="padding: 64px 0;">
+    <div class="container" style="max-width: 520px; text-align: center;">
+      <div class="card" style="padding: 36px 24px;">
+        <span class="badge">Admin Verification</span>
+        <h2 style="margin-bottom: 10px;">Checking Admin Access...</h2>
+        <p id="dashboard-gate-message" style="color: var(--text-secondary); margin-bottom: 20px;">Verifying your session with Supabase before loading confidential member records.</p>
+        <a href="login.html" id="dashboard-gate-login-link" class="btn btn-primary" style="display: none;">Go to Admin Login</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DASHBOARD CONTENTS (Hidden until admin authentication succeeds) -->
+  <section class="section" id="dashboard-protected-content" style="padding-top: 32px; display: none;">
     <div class="container">
       
       <div class="dashboard-title-section">
         <div>
-          <span class="badge">Internal Directory</span>
-          <h2>Believers Directory</h2>
+          <span class="badge">Admin Directory</span>
+          <h2>Believers Directory <span id="member-count-badge" class="member-count-pill">0</span></h2>
         </div>
         <div class="status-indicator" style="background-color: var(--bg-secondary); padding: 8px 16px; border-radius: 20px; border: 1px solid var(--border-color);">
           <span class="status-dot active"></span>
-          <span style="font-weight:600; font-size:0.85rem;">Secure Session Active</span>
+          <span id="dashboard-user-role" style="font-weight:600; font-size:0.85rem;">Verified Admin Session</span>
         </div>
       </div>
 
@@ -103,125 +119,141 @@
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
         </svg>
         <span>
-          <strong>Confidentiality Agreement:</strong> This database contains contact information for Church of Christ believers. Do not share, distribute, or copy this information without prior approval from the elders.
+          <strong>Admin-Only Confidentiality Notice:</strong> Member records are stored in your private Supabase database with Row-Level Security. Only approved admins can view, edit, or export this directory.
         </span>
       </div>
 
-      <!-- Believers Table -->
+      <!-- Admin Directory Toolbar -->
+      <div class="admin-toolbar">
+        <div class="admin-toolbar-filters">
+          <div class="search-box-wrapper admin-search-wrapper">
+            <svg class="search-icon-svg" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+            </svg>
+            <input type="text" id="member-search-input" class="search-input" placeholder="Search name, Family ID, phone, address, DOB, email...">
+          </div>
+          <select id="member-role-filter" class="form-input admin-role-select" aria-label="Filter by family or role">
+            <option value="all">All Members</option>
+          </select>
+        </div>
+        <div class="admin-toolbar-actions">
+          <button type="button" id="add-member-btn" class="btn btn-primary btn-sm">+ Add Member</button>
+          <button type="button" id="export-csv-btn" class="btn btn-secondary btn-sm">Export CSV</button>
+        </div>
+      </div>
+
+      <!-- Believers Table (Populated dynamically from Supabase after admin verification) -->
       <div class="data-table-wrapper">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Believer Name</th>
-              <th>Family Group</th>
+              <th style="width: 56px; white-space: nowrap;">No.</th>
+              <th style="white-space: nowrap;">Family ID</th>
+              <th>Name &amp; Family</th>
+              <th>Relationship</th>
               <th>Phone Number</th>
-              <th>Residential Address</th>
-              <th>Role / Ministry</th>
+              <th>Address</th>
+              <th>Age &amp; Key Dates</th>
+              <th style="text-align: right;">Actions</th>
             </tr>
           </thead>
-          <tbody>
+          <tbody id="members-table-body">
             <tr>
-              <td><strong>Dr. Peter Solomon</strong></td>
-              <td>Solomon Family</td>
-              <td>+91 98401 23456</td>
-              <td>12, First Cross Street, Kumaran Nagar, Chennai - 600082</td>
-              <td>Media / Sunday School</td>
-            </tr>
-            <tr>
-              <td><strong>Sis. Hannah Solomon</strong></td>
-              <td>Peter Family</td>
-              <td>+91 98401 23457</td>
-              <td>12, First Cross Street, Kumaran Nagar, Chennai - 600082</td>
-              <td>Sunday School Director</td>
-            </tr>
-            <tr>
-              <td><strong>Bro. Yesupatham</strong></td>
-              <td>Yesupatham Family</td>
-              <td>+91 98402 34567</td>
-              <td>45, Gandhi Road, Periyar Nagar, Chennai - 600082</td>
-              <td>Elder</td>
-            </tr>
-            <tr>
-              <td><strong>Bro. A J Wilson</strong></td>
-              <td>Wilson Family</td>
-              <td>+91 98402 34568</td>
-              <td>14, Nehru Salai, Kumaran Nagar, Chennai - 600082</td>
-              <td>Elder</td>
-            </tr>
-            <tr>
-              <td><strong>Bro. Alphonse</strong></td>
-              <td>Alphonse Family</td>
-              <td>+91 98403 45678</td>
-              <td>8, Anna Street, Kumaran Nagar, Chennai - 600082</td>
-              <td>Member</td>
-            </tr>
-            <tr>
-              <td><strong>Bro. Palani Lazar</strong></td>
-              <td>Lazar Family</td>
-              <td>+91 98404 56789</td>
-              <td>33, Nehru Colony, Chennai - 600082</td>
-              <td>Elder</td>
-            </tr>
-            <tr>
-              <td><strong>Bro. G Meshak</strong></td>
-              <td>Meshak Family</td>
-              <td>+91 98405 67890</td>
-              <td>19, Kamarajar Salai, Chennai - 600082</td>
-              <td>Elder</td>
-            </tr>
-            <tr>
-              <td><strong>Bro. Devasahayam</strong></td>
-              <td>Devasahayam Family</td>
-              <td>+91 98406 78901</td>
-              <td>22, Gandhi Nagar, Chennai - 600082</td>
-              <td>Member</td>
-            </tr>
-            <tr>
-              <td><strong>Bro. Samuel Leon</strong></td>
-              <td>Leon Family</td>
-              <td>+91 98407 89012</td>
-              <td>5, Patel Street, Chennai - 600082</td>
-              <td>Elder</td>
-            </tr>
-            <tr>
-              <td><strong>Bro. Rajan</strong></td>
-              <td>Rajan Family</td>
-              <td>+91 98408 90123</td>
-              <td>11, Shastri Nagar, Chennai - 600082</td>
-              <td>Member</td>
-            </tr>
-            <tr>
-              <td><strong>Bro. Deva Kumar</strong></td>
-              <td>Kumar Family</td>
-              <td>+91 98409 01234</td>
-              <td>27, Netaji Road, Chennai - 600082</td>
-              <td>Elder</td>
+              <td colspan="8" class="table-status-cell">Loading member records...</td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <!-- Additional Quick Links for Members -->
-      <div class="grid grid-3" style="margin-top: 40px;">
-        <div class="card" style="padding: 24px;">
-          <h4 style="font-size:1.1rem; margin-bottom:8px;">Duty Rosters</h4>
-          <p style="font-size:0.9rem; color:var(--text-secondary); margin-bottom:12px;">Check scripture reading, song leading, and communion preparation assignments.</p>
-          <a href="#" class="btn btn-secondary btn-sm" onclick="alert('Rosters database integration placeholder.')">View Duty Roster</a>
-        </div>
-        <div class="card" style="padding: 24px;">
-          <h4 style="font-size:1.1rem; margin-bottom:8px;">Benevolence Requests</h4>
-          <p style="font-size:0.9rem; color:var(--text-secondary); margin-bottom:12px;">Submit or review active relief/benevolent assistance requests in the community.</p>
-          <a href="#" class="btn btn-secondary btn-sm" onclick="alert('Benevolence request form placeholder.')">Submit Request</a>
-        </div>
-        <div class="card" style="padding: 24px;">
-          <h4 style="font-size:1.1rem; margin-bottom:8px;">Meeting Minutes</h4>
-          <p style="font-size:0.9rem; color:var(--text-secondary); margin-bottom:12px;">Access the logged summaries of the recent mentors and elders meetings.</p>
-          <a href="#" class="btn btn-secondary btn-sm" onclick="alert('Meeting minutes file archive placeholder.')">Open Archives</a>
-        </div>
-      </div>
-
     </div>
   </section>
+
+  <!-- ADD / EDIT MEMBER MODAL -->
+  <div id="member-form-modal" class="admin-modal-overlay" aria-hidden="true">
+    <div class="admin-modal-card admin-modal-card-wide" role="dialog" aria-modal="true" aria-labelledby="member-modal-title">
+      <div class="admin-modal-header">
+        <h3 id="member-modal-title">Add Member</h3>
+        <button type="button" id="member-modal-close" class="schedule-drawer-close" aria-label="Close modal">&times;</button>
+      </div>
+      <form id="member-record-form" novalidate>
+        <input type="hidden" id="member-edit-id">
+        <div class="form-group-row">
+          <div class="form-group">
+            <label for="member-name-input" class="form-label">Full Name *</label>
+            <input type="text" id="member-name-input" class="form-input" placeholder="e.g. S. AROKIANATHAN" required>
+            <span id="member-name-error" class="field-error-text" aria-live="polite"></span>
+          </div>
+          <div class="form-group">
+            <label for="member-family-no-input" class="form-label">Family ID</label>
+            <input type="text" id="member-family-no-input" class="form-input" placeholder="e.g. KCOC0001">
+          </div>
+        </div>
+        <div class="form-group-row">
+          <div class="form-group">
+            <label for="member-family-input" class="form-label">Family Head / Group</label>
+            <input type="text" id="member-family-input" class="form-input" placeholder="e.g. S. AROKIANATHAN">
+          </div>
+          <div class="form-group">
+            <label for="member-relationship-input" class="form-label">Relationship</label>
+            <input type="text" id="member-relationship-input" class="form-input" placeholder="e.g. S/O ..., Wife, Son, Daughter">
+          </div>
+        </div>
+        <div class="form-group-row">
+          <div class="form-group">
+            <label for="member-phone-input" class="form-label">Phone Number</label>
+            <input type="tel" id="member-phone-input" class="form-input" placeholder="e.g. 9884099967">
+          </div>
+          <div class="form-group">
+            <label for="member-role-input" class="form-label">Directory Role</label>
+            <input type="text" id="member-role-input" class="form-input" placeholder="e.g. Family Head, Family Member" value="Family Member">
+          </div>
+        </div>
+        <div class="form-group-row">
+          <div class="form-group">
+            <label for="member-age-input" class="form-label">Age</label>
+            <input type="text" id="member-age-input" class="form-input" placeholder="e.g. 44">
+          </div>
+          <div class="form-group">
+            <label for="member-dob-input" class="form-label">Date of Birth (DOB)</label>
+            <input type="text" id="member-dob-input" class="form-input" placeholder="DD-MM-YYYY">
+          </div>
+        </div>
+        <div class="form-group-row">
+          <div class="form-group">
+            <label for="member-spiritual-dob-input" class="form-label">Spiritual Birthday</label>
+            <input type="text" id="member-spiritual-dob-input" class="form-input" placeholder="DD-MM-YYYY">
+          </div>
+          <div class="form-group">
+            <label for="member-wedding-input" class="form-label">Wedding Day</label>
+            <input type="text" id="member-wedding-input" class="form-input" placeholder="DD-MM-YYYY">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="member-personal-id-input" class="form-label">Personal ID / Email</label>
+          <input type="text" id="member-personal-id-input" class="form-input" placeholder="Email or ID">
+        </div>
+        <div class="form-group">
+          <label for="member-address-input" class="form-label">Permanent Address</label>
+          <textarea id="member-address-input" class="form-input" rows="2" placeholder="Permanent street address"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="member-temp-address-input" class="form-label">Temporary Address</label>
+          <textarea id="member-temp-address-input" class="form-input" rows="2" placeholder="Temporary / current address (if different)"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="member-notes-input" class="form-label">Notes (Optional)</label>
+          <input type="text" id="member-notes-input" class="form-input" placeholder="Additional admin notes">
+        </div>
+        <div class="admin-modal-actions">
+          <button type="button" id="member-modal-cancel" class="btn btn-secondary btn-sm">Cancel</button>
+          <button type="submit" id="member-save-btn" class="btn btn-primary btn-sm">
+            <span class="btn-spinner" aria-hidden="true"></span>
+            <span class="btn-label">Save Member</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
 
   <!-- SMALL DASHBOARD FOOTER -->
   <footer style="border-top:1px solid var(--border-color); padding:30px 0; text-align:center; color:var(--text-muted); font-size:0.85rem; background-color:var(--bg-secondary);">
@@ -321,7 +353,9 @@
   </script>
 
 
-  <script src="js/main.js?v=4.6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase-config.js?v=5.7"></script>
+  <script src="js/main.js?v=5.8"></script>
 
     </div> <!-- End page-wrapper -->
 

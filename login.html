@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Church of Christ - Member Directory Login</title>
   <meta name="description" content="Secure portal login for Church of Christ believers to access the member directory and confidential assembly data.">
-  <link rel="stylesheet" href="css/main_style.css?v=4.6">
+  <link rel="stylesheet" href="css/main_style.css?v=5.7">
   <script>
     (function() {
       const theme = localStorage.getItem('theme') || 'light';
@@ -86,35 +86,38 @@
   <section class="login-section">
     <div class="login-card">
       <div class="login-header">
-        <span class="badge">Secure Access</span>
-        <h2>Member Directory Login</h2>
-        <p>Enter your credentials to access the confidential believer and family directory.</p>
+        <span class="badge">Admin Access Only</span>
+        <h2>Admin Directory Login</h2>
+        <p>Sign in with an authorized administrator account to view and manage congregation member records.</p>
+      </div>
+
+      <!-- Setup Notice (shown automatically if Supabase credentials are not configured yet) -->
+      <div id="login-config-notice" class="admin-setup-banner" style="display: none;" role="status">
+        <strong>Supabase setup needed:</strong> Add your Supabase URL and Anon Key in <code>js/supabase-config.js</code> and run <code>supabase/schema.sql</code> to enable live admin login.
       </div>
 
       <!-- Error Message Area -->
-      <div id="login-error-msg" style="display: none; padding: 12px; background-color: #fff1f0; border: 1px solid #ffa39e; border-radius: var(--border-radius-sm); color: #cf1322; font-size: 0.85rem; margin-bottom: 20px; text-align: left;"></div>
+      <div id="login-error-msg" class="admin-error-banner" style="display: none;" role="alert"></div>
 
-      <form id="member-login-form">
+      <form id="member-login-form" novalidate>
         <!-- Email -->
         <div class="form-group">
-          <label for="login-email" class="form-label">Email Address</label>
-          <input type="email" id="login-email" class="form-input" placeholder="e.g. member@coc.org" required value="member@coc.org">
+          <label for="login-email" class="form-label">Admin Email Address</label>
+          <input type="email" id="login-email" class="form-input" placeholder="admin@churchofchrist-kn.com" autocomplete="email" required aria-describedby="login-email-error">
+          <span id="login-email-error" class="field-error-text" aria-live="polite"></span>
         </div>
 
         <!-- Password -->
         <div class="form-group">
           <label for="login-password" class="form-label">Password</label>
-          <input type="password" id="login-password" class="form-input" placeholder="••••••••" required value="password123">
+          <input type="password" id="login-password" class="form-input" placeholder="Enter your admin password" autocomplete="current-password" required aria-describedby="login-password-error">
+          <span id="login-password-error" class="field-error-text" aria-live="polite"></span>
         </div>
 
-        <!-- Hint Banner -->
-        <div style="background-color: var(--bg-secondary); padding: 12px; border-radius: var(--border-radius-sm); font-size: 0.8rem; margin-bottom: 24px; border: 1px solid var(--border-color); text-align: left;">
-          <strong>Demo Access Hint:</strong><br>
-          Email: <code style="color: var(--text-primary);">member@coc.org</code><br>
-          Password: <code style="color: var(--text-primary);">password123</code>
-        </div>
-
-        <button type="submit" class="btn btn-primary login-btn">Login to Directory</button>
+        <button type="submit" id="login-submit-btn" class="btn btn-primary login-btn">
+          <span class="btn-spinner" aria-hidden="true"></span>
+          <span class="btn-label">Sign In to Admin Portal</span>
+        </button>
       </form>
       
     </div>
@@ -281,7 +284,9 @@
   </script>
 
 
-  <script src="js/main.js?v=4.6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase-config.js?v=5.7"></script>
+  <script src="js/main.js?v=5.7"></script>
 
     </div> <!-- End page-wrapper -->
 

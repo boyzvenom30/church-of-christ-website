@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Church of Christ - Song Book</title>
   <meta name="description" content="Browse and search our collection of English & Tamil songs by number or name. Sung in simple congregational assemblies.">
-  <link rel="stylesheet" href="css/main_style.css?v=4.6">
+  <link rel="stylesheet" href="css/main_style.css?v=4.8">
   <script>
     (function() {
       const theme = localStorage.getItem('theme') || 'light';
@@ -119,6 +119,9 @@
             </div>
           </div>
         </div>
+
+        <!-- Number Range Jump Bar (Populated dynamically by JS) -->
+        <div class="song-range-bar" id="song-range-bar" role="navigation" aria-label="Song number range filter"></div>
 
         <!-- Song List Grid (Populated dynamically by JS) -->
         <div class="song-list-grid" id="song-list">
@@ -289,7 +292,7 @@
   </script>
 
 
-  <script src="js/main.js?v=4.6"></script>
+  <script src="js/main.js?v=4.8"></script>
 
     </div> <!-- End page-wrapper -->
 
