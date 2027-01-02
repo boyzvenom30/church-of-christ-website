@@ -4087,6 +4087,292 @@ button.is-loading .btn-spinner {
   color: var(--text-muted);
 }
 
+/* Celebration Trigger Pill & Modal Sections (This Week & This Month) */
+.celebrations-trigger-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background-color: #f8efe1;
+  border: 1px solid #c49a62;
+  color: #6e4512;
+  font-family: var(--font-headings);
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.celebrations-trigger-btn:hover {
+  background-color: #f1e1c6;
+  border-color: #8b2622;
+  transform: translateY(-1px);
+}
+
+.celebrations-trigger-badge {
+  background-color: #8b2622;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-variant-numeric: tabular-nums;
+}
+
+.celebrations-modal-card {
+  max-width: 920px !important;
+  width: 95% !important;
+}
+
+:root.dark-theme .celebrations-trigger-btn {
+  background-color: #2a2118;
+  border-color: #8a6b42;
+  color: #e6c592;
+}
+
+:root.dark-theme .celebrations-trigger-btn:hover {
+  background-color: #362a1e;
+  border-color: #c49a62;
+}
+
+.celebrations-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 0;
+}
+
+.celebration-card {
+  background-color: #ffffff;
+  border: 1.5px solid #8a7356;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.celebration-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  background-color: #f8efe1;
+  border-bottom: 1px solid #d9cbb6;
+}
+
+.celebration-card-title-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.celebration-card-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background-color: #8b2622;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.celebration-card-title-group h3 {
+  font-family: var(--font-headings);
+  font-size: 0.98rem;
+  font-weight: 700;
+  margin: 0;
+  color: #1f1a16;
+  line-height: 1.25;
+}
+
+.celebration-subtitle {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #594e45;
+}
+
+.celebration-count-pill {
+  background-color: #8b2622;
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  min-width: 28px;
+  height: 26px;
+  padding: 0 9px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.celebration-list {
+  display: flex;
+  flex-direction: column;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.celebration-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 16px;
+  border-bottom: 1px solid #ece2d2;
+  background: transparent;
+  border-left: none;
+  border-right: none;
+  border-top: none;
+  text-align: left;
+  width: 100%;
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+  font-family: inherit;
+}
+
+.celebration-item:last-child {
+  border-bottom: none;
+}
+
+.celebration-item:hover {
+  background-color: #fdf6ea;
+}
+
+.celebration-item-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.celebration-date-pill {
+  flex-shrink: 0;
+  background-color: var(--color-accent-light);
+  color: var(--color-accent-text);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 6px;
+  min-width: 56px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.celebration-info {
+  min-width: 0;
+}
+
+.celebration-name-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.celebration-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #1f1a16;
+}
+
+.celebration-today-tag {
+  background-color: #4a785f;
+  color: #ffffff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.celebration-meta {
+  display: block;
+  font-size: 0.78rem;
+  color: #594e45;
+  margin-top: 1px;
+}
+
+.celebration-type-badge {
+  flex-shrink: 0;
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.celebration-type-badge.type-birthday {
+  background-color: #f6efe4;
+  color: #8a5e24;
+  border: 1px solid #d9bf94;
+}
+
+.celebration-type-badge.type-anniversary {
+  background-color: #fbeaea;
+  color: #8b2622;
+  border: 1px solid #e3b4b2;
+}
+
+.celebration-empty {
+  padding: 20px 16px;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+:root.dark-theme .celebration-card {
+  background-color: #1a1613;
+  border-color: #5d4d3b;
+}
+
+:root.dark-theme .celebration-card-header {
+  background-color: #241e19;
+  border-bottom-color: #45392c;
+}
+
+:root.dark-theme .celebration-card-title-group h3,
+:root.dark-theme .celebration-name {
+  color: #efe7dc;
+}
+
+:root.dark-theme .celebration-subtitle,
+:root.dark-theme .celebration-meta {
+  color: #b7aa99;
+}
+
+:root.dark-theme .celebration-item {
+  border-bottom-color: #342b21;
+}
+
+:root.dark-theme .celebration-item:hover {
+  background-color: #2a221b;
+}
+
+:root.dark-theme .celebration-type-badge.type-birthday {
+  background-color: rgba(196, 154, 98, 0.16);
+  color: #e6c592;
+  border-color: rgba(196, 154, 98, 0.35);
+}
+
+:root.dark-theme .celebration-type-badge.type-anniversary {
+  background-color: rgba(139, 38, 34, 0.28);
+  color: #f3b2af;
+  border-color: rgba(227, 180, 178, 0.3);
+}
+
+@media (max-width: 900px) {
+  .celebrations-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Flat, crisp, high-contrast Member Directory table */
 #member-dashboard-section .container {
   max-width: 1440px;

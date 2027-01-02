@@ -4594,6 +4594,143 @@ function getNextFamilyId(members) {
   return 'KCOC' + String(maxNum + 1).padStart(4, '0');
 }
 
+function parseCelebrationMonthDay(rawValue) {
+  const str = String(rawValue || '').trim();
+  if (!str) return null;
+
+  const monthNames = {
+    jan: 1, january: 1,
+    feb: 2, february: 2,
+    mar: 3, march: 3,
+    apr: 4, april: 4,
+    may: 5,
+    jun: 6, june: 6,
+    jul: 7, july: 7,
+    aug: 8, august: 8,
+    sep: 9, sept: 9, september: 9,
+    oct: 10, october: 10,
+    nov: 11, november: 11,
+    dec: 12, december: 12
+  };
+
+  // Pure year (e.g. "1988") or plain age integer (e.g. "54") has no day+month
+  if (/^\d{1,4}$/.test(str)) return null;
+
+  // Named month formats: "05 Jan", "5-Jan-1990", "Jan 05", "January 5, 1990"
+  const namedMatch = str.match(/^(\d{1,2})[\s\-\/,]+([A-Za-z]+)(?:[\s\-\/,]+\d{2,4})?$/) ||
+                     str.match(/^([A-Za-z]+)[\s\-\/,]+(\d{1,2})(?:[\s\-\/,]+\d{2,4})?$/);
+  if (namedMatch) {
+    const a = namedMatch[1];
+    const b = namedMatch[2];
+    let day, month;
+    if (/^\d+$/.test(a)) {
+      day = parseInt(a, 10);
+      month = monthNames[b.toLowerCase()];
+    } else {
+      month = monthNames[a.toLowerCase()];
+      day = parseInt(b, 10);
+    }
+    if (month >= 1 && month <= 12 && day >= 1 && day <= 31) {
+      return { month, day };
+    }
+    return null;
+  }
+
+  // Numeric separators: DD-MM-YYYY, DD/MM/YYYY, DD-MM-YY, DD-MM, YYYY-MM-DD
+  const numMatch = str.match(/^(\d{1,4})[\-\/\.](\d{1,2})(?:[\-\/\.](\d{1,4}))?$/);
+  if (!numMatch) return null;
+
+  const p1 = numMatch[1];
+  const p2 = numMatch[2];
+  const p3 = numMatch[3];
+
+  let day, month;
+  if (p1.length === 4 && p3) {
+    // YYYY-MM-DD
+    month = parseInt(p2, 10);
+    day = parseInt(p3, 10);
+  } else {
+    // DD-MM or DD-MM-YYYY / DD-MM-YY
+    day = parseInt(p1, 10);
+    month = parseInt(p2, 10);
+  }
+
+  if (month < 1 || month > 12 || day < 1 || day > 31) return null;
+  const maxDays = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][month - 1];
+  if (day > maxDays) return null;
+
+  return { month, day };
+}
+
+function getCelebrationHighlights(members, refDate = new Date()) {
+  const shortMonths = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const fullMonths = [
+    'January', 'February', 'March', 'April', 'May', 'June',
+    'July', 'August', 'September', 'October', 'November', 'December'
+  ];
+
+  const today = new Date(refDate.getFullYear(), refDate.getMonth(), refDate.getDate());
+  const todayMonth = today.getMonth() + 1;
+  const todayDay = today.getDate();
+
+  // Rolling 7-day window starting today ("This Week")
+  const weekOffsetMap = new Map();
+  let weekEndDate = today;
+  for (let offset = 0; offset < 7; offset++) {
+    const d = new Date(today.getFullYear(), today.getMonth(), today.getDate() + offset);
+    weekEndDate = d;
+    const key = `${d.getMonth() + 1}-${d.getDate()}`;
+    if (!weekOffsetMap.has(key)) {
+      weekOffsetMap.set(key, offset);
+    }
+  }
+
+  const weekSubtitle = `${shortMonths[today.getMonth()]} ${today.getDate()} – ${shortMonths[weekEndDate.getMonth()]} ${weekEndDate.getDate()}`;
+  const monthSubtitle = `${fullMonths[today.getMonth()]} ${today.getFullYear()}`;
+
+  const weekItems = [];
+  const monthItems = [];
+
+  (members || []).forEach(m => {
+    const checks = [
+      { type: 'Birthday', raw: m.dob },
+      { type: 'Anniversary', raw: m.wedding_day }
+    ];
+
+    checks.forEach(({ type, raw }) => {
+      const parsed = parseCelebrationMonthDay(raw);
+      if (!parsed) return;
+
+      const key = `${parsed.month}-${parsed.day}`;
+      const dateLabel = `${String(parsed.day).padStart(2, '0')} ${shortMonths[parsed.month - 1]}`;
+      const isToday = parsed.month === todayMonth && parsed.day === todayDay;
+      const baseItem = {
+        id: m.id,
+        name: m.name || '',
+        familyId: formatFamilyIdDisplay(m.family_no),
+        phone: (m.phone || '').trim(),
+        type,
+        month: parsed.month,
+        day: parsed.day,
+        dateLabel,
+        isToday
+      };
+
+      if (weekOffsetMap.has(key)) {
+        weekItems.push({ ...baseItem, offset: weekOffsetMap.get(key) });
+      }
+      if (parsed.month === todayMonth) {
+        monthItems.push(baseItem);
+      }
+    });
+  });
+
+  weekItems.sort((a, b) => a.offset - b.offset || a.type.localeCompare(b.type) || a.name.localeCompare(b.name));
+  monthItems.sort((a, b) => a.day - b.day || a.type.localeCompare(b.type) || a.name.localeCompare(b.name));
+
+  return { weekSubtitle, monthSubtitle, weekItems, monthItems };
+}
+
 function sortMembersByFamily(list) {
   return list.slice().sort((a, b) => {
     const numA = extractFamilyNumber(a.family_no);
@@ -4663,6 +4800,115 @@ function initDashboard() {
   const memberTempAddressInput = document.getElementById('member-temp-address-input');
   const memberNotesInput = document.getElementById('member-notes-input');
   const memberSaveBtn = document.getElementById('member-save-btn');
+
+  const celebrationsModal = document.getElementById('celebrations-modal');
+  const celebrationsOpenBtn = document.getElementById('celebrations-open-btn');
+  const celebrationsCloseBtn = document.getElementById('celebrations-modal-close');
+  const celebrationsTriggerBadge = document.getElementById('celebrations-trigger-badge');
+  const celebrationWeekList = document.getElementById('celebrations-week-list');
+  const celebrationWeekCount = document.getElementById('celebrations-week-count');
+  const celebrationWeekSubtitle = document.getElementById('celebrations-week-subtitle');
+  const celebrationMonthList = document.getElementById('celebrations-month-list');
+  const celebrationMonthCount = document.getElementById('celebrations-month-count');
+  const celebrationMonthSubtitle = document.getElementById('celebrations-month-subtitle');
+
+  function openCelebrationsModal() {
+    if (!celebrationsModal) return;
+    celebrationsModal.classList.add('open');
+    celebrationsModal.setAttribute('aria-hidden', 'false');
+  }
+
+  function closeCelebrationsModal() {
+    if (!celebrationsModal) return;
+    celebrationsModal.classList.remove('open');
+    celebrationsModal.setAttribute('aria-hidden', 'true');
+  }
+
+  if (celebrationsOpenBtn) {
+    celebrationsOpenBtn.addEventListener('click', openCelebrationsModal);
+  }
+  if (celebrationsCloseBtn) {
+    celebrationsCloseBtn.addEventListener('click', closeCelebrationsModal);
+  }
+  if (celebrationsModal) {
+    celebrationsModal.addEventListener('click', (e) => {
+      if (e.target === celebrationsModal) closeCelebrationsModal();
+    });
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && celebrationsModal && celebrationsModal.classList.contains('open')) {
+      closeCelebrationsModal();
+    }
+  });
+
+  function renderCelebrationList(container, items, emptyMessage) {
+    if (!container) return;
+    if (!items || items.length === 0) {
+      container.innerHTML = `<div class="celebration-empty">${escapeHTML(emptyMessage)}</div>`;
+      return;
+    }
+
+    container.innerHTML = items.map(item => {
+      const metaParts = [];
+      if (item.familyId) metaParts.push(item.familyId);
+      if (item.phone) metaParts.push(item.phone);
+      const metaText = metaParts.join(' • ');
+      const typeClass = item.type === 'Anniversary' ? 'type-anniversary' : 'type-birthday';
+
+      return `
+        <button type="button" class="celebration-item" data-celebration-name="${escapeHTML(item.name)}" title="Click to filter ${escapeHTML(item.name)} in the directory">
+          <div class="celebration-item-left">
+            <span class="celebration-date-pill">${escapeHTML(item.dateLabel)}</span>
+            <div class="celebration-info">
+              <div class="celebration-name-row">
+                <span class="celebration-name">${escapeHTML(item.name)}</span>
+                ${item.isToday ? '<span class="celebration-today-tag">Today</span>' : ''}
+              </div>
+              ${metaText ? `<span class="celebration-meta">${escapeHTML(metaText)}</span>` : ''}
+            </div>
+          </div>
+          <span class="celebration-type-badge ${typeClass}">${escapeHTML(item.type)}</span>
+        </button>
+      `;
+    }).join('');
+  }
+
+  function renderCelebrations(members) {
+    const { weekSubtitle, monthSubtitle, weekItems, monthItems } = getCelebrationHighlights(members);
+    if (celebrationWeekSubtitle) celebrationWeekSubtitle.textContent = weekSubtitle;
+    if (celebrationWeekCount) celebrationWeekCount.textContent = String(weekItems.length);
+    if (celebrationMonthSubtitle) celebrationMonthSubtitle.textContent = monthSubtitle;
+    if (celebrationMonthCount) celebrationMonthCount.textContent = String(monthItems.length);
+    if (celebrationsTriggerBadge) {
+      celebrationsTriggerBadge.textContent = `${weekItems.length} Week • ${monthItems.length} Month`;
+    }
+
+    renderCelebrationList(
+      celebrationWeekList,
+      weekItems,
+      'No birthdays or anniversaries in the next 7 days.'
+    );
+    renderCelebrationList(
+      celebrationMonthList,
+      monthItems,
+      'No birthdays or anniversaries recorded for this month.'
+    );
+  }
+
+  [celebrationWeekList, celebrationMonthList].forEach(listEl => {
+    if (!listEl) return;
+    listEl.addEventListener('click', (e) => {
+      const btn = e.target.closest('.celebration-item[data-celebration-name]');
+      if (!btn || !searchInput) return;
+      searchInput.value = btn.getAttribute('data-celebration-name') || '';
+      if (roleFilter) roleFilter.value = 'all';
+      closeCelebrationsModal();
+      renderMembersTable();
+      if (tableBody) {
+        tableBody.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    });
+  });
 
   function populateRoleFilter(members) {
     if (!roleFilter) return;
@@ -4860,6 +5106,7 @@ function initDashboard() {
     const records = data || [];
     await repairShiftedMemberColumns(records);
     allMembers = sortMembersByFamily(records);
+    renderCelebrations(allMembers);
     populateRoleFilter(allMembers);
     renderMembersTable();
   }
@@ -4923,10 +5170,8 @@ function initDashboard() {
     const displayName = (admin.full_name || admin.email || 'Church Admin').trim();
     const userNameElem = document.getElementById('dashboard-user-fullname');
     const userInitialsElem = document.getElementById('dashboard-user-initials');
-    const userRoleElem = document.getElementById('dashboard-user-role');
 
     if (userNameElem) userNameElem.textContent = displayName;
-    if (userRoleElem) userRoleElem.textContent = 'Congregation Admin';
     if (userInitialsElem) {
       const initials = displayName.split(/\s+/).filter(Boolean).slice(0, 2).map(n => n[0].toUpperCase()).join('');
       userInitialsElem.textContent = initials || 'CA';

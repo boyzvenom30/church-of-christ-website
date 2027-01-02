@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Church of Christ - Member Dashboard</title>
   <meta name="description" content="Access-restricted member directory showing list of believers, phone numbers, and home addresses.">
-  <link rel="stylesheet" href="css/main_style.css?v=5.7">
+  <link rel="stylesheet" href="css/main_style.css?v=6.0">
   <script>
     (function() {
       const theme = localStorage.getItem('theme') || 'light';
@@ -106,20 +106,6 @@
           <span class="badge">Admin Directory</span>
           <h2>Believers Directory <span id="member-count-badge" class="member-count-pill">0</span></h2>
         </div>
-        <div class="status-indicator" style="background-color: var(--bg-secondary); padding: 8px 16px; border-radius: 20px; border: 1px solid var(--border-color);">
-          <span class="status-dot active"></span>
-          <span id="dashboard-user-role" style="font-weight:600; font-size:0.85rem;">Verified Admin Session</span>
-        </div>
-      </div>
-
-      <!-- Security Notice -->
-      <div class="alert-box">
-        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
-        </svg>
-        <span>
-          <strong>Admin-Only Confidentiality Notice:</strong> Member records are stored in your private Supabase database with Row-Level Security. Only approved admins can view, edit, or export this directory.
-        </span>
       </div>
 
       <!-- Admin Directory Toolbar -->
@@ -136,6 +122,16 @@
           </select>
         </div>
         <div class="admin-toolbar-actions">
+          <button type="button" id="celebrations-open-btn" class="celebrations-trigger-btn" title="View Birthdays &amp; Anniversaries for This Week and This Month">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+            <span>Celebrations</span>
+            <span id="celebrations-trigger-badge" class="celebrations-trigger-badge">0</span>
+          </button>
           <button type="button" id="add-member-btn" class="btn btn-primary btn-sm">+ Add Member</button>
           <button type="button" id="export-csv-btn" class="btn btn-secondary btn-sm">Export CSV</button>
         </div>
@@ -254,6 +250,66 @@
     </div>
   </div>
 
+  <!-- BIRTHDAYS & ANNIVERSARIES MODAL (THIS WEEK & THIS MONTH) -->
+  <div id="celebrations-modal" class="admin-modal-overlay" aria-hidden="true">
+    <div class="admin-modal-card celebrations-modal-card" role="dialog" aria-modal="true" aria-labelledby="celebrations-modal-title">
+      <div class="admin-modal-header">
+        <div>
+          <h3 id="celebrations-modal-title" style="margin: 0;">Birthdays &amp; Anniversaries</h3>
+          <p style="margin: 4px 0 0; font-size: 0.84rem; color: var(--text-muted);">Click any member to filter them in the directory.</p>
+        </div>
+        <button type="button" id="celebrations-modal-close" class="schedule-drawer-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="celebrations-grid" id="celebrations-section" aria-label="Upcoming Birthdays and Anniversaries">
+        <section class="celebration-card" aria-labelledby="celebrations-week-title">
+          <div class="celebration-card-header">
+            <div class="celebration-card-title-group">
+              <span class="celebration-card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                  <path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"></path>
+                </svg>
+              </span>
+              <div>
+                <h3 id="celebrations-week-title">This Week</h3>
+                <span class="celebration-subtitle" id="celebrations-week-subtitle">Birthdays &amp; Anniversaries</span>
+              </div>
+            </div>
+            <span class="celebration-count-pill" id="celebrations-week-count">0</span>
+          </div>
+          <div class="celebration-list" id="celebrations-week-list">
+            <div class="celebration-empty">Loading this week's celebrations...</div>
+          </div>
+        </section>
+
+        <section class="celebration-card" aria-labelledby="celebrations-month-title">
+          <div class="celebration-card-header">
+            <div class="celebration-card-title-group">
+              <span class="celebration-card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M4 21v-2a4 4 0 0 1 3-3.87"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </span>
+              <div>
+                <h3 id="celebrations-month-title">This Month</h3>
+                <span class="celebration-subtitle" id="celebrations-month-subtitle">Birthdays &amp; Anniversaries</span>
+              </div>
+            </div>
+            <span class="celebration-count-pill" id="celebrations-month-count">0</span>
+          </div>
+          <div class="celebration-list" id="celebrations-month-list">
+            <div class="celebration-empty">Loading this month's celebrations...</div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
   <!-- SMALL DASHBOARD FOOTER -->
   <footer style="border-top:1px solid var(--border-color); padding:30px 0; text-align:center; color:var(--text-muted); font-size:0.85rem; background-color:var(--bg-secondary);">
     <div class="container">
@@ -261,100 +317,9 @@
     </div>
   </footer>
 
-    <!-- FLOATING SERVICE TIMINGS WIDGET -->
-  <button id="floating-schedule-btn" class="floating-schedule-btn" aria-label="View Service Timings">
-    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-    </svg>
-    <span>Service Timings</span>
-  </button>
-
-  <!-- WIDGET DRAWER BACKDROP -->
-  <div id="schedule-drawer-overlay" class="schedule-drawer-overlay"></div>
-
-  <!-- WIDGET DRAWER PANEL -->
-  <div id="schedule-drawer" class="schedule-drawer">
-    <div class="schedule-drawer-header">
-      <h3>Service Timings</h3>
-      <button id="schedule-drawer-close" class="schedule-drawer-close" aria-label="Close Panel">&times;</button>
-    </div>
-    <div class="schedule-drawer-body">
-      <!-- Sunday Worship -->
-      <div class="schedule-drawer-group">
-        <h4>Sunday Worship</h4>
-        <div class="schedule-drawer-item">
-          <span class="time">5:00 AM – 6:00 AM</span>
-          <span class="desc">English Worship</span>
-        </div>
-        <div class="schedule-drawer-item">
-          <span class="time">8:00 AM – 9:30 AM</span>
-          <span class="desc">Tamil Worship</span>
-        </div>
-        <div class="schedule-drawer-item">
-          <span class="time">10:00 AM – 11:30 AM</span>
-          <span class="desc">Mizo Worship</span>
-        </div>
-        <div class="schedule-drawer-item">
-          <span class="time">10:30 AM – 12:00 PM</span>
-          <span class="desc">Telugu Worship</span>
-        </div>
-        <div class="schedule-drawer-item">
-          <span class="time">6:00 PM – 7:30 PM</span>
-          <span class="desc">English Worship (with Tamil translation)</span>
-        </div>
-      </div>
-
-      <!-- Wednesday -->
-      <div class="schedule-drawer-group">
-        <h4>Wednesday Bible Class</h4>
-        <div class="schedule-drawer-item">
-          <span class="time">6:30 PM – 7:30 PM</span>
-          <span class="desc">Weekly Bible Study & Prayer</span>
-        </div>
-      </div>
-
-      <!-- Friday -->
-      <div class="schedule-drawer-group">
-        <h4>Friday Prayer Meeting</h4>
-        <div class="schedule-drawer-item">
-          <span class="time">10:00 AM – 12:00 PM</span>
-          <span class="desc">Women's Prayer Meeting</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      const btn = document.getElementById('floating-schedule-btn');
-      const drawer = document.getElementById('schedule-drawer');
-      const overlay = document.getElementById('schedule-drawer-overlay');
-      const closeBtn = document.getElementById('schedule-drawer-close');
-
-      function openDrawer() {
-        if (drawer) drawer.classList.add('open');
-        if (overlay) overlay.classList.add('active');
-        document.body.style.overflow = 'hidden';
-      }
-
-      function closeDrawer() {
-        if (drawer) drawer.classList.remove('open');
-        if (overlay) overlay.classList.remove('active');
-        document.body.style.overflow = '';
-      }
-
-      if (btn && drawer && overlay && closeBtn) {
-        btn.addEventListener('click', openDrawer);
-        closeBtn.addEventListener('click', closeDrawer);
-        overlay.addEventListener('click', closeDrawer);
-      }
-    });
-  </script>
-
-
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="js/supabase-config.js?v=5.7"></script>
-  <script src="js/main.js?v=5.8"></script>
+  <script src="js/main.js?v=6.1"></script>
 
     </div> <!-- End page-wrapper -->
 
